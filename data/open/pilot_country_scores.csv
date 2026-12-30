@@ -1,0 +1,23 @@
+country,survey,clusters,regions,product_gap_mean,product_gap_sd,product_signal_share,privacy_gap_mean,privacy_gap_sd,privacy_signal_share
+Nigeria,NG2024DHS,1400,37,38.8,25.9,0.99,4.2,3.5,0.93
+Mozambique,MZ2022DHS,619,11,41.6,24.9,0.99,5.3,4.1,0.94
+Congo Democratic Republic,CD2023DHS,780,21,59.1,20.2,0.99,6.6,6.2,0.96
+Tanzania,TZ2022DHS,629,31,52.5,18.8,0.97,1.0,0.9,0.23
+Tajikistan,TJ2023DHS,370,5,59.8,18.3,0.99,1.7,1.0,0.79
+Ethiopia,ET2024DHS,805,15,37.9,17.7,0.99,23.0,10.0,0.97
+Guinea,GN2024DHS,400,8,56.1,17.6,0.99,4.9,5.4,0.97
+Zambia,ZM2024DHS,545,10,37.8,16.7,0.99,1.7,0.9,0.66
+Burkina Faso,BF2021DHS,514,14,55.8,16.3,0.98,3.2,2.9,0.93
+Senegal,SN2023DHS,400,17,30.9,15.5,0.98,4.0,2.4,0.86
+Cote d'Ivoire,CI2021DHS,539,16,42.0,15.2,0.98,4.2,2.0,0.79
+Mali,ML2023DHS,500,8,72.6,13.6,0.99,8.4,9.1,0.99
+Malawi,MW2024DHS,792,35,63.3,13.0,0.95,3.9,4.5,0.94
+Kenya,KE2022DHS,1691,46,7.2,11.1,0.97,3.4,4.2,0.88
+Ghana,GH2022DHS,618,13,14.1,9.8,0.97,1.8,0.7,0.01
+Kenya,KE2025DHS,1000,46,5.6,9.5,0.97,3.3,6.5,0.96
+Nepal,NP2022DHS,476,10,41.0,9.3,0.97,1.1,1.3,0.94
+Rwanda,RW2025DHS,560,5,23.4,9.2,0.98,4.5,2.1,0.92
+Cambodia,KH2021DHS,674,16,8.0,8.2,0.97,3.5,5.2,0.96
+Timor-Leste,TL2025DHS,455,15,5.3,6.2,0.96,5.9,7.0,0.97
+Lesotho,LS2023DHS,400,10,4.2,4.4,0.92,2.8,2.0,0.72
+Philippines,PH2022DHS,1250,17,4.6,3.5,0.95,1.4,1.4,0.92

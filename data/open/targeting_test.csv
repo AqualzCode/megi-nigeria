@@ -1,0 +1,51 @@
+budget_share,rule,hit_rate,gain_vs_zone,lo,hi,prob_better,population
+0.05,even,0.3693,-0.3137,-0.4938,-0.1899,0.0,WorldPop
+0.05,zone survey only,0.683,0.0,0.0,0.0,0.0,WorldPop
+0.05,zone + wealth survey,0.8201,0.1371,-0.003,0.278,0.972,WorldPop
+0.05,zone + satellite,0.8587,0.1756,0.0032,0.2685,0.979,WorldPop
+0.05,perfect knowledge,0.8759,0.1929,0.0435,0.2974,1.0,WorldPop
+0.1,even,0.3693,-0.3137,-0.4815,-0.1899,0.0,WorldPop
+0.1,zone survey only,0.683,0.0,0.0,0.0,0.0,WorldPop
+0.1,zone + wealth survey,0.8211,0.1381,0.0005,0.2251,0.977,WorldPop
+0.1,zone + satellite,0.8072,0.1242,-0.0005,0.2183,0.972,WorldPop
+0.1,perfect knowledge,0.8488,0.1658,0.0287,0.2537,1.0,WorldPop
+0.2,even,0.3693,-0.3137,-0.4139,-0.1899,0.0,WorldPop
+0.2,zone survey only,0.683,0.0,0.0,0.0,0.0,WorldPop
+0.2,zone + wealth survey,0.7464,0.0634,-0.0105,0.1594,0.941,WorldPop
+0.2,zone + satellite,0.7387,0.0557,0.0,0.1589,0.975,WorldPop
+0.2,perfect knowledge,0.7849,0.1019,0.0206,0.1853,1.0,WorldPop
+0.3,even,0.3693,-0.2689,-0.345,-0.1765,0.0,WorldPop
+0.3,zone survey only,0.6382,0.0,0.0,0.0,0.0,WorldPop
+0.3,zone + wealth survey,0.6821,0.0439,-0.0367,0.1126,0.817,WorldPop
+0.3,zone + satellite,0.6989,0.0607,-0.0107,0.1257,0.946,WorldPop
+0.3,perfect knowledge,0.718,0.0797,0.0118,0.1418,1.0,WorldPop
+0.4,even,0.3693,-0.2324,-0.2923,-0.1594,0.0,WorldPop
+0.4,zone survey only,0.6018,0.0,0.0,0.0,0.0,WorldPop
+0.4,zone + wealth survey,0.6103,0.0085,-0.0354,0.0776,0.793,WorldPop
+0.4,zone + satellite,0.6279,0.0261,-0.0073,0.0927,0.927,WorldPop
+0.4,perfect knowledge,0.6565,0.0548,0.0026,0.1056,1.0,WorldPop
+0.05,even,0.4361,-0.2308,-0.4307,-0.1123,0.0,survey weights
+0.05,zone survey only,0.6669,0.0,0.0,0.0,0.0,survey weights
+0.05,zone + wealth survey,0.8174,0.1505,-0.0089,0.2912,0.968,survey weights
+0.05,zone + satellite,0.8713,0.2044,0.0,0.2843,0.974,survey weights
+0.05,perfect knowledge,0.8777,0.2108,0.0399,0.311,1.0,survey weights
+0.1,even,0.4361,-0.2308,-0.4192,-0.1123,0.0,survey weights
+0.1,zone survey only,0.6669,0.0,0.0,0.0,0.0,survey weights
+0.1,zone + wealth survey,0.8255,0.1586,-0.0011,0.2533,0.973,survey weights
+0.1,zone + satellite,0.8159,0.149,-0.0011,0.2437,0.967,survey weights
+0.1,perfect knowledge,0.8598,0.1929,0.0281,0.29,1.0,survey weights
+0.2,even,0.4361,-0.2308,-0.3865,-0.113,0.0,survey weights
+0.2,zone survey only,0.6669,0.0,0.0,0.0,0.0,survey weights
+0.2,zone + wealth survey,0.7804,0.1135,-0.0053,0.2113,0.955,survey weights
+0.2,zone + satellite,0.7572,0.0902,-0.0026,0.2117,0.954,survey weights
+0.2,perfect knowledge,0.8193,0.1523,0.0208,0.2443,1.0,survey weights
+0.3,even,0.4361,-0.2275,-0.3327,-0.1101,0.0,survey weights
+0.3,zone survey only,0.6636,0.0,0.0,0.0,0.0,survey weights
+0.3,zone + wealth survey,0.7112,0.0476,-0.0243,0.1693,0.882,survey weights
+0.3,zone + satellite,0.7497,0.0861,-0.0006,0.1798,0.972,survey weights
+0.3,perfect knowledge,0.766,0.1024,0.0214,0.1992,1.0,survey weights
+0.4,even,0.4361,-0.1956,-0.2853,-0.1071,0.0,survey weights
+0.4,zone survey only,0.6318,0.0,0.0,0.0,0.0,survey weights
+0.4,zone + wealth survey,0.6791,0.0473,-0.0383,0.1211,0.796,survey weights
+0.4,zone + satellite,0.7013,0.0695,-0.0059,0.1466,0.95,survey weights
+0.4,perfect knowledge,0.7177,0.0859,0.015,0.1543,1.0,survey weights

@@ -1,0 +1,78 @@
+{
+ "product_gap": {
+  "passed": true,
+  "prob_better": 0.957,
+  "r2": 0.63,
+  "mae": 13.729,
+  "spearman": 0.773,
+  "down_r2": 0.455,
+  "down_mae": 7.008,
+  "down_mae_flat": 9.052,
+  "down_r": 0.674,
+  "half_logit": 0.9568811904499583,
+  "top_features": [
+   "dist_any_road",
+   "cropland",
+   "dist_market",
+   "dist_school",
+   "log_pop"
+  ]
+ },
+ "privacy_gap": {
+  "passed": false,
+  "prob_better": 0.946,
+  "r2": 0.195,
+  "mae": 2.175,
+  "spearman": 0.471,
+  "down_r2": 0.084,
+  "down_mae": 2.095,
+  "down_mae_flat": 2.312,
+  "down_r": 0.29,
+  "half_logit": 0.9849357079915643,
+  "top_features": [
+   "dist_major_road",
+   "cropland",
+   "dist_any_road",
+   "ndvi_season",
+   "dist_pharmacy"
+  ]
+ },
+ "toilet_gap": {
+  "passed": true,
+  "prob_better": 1.0,
+  "r2": 0.25,
+  "mae": 11.254,
+  "spearman": 0.515,
+  "down_r2": 0.37,
+  "down_mae": 9.516,
+  "down_mae_flat": 12.281,
+  "down_r": 0.654,
+  "half_logit": 0.8312867844270844,
+  "top_features": [
+   "ndvi_season",
+   "s2_water_index",
+   "grass_shrub",
+   "log_pop",
+   "dist_health"
+  ]
+ },
+ "handwash_gap": {
+  "passed": false,
+  "prob_better": 0.904,
+  "r2": 0.22,
+  "mae": 21.851,
+  "spearman": 0.386,
+  "down_r2": 0.205,
+  "down_mae": 20.657,
+  "down_mae_flat": 22.776,
+  "down_r": 0.455,
+  "half_logit": 2.541305012721076,
+  "top_features": [
+   "dist_any_road",
+   "wetland",
+   "grass_shrub",
+   "dist_pharmacy",
+   "surface_water"
+  ]
+ }
+}

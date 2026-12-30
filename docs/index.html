@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nigeria’s period gap</title>
+<meta name="claude:search" content="MEGI Nigeria map: an interactive choropleth of where women go without period products, toilets, privacy and soap across Nigeria's 774 local government areas, estimated from survey results and satellite data. Pick a layer, zoom to a state, tap an area, rank areas, and use the budget planner to see what a sum of money could reach. Opens on a glowing pink map over deep plum, with test results and methods below.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#190c1f);--ink:light-dark(#26132e,#f5edf7);--mute:light-dark(#64536c,#c3b0cb);--line:light-dark(#e0d2e6,#4a3453);--soft:light-dark(#f8ecf5,#271430);--plum:light-dark(#4b1f5c,#e3b7f0);--hot:light-dark(#b8206f,#ff86bd);--c2:light-dark(#cf9bcd,#7d4a8a);--c3:light-dark(#94489a,#c47bc6);--edge:var(--bg)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.night{color-scheme:dark;--bg:#2c0f3a;--ink:#fff;--mute:#dcc6e4;--line:#6b4579;--soft:#3d1a4e;--plum:#ffc9e2;--hot:#ffe27a;--c0:#54306a;--c1:#863e8b;--c2:#bd56a3;--c3:#ea86b9;--c4:#ffd3e8;background:var(--bg);color:var(--ink)}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Quicksand,system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,4.6vw,58px);line-height:1.02}h2{font-size:clamp(28px,3.4vw,42px)}h3{font-size:21px}p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:3px}
+.band{padding:clamp(40px,5.5vw,84px) max(4vw,16px)}.in{max-width:1240px;margin:auto}.lead{color:var(--mute);font-size:18px;margin-top:12px}
+nav{display:flex;align-items:center;gap:4px 24px;flex-wrap:wrap;margin-bottom:clamp(18px,2.6vw,34px);font-size:16px}nav b{font:700 22px Quicksand,system-ui,sans-serif;margin-right:auto}nav a{text-decoration:none;color:var(--mute);padding:8px 0}nav a:hover{color:var(--ink);text-decoration:underline}
+button,select,input{font:inherit;font-size:16px;color:inherit;min-height:44px}
+button,select,input[type=search],input[type=number]{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 18px}
+input[type=number],.f select{border-radius:12px;width:100%;padding:8px 14px}
+button{cursor:pointer}button:hover{border-color:var(--plum)}button[aria-pressed=true],.go{background:var(--plum);color:var(--bg);border-color:var(--plum);font-weight:600}
+input[type=range]{width:100%;accent-color:var(--hot);cursor:pointer}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.bar{display:flex;flex-wrap:wrap;gap:8px}
+#layers{gap:7px}#layers button{padding:8px 13px}.app{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);grid-template-areas:"h t" "p t";grid-template-rows:auto 1fr;gap:26px clamp(28px,4vw,60px);align-items:start}
+.app header{grid-area:h;display:grid;gap:16px}.app header p{font-size:19px;line-height:1.45}.app header .note{font-size:16px}.tool{grid-area:t}.panel{grid-area:p}
+#map{width:100%;height:auto;display:block;touch-action:manipulation;margin-top:14px;border-radius:16px}
+#map path.l{stroke:var(--edge);stroke-width:.6;vector-effect:non-scaling-stroke;cursor:pointer}#map path.l:hover{stroke:#fff;stroke-width:1.6}
+#map path.s{fill:none;stroke:var(--bg);stroke-width:1.7;vector-effect:non-scaling-stroke;pointer-events:none}
+#map path.sel{stroke:var(--hot)!important;stroke-width:3.5!important}#map .dim{opacity:.18}
+.key{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:560px;font-size:14px;color:var(--mute);margin-top:12px}.key i{display:block;height:12px;margin-bottom:5px}.key span:first-child i{border-radius:6px 0 0 6px}.key span:last-child i{border-radius:0 6px 6px 0}
+.panel{background:var(--soft);border-radius:20px;padding:22px 24px;display:grid;gap:14px}
+.panel small,.note{color:var(--mute);font-size:15px}
+.r{display:grid;gap:4px}.r div{display:flex;justify-content:space-between;gap:10px}.r b{font-size:20px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.trk{height:12px;border-radius:6px;background:var(--trk,light-dark(#eedff0,#3d2549));position:relative;display:block!important}.night .trk{--trk:#2c0f3a}.trk i{position:absolute;top:3px;height:6px;border-radius:3px;background:var(--c2)}.trk u{position:absolute;top:0;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--plum)}
+#tip{position:fixed;z-index:9;pointer-events:none;background:#fff;color:#26132e;padding:8px 13px;border-radius:10px;font-size:15px;max-width:240px;display:none;box-shadow:0 4px 18px #0006}
+.w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:8px}.w label{display:grid;font-size:15px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th{text-align:left;font-size:15px;color:var(--mute);font-weight:600}td,th{padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}td.n,th.n{text-align:right;white-space:nowrap}.t{width:34%}td.n b{font-size:19px}
+td button{border:0;background:none;padding:0;min-height:30px;text-align:left;font-weight:600;text-decoration:underline;text-decoration-color:var(--c2);text-underline-offset:4px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px;margin-bottom:18px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(30px,5vw,72px)}.two>div{display:grid;gap:14px;align-content:start}#bars{margin-top:30px;gap:34px clamp(30px,5vw,72px)}
+.b{display:grid;gap:8px}.b div{display:grid;grid-template-columns:10em minmax(0,1fr) 3em;gap:12px;align-items:center;font-size:16px}.b span i{display:block;height:18px;border-radius:0 6px 6px 0}.b b{text-align:right;font-variant-numeric:tabular-nums}
+.plan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);margin-top:28px;align-items:start}
+.f{display:grid;gap:18px;background:var(--bg);border-radius:20px;padding:clamp(18px,2.4vw,30px)}.f label{display:grid;gap:5px;font-size:16px;align-content:space-between}#budo{display:block;font:700 28px/1.2 Quicksand,system-ui,sans-serif}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.res{display:grid;gap:18px}.big{font:700 clamp(56px,8.5vw,108px)/.95 Quicksand,system-ui,sans-serif;color:var(--hot);letter-spacing:-.02em}#hitl{font-size:20px;line-height:1.4;margin-top:10px}
+.cost{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.cost b{display:block;font:700 clamp(23px,2.3vw,29px)/1.15 Quicksand,system-ui,sans-serif;color:var(--hot);margin-bottom:6px}
+.cav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px clamp(26px,4vw,56px);margin-top:30px}.cav h3{margin-bottom:8px;color:var(--plum)}.cav p{color:#f1e3f5}
+@media(max-width:860px){.app{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "t" "p";grid-template-rows:none}.two,.plan{grid-template-columns:minmax(0,1fr)}.cav,.w{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){body{font-size:16px}.hide{display:none}.b div{grid-template-columns:7.8em minmax(0,1fr) 3em}.cav{grid-template-columns:minmax(0,1fr);gap:24px}nav b{width:100%}nav{gap:0 18px}button,select,input[type=search]{padding:8px 14px}.key{font-size:13px}td,th{padding-right:8px}}
+</style></head><body>
+<main class="band night" style="padding-top:clamp(16px,2vw,26px)"><div class="in">
+<nav aria-label="Sections"><b>MEGI</b><a href="#ranking">Ranking</a><a href="#budget">Budget</a><a href="#tests">Does it work?</a><a href="#limits">Limits</a><a href="#method">Method</a></nav>
+<div class="app"><header><h1>Mapping Nigeria’s period gap</h1>
+<p>In the North West, two in three women get through their period without a pad, tampon or cup. In the South West, it’s one in seven.</p>
+<p class="note">We combined the 2024 national survey with satellite data to see where the gaps are, across all 774 local government areas (LGAs). This is an early version for feedback, so please don’t use it to hand out supplies yet.</p></header>
+<div class="tool"><div class="bar" id="layers" role="group" aria-label="Map layer"></div>
+<svg id="map" role="img" aria-label="Map of Nigeria by local government area. The ranked table below holds the same values."></svg><div class="key" id="key"></div><p class="note" id="about" style="margin-top:10px"></p>
+<section id="weights" hidden style="margin-top:18px"><h3>What matters most to you?</h3><div class="w" id="ws"></div></section>
+<div class="bar" style="margin-top:16px"><select id="state" aria-label="Zoom to a state"></select><input id="find" type="search" list="names" placeholder="Find an LGA" aria-label="Find an LGA"><datalist id="names"></datalist><button id="fade" aria-pressed="false">Fade shakier estimates</button></div></div>
+<aside class="panel" id="panel" aria-live="polite"></aside></div>
+</div></main>
+<section class="band" id="ranking"><div class="in"><div class="top"><div><h2 id="rankt">Where the gap is widest</h2>
+<p class="lead"><span id="ranks"></span> Many of these areas are too close to call, so don’t read much into who sits one place above whom.</p></div>
+<div class="bar"><select id="sort" aria-label="Rank by"><option value="g">Biggest gap first</option><option value="p">Most people affected first</option></select><button id="copy">Copy as CSV</button></div></div>
+<table><thead><tr><th>LGA</th><th>State</th><th class="hide t">Estimate and likely range</th><th class="n">Gap</th><th class="n">90% range</th><th class="n hide">Residents</th></tr></thead><tbody id="rows"></tbody></table>
+<div class="bar" style="margin-top:18px"><button id="more">Show 20 more</button></div></div></section>
+<section class="band" id="budget" style="background:var(--soft)"><div class="in"><h2>How far would your budget go?</h2>
+<p class="lead">Pick an amount and the planner sends it where each naira reaches the most women going without. Our prices are rough, so swap in real quotes if you have them. It’s here to explore ideas, not to recommend funding.</p>
+<div class="plan"><div class="f"><label for="bud"><span>Budget <b id="budo"></b></span><input id="bud" type="range" min="0" max="100" step="1" value="50"></label>
+<label for="prod">What you’d give<select id="prod"><option value="r">One reusable pad set per woman</option><option value="d">A year of disposable pads</option></select></label>
+<div class="pair"><label for="price"><span id="pricel">Price per set (₦)</span><input id="price" type="number" min="1" step="10" value="6000"></label><label for="cov">Women supplied per area (%)<input id="cov" type="number" min="5" max="100" step="5" value="50"></label>
+<label for="del">Delivery and training (% of price)<input id="del" type="number" min="0" max="300" step="5" value="20"></label><label for="rem">Extra for the most remote (%)<input id="rem" type="number" min="0" max="300" step="5" value="40"></label></div>
+<label for="rule">How to choose areas<select id="rule"><option value="map">Use this map’s local estimates</option><option value="state">Use state survey results only</option><option value="even">Spread it evenly across Nigeria</option></select></label></div>
+<div class="res" aria-live="polite"><div><div class="big" id="hit"></div><p id="hitl"></p></div><p id="facts"></p><h3>Same money, three ways to choose</h3><div class="b" id="cmp"></div><p class="note">Women going without who’d be reached, if the map’s estimates are right. We test that properly below.</p><p id="sure"></p><div><button id="show" class="go">See this plan on the map</button></div></div></div></div></section>
+<section class="band"><div class="in two"><div><h2>Targeting makes supplies go further</h2><p>We pretended to know only each zone’s average, then picked which states should get supplies, with enough for 10% of women. Then we checked against the real state results. The bars show how much of the supply would reach women going without.</p><div class="b" id="tt"></div><p class="note">Adding satellite data beat zone results alone by 12 points (95% interval −0.1 to 22, so just short of certain) and did about as well as a wealth survey. The benefit shrinks as budgets grow. We haven’t tested choosing LGAs inside a state.</p></div>
+<div><h2>What it would cost to close the gap</h2><p id="close"></p><div class="cost" id="cost"></div><p class="note">The wide ranges come from prices, pads used, how long a set lasts and delivery, with price mattering most. The number of women depends on the source: WorldPop counts fewer women in the north than the survey’s own weights do.</p><p class="note">We assume supplies reach women at random within an area. Asking women first, or working through schools, could do much better.</p><p class="note">Prices come from <a href="https://sanapads.com/knowledge/period-poverty/costs-nigeria/">one vendor’s 2026 guide</a>, and pad use from the same vendor and a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9518800/">Kenyan costing study</a>. Delivery and remoteness costs are our own guesses. We used ₦1,397 to the dollar, the official rate reported for December 24, 2026.</p></div></div></section>
+<section class="band" id="tests" style="background:var(--soft)"><div class="in"><h2>Can satellites really see this?</h2>
+<p class="lead">Partly. They match a household wealth survey on period products and beat it on toilets. We hid one of Nigeria’s six zones at a time and asked each model to predict the states inside it. A score (R²) of 1 is perfect; 0 is no better than guessing the average.</p>
+<div class="two" id="bars"></div>
+<p style="margin-top:30px">On toilets, the satellite model’s typical miss is 2.5 points smaller than the wealth survey’s (95% interval 0.1 to 4.9). On period products there’s no clear winner, so we can’t say satellites reveal anything that wealth doesn’t already tell us. With only 37 states to test on, these are early signs, not proof.</p></div></section>
+<section class="band night" id="limits"><div class="in"><h2>Before you rely on this</h2><div class="cav">
+<div><h3>Local numbers are estimates</h3><p>The survey only reports by state. For products and toilets, our model spreads each state’s result across its LGAs. Tested from zones down to states, that cut the typical miss from 9.1 to 7.0 points for products and 12.3 to 9.5 for toilets. Nobody has checked it against real LGA data yet.</p></div>
+<div><h3>Privacy and handwashing are state only</h3><p>The model didn’t pass our test for adding local detail to these two, so every LGA simply shows its state’s survey result.</p></div>
+<div><h3>The ranges are probably too narrow</h3><p>They’re based on errors we measured for states, which are bigger and more even than LGAs.</p></div>
+<div><h3>Going without isn’t doing it wrong</h3><p>Most of these women use cloth, which can be safe when it’s washed and dried in private, and the survey counts it as appropriate. The map shows where pads, tampons and cups aren’t reaching people.</p></div>
+<div><h3>Toilets and soap are measured at home</h3><p>They stand in for having somewhere to manage a period. They don’t tell you about schools or clinics.</p></div>
+<div><h3>It’s a place to start</h3><p>Use it to decide where to look first, then check with local organizations and fresh surveys.</p></div></div></div></section>
+<section class="band" id="method"><div class="in"><h2 style="margin-bottom:26px">How we made it</h2><div class="two"><div><h3>The survey</h3><p>Nigeria’s 2024 Demographic and Health Survey asked 39,050 women aged 15 to 49, in 1,400 clusters, between December 2023 and May 2024. We used the state results published through the DHS Program’s public API. Products means women who used no disposable or reusable pad, tampon or cup in their last period. Privacy means no private place to wash and change. Toilets and handwashing count people without the basic level of service.</p><h3>The model</h3><p>A random forest learned from 37 states and 20 satellite and open-data measures, averaged by where people live. We then adjusted each state’s LGAs so that together they match its survey result.</p></div>
+<div><h3>The satellite and open data</h3><p>Sentinel-2 imagery and land cover (ESA WorldCover, 2021), VIIRS nightlights 2024 (Earth Observation Group, via Zenodo), JRC Global Surface Water, WorldPop population 2024, geoBoundaries, and OpenStreetMap roads, pharmacies, clinics, schools and markets. OpenStreetMap has holes in rural areas, so some distances may look longer than they are.</p><h3>Who we are</h3><p>MEGI, the Menstrual Equity Geospatial Initiative, is a project of Adrastea, a student-led research team working toward nonprofit status. <a href="https://missionadrastea.org">missionadrastea.org</a></p><p class="note">Map data © OpenStreetMap contributors (ODbL). Contains modified Copernicus Sentinel data 2021. Survey figures: The DHS Program.</p></div></div></div></section>
+<div id="tip"></div>
+<script src="data.js"></script>
+<script>{
+const D=window.MEGI,$=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const L=[{k:'product_gap',n:'No pad, tampon or cup',s:'Period products',b:[20,40,60,80],a:'Women aged 15 to 49 who used no pad, tampon or cup in their last period. Local detail is our estimate.'},
+{k:'toilet_gap',n:'No basic toilet',s:'Toilets',b:[30,45,60,75],a:'People without a decent toilet of their own at home. Local detail is our estimate.'},
+{k:'privacy_gap',n:'No private place to wash',s:'Privacy',b:[2,4,6,10],a:'Women with no private place to wash and change during their last period. State survey results only.'},
+{k:'handwash_gap',n:'No soap and water',s:'Handwashing',b:[30,50,70,90],a:'People with nowhere at home to wash their hands with soap and water. State survey results only.'}];
+const PL={k:'plan',n:'Your budget plan',s:'Budget plan',b:[5,50,80,95],a:'We ran your plan 200 times, allowing for errors in our estimates. Brighter areas got funded more often, so they’re safer picks.'};
+const order=['product_gap','privacy_gap','toilet_gap','handwash_gap'];L.forEach(l=>l.i=order.indexOf(l.k));
+const C={k:'combined',n:'Combined score',s:'All combined',b:[20,30,40,50],a:'All four gaps averaged into one score from 0 to 100. It can hide what’s driving a hotspot, so check the separate layers too.'};
+const A=D.lga.map((r,i)=>({i,name:r[0],st:D.states[r[1]],pop:r[2],conf:r[3],v:r.slice(4,8),p:r[8]}));
+let prob=[],cur=L[0],sel=null,state='',shown=10,w=[1,1,1,1];
+const val=a=>cur===PL?prob[a.i]:cur===C?a.v.reduce((s,x,j)=>s+x[0]*w[j],0)/(w.reduce((s,x)=>s+x,0)||1):a.v[cur.i][0];
+const cls=v=>cur.b.filter(t=>v>=t).length,f=v=>v>0&&v<10?v.toFixed(1):Math.round(v)+'',rng=x=>f(x[1])+' to '+f(x[2])+'%';
+const FULL='0 0 1530 1235',map=$('map');
+map.setAttribute('viewBox',FULL);
+map.innerHTML=A.map(a=>`<path class="l" data-i="${a.i}" d="${a.p}"/>`).join('')+Object.values(D.SP).map(p=>`<path class="s" d="${p}"/>`).join('');
+const P=[...map.querySelectorAll('.l')];
+function box(){if(!state)return FULL;let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;A.forEach(a=>{if(a.st===state){const b=P[a.i].getBBox();x0=Math.min(x0,b.x);y0=Math.min(y0,b.y);x1=Math.max(x1,b.x+b.width);y1=Math.max(y1,b.y+b.height)}});let W=x1-x0,H=y1-y0,m=Math.max(W,H)*.08;W+=2*m;H+=2*m;const R=1530/1235,w2=Math.max(W,H*R),h2=w2/R;return[(x0+x1-w2)/2,(y0+y1-h2)/2,w2,h2].join(' ')}
+const list=()=>{const s=$('sort').value,k=a=>s==='p'?val(a)*a.pop:val(a);return A.filter(a=>!state||a.st===state).sort((x,y)=>k(y)-k(x))};
+function draw(){
+ const fade=$('fade').getAttribute('aria-pressed')==='true';
+ A.forEach(a=>{const e=P[a.i];e.style.fill=`var(--c${cls(val(a))})`;e.setAttribute('class','l'+((state&&a.st!==state)||(fade&&a.conf)?' dim':'')+(a===sel?' sel':''))});
+ const top=map.lastElementChild;if(top.classList.contains('l'))map.insertBefore(top,map.querySelector('.s'));if(sel)map.append(P[sel.i]); // selected outline sits above state borders
+ document.querySelectorAll('#layers button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===cur.k));
+ const u=cur===C?'':'%',b=cur.b;$('key').innerHTML=[`under ${b[0]}${u}`,...b.slice(0,3).map((x,j)=>`${x} to ${b[j+1]}${u}`),`${b[3]}${u} or more`].map((t,j)=>`<span><i style="background:var(--c${j})"></i>${t}</span>`).join('');
+ $('about').textContent=cur.a;$('weights').hidden=cur!==C;table();panel()}
+function table(){const l=list();$('rankt').textContent=(state?state+': w':'W')+(cur===PL?'here the money would go most often':'here the gap is widest');$('ranks').textContent=cur===PL?'How often each area gets funded in your plan.':cur===C?'Ranked by combined score.':'Showing: '+cur.n.toLowerCase()+'.';
+ $('rows').innerHTML=l.slice(0,shown).map(a=>`<tr><td><button data-i="${a.i}">${esc(a.name)}</button></td><td>${esc(a.st)}</td><td class="hide t"><div class="trk">${cur.i===undefined?'':`<i style="left:${a.v[cur.i][1]}%;width:${a.v[cur.i][2]-a.v[cur.i][1]}%"></i>`}<u style="left:${val(a)}%"></u></div></td><td class="n"><b>${f(val(a))}${cur===C?'':'%'}</b></td><td class="n">${cur.i===undefined?'–':rng(a.v[cur.i])}</td><td class="n hide">${a.pop.toLocaleString('en')}</td></tr>`).join('');$('more').hidden=shown>=l.length}
+function panel(){const a=sel,s=a?a.st:state;let h='';
+ if(!s){h=`<h3>${esc((cur===PL?L[0]:cur).n)}, by zone</h3><div class="b">${Object.entries(D.Z).map(([z,v])=>[z,cur===C?v.reduce((n,x,j)=>n+x*w[j],0)/(w.reduce((n,x)=>n+x,0)||1):v[(cur.i===undefined?L[0]:cur).i]]).sort((x,y)=>y[1]-x[1]).map(([z,v])=>`<div><span>${z}</span><span><i style="width:${Math.min(100,v)}%;background:var(--c3)"></i></span><b>${f(v)}${cur===C?'':'%'}</b></div>`).join('')}</div><small>These come straight from the survey. Tap anywhere on the map for a local estimate.</small>`}
+ else{const S=D.S[s];h=`<div><h3>${esc(a?a.name:s)}</h3><small>${a?esc(s)+(s==='FCT Abuja'?'':' State')+', about '+a.pop.toLocaleString('en')+' residents':esc(S.zone)+' zone, '+S.n.toLocaleString('en')+' women asked'}</small></div>`+L.map(l=>{const x=a?a.v[l.i]:[S.v[l.i]],m=D.info[l.k].passed;return`<div class="r"><div><span>${l.n}</span><b>${f(x[0])}%</b></div><div class="trk">${a?`<i style="left:${x[1]}%;width:${x[2]-x[1]}%"></i>`:''}<u style="left:${x[0]}%"></u></div><small>${a?(m?`likely ${rng(x)}. State survey: ${f(S.v[l.i])}%`:`state survey result. This LGA could be ${rng(x)}`):'survey result'}</small></div>`}).join('')+
+ (a?`<p class="note">${['This area looks like places our model learned from.','Parts of this area are unlike anything our model learned from, so take extra care.','This area is very different from what our model learned from, like a packed city or very remote land. Don’t lean on this one.'][a.conf]}</p>`:'')+`<button id="clr">Back to all of Nigeria</button>`}
+ $('panel').innerHTML=h;const c=$('clr');if(c)c.onclick=()=>{sel=null;setState('')}}
+function setState(s){state=s;shown=10;$('state').value=s;map.setAttribute('viewBox',box());draw()}
+function pick(a){sel=a;if(state&&a.st!==state)state='',$('state').value='',map.setAttribute('viewBox',FULL);draw()}
+$('layers').innerHTML=[...L,C,PL].map(l=>`<button data-k="${l.k}">${l.s}</button>`).join('');
+$('layers').onclick=e=>{const k=e.target.dataset.k;if(k){cur=[...L,C,PL].find(l=>l.k===k);draw()}};
+$('state').innerHTML='<option value="">All of Nigeria</option>'+D.states.map(s=>`<option>${esc(s)}</option>`).join('');$('state').onchange=e=>{sel=null;setState(e.target.value)};
+$('names').innerHTML=A.map(a=>`<option value="${esc(a.name+', '+a.st)}">`).join('');
+$('find').oninput=e=>{const q=e.target.value.trim().toLowerCase(),a=A.find(a=>(a.name+', '+a.st).toLowerCase()===q);if(a){sel=a;setState(a.st)}};
+$('find').onkeydown=e=>{if(e.key==='Enter'){const q=e.target.value.trim().toLowerCase(),a=q&&A.find(a=>a.name.toLowerCase().startsWith(q));if(a){sel=a;setState(a.st)}}};
+$('fade').onclick=e=>{const b=e.currentTarget;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');draw()};
+$('sort').onchange=()=>{shown=10;table()};$('more').onclick=()=>{shown+=20;table()};
+$('rows').onclick=e=>{const i=e.target.dataset.i;if(i){sel=A[i];setState(sel.st);map.scrollIntoView({block:'center'})}};
+$('copy').onclick=async e=>{const b=e.currentTarget,t='lga,state,layer,gap,low,high,residents\n'+list().slice(0,shown).map(a=>[`"${a.name}"`,`"${a.st}"`,cur.k,val(a).toFixed(1),cur.i===undefined?'':a.v[cur.i][1],cur.i===undefined?'':a.v[cur.i][2],a.pop].join(',')).join('\n');try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch{b.textContent='Copy was blocked'}setTimeout(()=>b.textContent='Copy as CSV',1800)};
+$('ws').innerHTML=L.map(l=>`<label for="w${l.i}">${l.s}: <b id="o${l.i}">1</b><input id="w${l.i}" type="range" min="0" max="3" step="1" value="1"></label>`).join('');
+$('ws').oninput=e=>{const i=+e.target.id[1];w[i]=+e.target.value;$('o'+i).textContent=w[i];draw()};
+map.onclick=e=>{const i=e.target.dataset.i;if(i)pick(A[i])};
+map.onpointermove=e=>{const i=e.target.dataset.i,t=$('tip');if(!i||e.pointerType==='touch'){t.style.display='none';return}const a=A[i];t.textContent=`${a.name}, ${a.st}: ${f(val(a))}${cur===C?'':'%'}`;t.style.display='block';t.style.left=Math.min(e.clientX+14,innerWidth-250)+'px';t.style.top=e.clientY+16+'px'};map.onpointerleave=()=>$('tip').style.display='none';
+const R2=D.R2;
+$('bars').innerHTML=L.map(l=>`<div><h3>${l.n}</h3><div class="b">${['Wealth survey','Satellite data','Night lights only'].map((n,j)=>{const v=R2[l.k][j];return`<div><span>${n}</span><span><i style="width:${Math.max(0,v)*100}%;background:var(--${j===1?'hot':'c2'})"></i></span><b>${v.toFixed(2).replace('-','−')}</b></div>`}).join('')}</div></div>`).join('');
+// ---- budget planner
+const FN=D.fin.summary,FA=D.fin.assumptions,fx=FA.naira_per_usd.base,std={price:()=>$('prod').value==='d'?FA.pad_price_naira.base:FA.reusable_set_naira.base,cov:()=>50,del:()=>20,rem:()=>40},num=(i,lo,hi)=>{const t=$(i).value.trim(),x=t===''||!isFinite(t)?std[i]():+t;return Math.min(hi,Math.max(lo,x))}; // blank box = default
+const mon=n=>n>=1e9?'₦'+(n/1e9).toFixed(n<1e10?1:0)+' billion':'₦'+Math.round(n/1e6)+' million',usd=n=>'$'+(n/fx/1e6).toFixed(n/fx<1e7?1:0)+' million',ppl=n=>n>=1e6?(n/1e6).toFixed(1)+' million':(Math.round(n/1000)*1000).toLocaleString('en');
+const lo=x=>Math.log((x+.5)/(100.5-x)),il=z=>Math.min(100,Math.max(0,101/(1+Math.exp(-z))-.5));
+let seed=7;const rnd=()=>{seed=Math.imul(seed,1664525)+1013904223>>>0;return(seed+.5)/4294967296},gau=()=>Math.sqrt(-2*Math.log(rnd()))*Math.cos(2*Math.PI*rnd());
+const G=A.map(a=>a.v[0][0]),SG=A.map(a=>D.S[a.st].v[0]),SD=A.map(a=>(lo(a.v[0][2])-lo(a.v[0][1]))/3.29);
+const DR=Array.from({length:200},()=>{const e=A.map((a,i)=>gau()*SD[i]),m={};A.forEach((a,i)=>{const q=m[a.st]=m[a.st]||[0,0];q[0]+=e[i]*D.F[i][0];q[1]+=D.F[i][0]});return A.map((a,i)=>il(lo(G[i])+e[i]-m[a.st][0]/m[a.st][1]))}); // errors cancel within a state, because its total is surveyed
+const budget=()=>Math.round(1e8*10**(3*$('bud').value/100)/1e8)*1e8;
+function fund(g,cost,cov,bud){const o=A.map((a,i)=>i).sort((x,y)=>g[y]/cost[y]-g[x]/cost[x]),k=new Float64Array(A.length);for(const i of o){const n=Math.min(D.F[i][0]*cov,bud/cost[i]);k[i]=n;bud-=n*cost[i];if(bud<=1)break}return k}
+function plan(){const pr=num('price',1,1e6)*($('prod').value==='d'?FA.pads_per_cycle.base*FA.cycles_per_year.base:1),dl=num('del',0,300)/100,rm=num('rem',0,300)/100,cov=num('cov',5,100)/100,bud=budget();
+ const cost=D.F.map(x=>pr*(1+dl+rm*x[1])),even=()=>{const t=D.F.reduce((s,x,i)=>s+x[0]*cost[i],0),q=Math.min(cov,bud/t);return D.F.map(x=>x[0]*q)};
+ const K={map:fund(G,cost,cov,bud),state:fund(SG,cost,cov,bud),even:even()},sum=(k,g)=>k.reduce((s,n,i)=>s+n*(g?G[i]/100:1),0),r=$('rule').value,k=K[r],kits=sum(k),hit=sum(k,1),spent=k.reduce((s,n,i)=>s+n*cost[i],0),ar=[...k].filter(n=>n>1).length;
+ $('budo').textContent=mon(bud)+', about '+usd(bud);$('hit').textContent=ppl(hit);const hs=DR.map(g=>k.reduce((q,n,i)=>q+n*g[i]/100,0)).sort((x,y)=>x-y);
+ $('hitl').textContent='women going without would be reached. That’s '+Math.round(hit/kits*100)+'% of the '+ppl(kits)+' women supplied.';
+ $('facts').textContent='It works out at ₦'+Math.round(spent/hit).toLocaleString('en')+' (about $'+(spent/hit/fx).toFixed(2)+') for each of them, across '+ar+(ar===1?' area':' areas')+'. Allowing for errors in our estimates, the number reached could be '+ppl(hs[10])+' to '+ppl(hs[189])+'.'+(spent<bud*.99?' You’d run out of areas before money, with '+mon(bud-spent)+' left over.':'');
+ const mx=Math.max(...Object.values(K).map(x=>sum(x,1)));$('cmp').innerHTML=[['map','This map'],['state','State survey'],['even','Spread evenly']].map(([q,n])=>`<div><span>${n}</span><span><i style="width:${sum(K[q],1)/mx*100}%;background:var(--${q===r?'hot':'c2'})"></i></span><b>${sum(K[q],1)>=1e6?(sum(K[q],1)/1e6).toFixed(1)+'m':Math.round(sum(K[q],1)/1000)+'k'}</b></div>`).join('');
+ const c=new Float64Array(A.length);if(r==='map')for(const g of DR)fund(g,cost,cov,bud).forEach((n,i)=>{if(n>1)c[i]++});else k.forEach((n,i)=>{if(n>1)c[i]=200});prob=[...c].map(x=>x/2);
+ const s8=prob.filter(x=>x>=80).length;$('sure').innerHTML=r!=='map'?'':ar===1?`This plan funds a single area, and it ${s8?'is':'isn’t'} a safe pick: ${s8?'it holds up in at least':'another area could easily deserve the money more. A safe pick holds up in at least'} 80% of 200 reruns that allow for errors in our estimates.`:`<b>${s8} of the ${ar} funded areas</b> ${s8===1?'is a safer pick':'are safer picks'}, still funded in at least 80% of 200 reruns that allow for errors in our estimates.`;
+ if(cur===PL)draw()}
+$('prod').onchange=()=>{const d=$('prod').value==='d';$('price').value=d?FA.pad_price_naira.base:FA.reusable_set_naira.base;$('pricel').textContent=d?'Price per pad (₦)':'Price per set (₦)';plan()};
+['bud','price','cov','del','rem'].forEach(i=>$(i).oninput=plan);$('rule').onchange=plan;$('show').onclick=()=>{cur=PL;sel=null;setState('');map.scrollIntoView({block:'center'})};
+$('tt').innerHTML=[['even','Spread evenly'],['zone survey only','Zone survey'],['zone + wealth survey','+ wealth survey'],['zone + satellite','+ satellite data'],['perfect knowledge','Perfect answer']].map(([q,n])=>`<div><span>${n}</span><span><i style="width:${D.test[q]}%;background:var(--${q==='zone + satellite'?'hot':'c2'})"></i></span><b>${Math.round(D.test[q])}%</b></div>`).join('');
+const bn=n=>Math.round(n/1e9);$('close').textContent=`Between ${Math.round(FN.women_without/1e6)} and ${Math.round(FN.women_without_survey_weights/1e6)} million women aged 15 to 49 go without. Reaching every one of them would take roughly this much each year:`;
+$('cost').innerHTML=[['reusable','cost_reusable_survey_weights','with reusable pad sets'],['disposable','cost_disposable_survey_weights','with disposable pads']].map(([k,s,n])=>`<div><b>₦${bn(FN[k].base)}–${bn(FN[s])} billion</b>${n}, or anywhere from ₦${bn(FN[k].p5)} to ${bn(FN[k].p95)} billion if our assumptions are off</div>`).join('');
+plan();draw()}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&c!==b){e.value=b;if(e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))}})})</script></body></html>

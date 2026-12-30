@@ -1,0 +1,11 @@
+{
+ "naira_per_usd": {"base": 1397, "source": "Official market average, 24 December 2026 (news reports of CBN data)", "strength": "good"},
+ "pad_price_naira": {"low": 80, "base": 120, "high": 250, "source": "Nigerian vendor price guide, February 2026: basic pads 80-150, mid-range 150-250", "strength": "weak: a vendor's statement, not a survey"},
+ "pads_per_cycle": {"low": 8, "base": 12, "high": 16, "source": "Vendor guide 8-12; Kenya trial costing uses 16 as an upper bound (Babagoli et al. 2022)", "strength": "fair"},
+ "cycles_per_year": {"base": 12, "source": "Simplification", "strength": "assumption"},
+ "reusable_set_naira": {"low": 3500, "base": 6000, "high": 20000, "source": "Nigerian vendor pages, 2026: sets quoted anywhere from 1,800 to 25,000", "strength": "weak: quoted prices disagree widely"},
+ "reusable_life_years": {"low": 1, "base": 2, "high": 3, "source": "Common product claims, not tested", "strength": "assumption"},
+ "delivery_share": {"low": 0.1, "base": 0.2, "high": 0.4, "source": "MEGI assumption: delivery and training as a share of product cost in the best-connected areas", "strength": "assumption"},
+ "remote_extra_share": {"low": 0.1, "base": 0.4, "high": 0.8, "source": "MEGI assumption: extra share in the areas farthest from a major road", "strength": "assumption"},
+ "minimum_wage_naira_month": {"base": 70000, "source": "National Minimum Wage (Amendment) Act 2024", "strength": "good, but most informal workers are not covered"}
+}

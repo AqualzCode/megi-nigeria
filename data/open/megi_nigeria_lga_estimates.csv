@@ -1,0 +1,775 @@
+lga_id,lga,state,zone,population,product_gap,product_gap_low,product_gap_high,product_gap_detail,privacy_gap,privacy_gap_low,privacy_gap_high,privacy_gap_detail,toilet_gap,toilet_gap_low,toilet_gap_high,toilet_gap_detail,handwash_gap,handwash_gap_low,handwash_gap_high,handwash_gap_detail,combined_score,unusual_share,confidence
+84004449B97220932045345,Eastern Obolo,Akwa Ibom,South South,26676.0,33.52,15.61,57.7,lga_model,0.8,0.0,4.28,state_survey,62.5,41.38,79.8,lga_model,72.0,16.23,97.49,state_survey,42.2,0.1,standard
+84004449B23898135980756,Ekeremor,Bayelsa,South South,143190.0,49.65,26.8,72.65,lga_model,4.8,1.39,13.5,state_survey,66.4,45.55,82.44,lga_model,95.4,58.11,100.0,state_survey,54.06,0.15,medium
+84004449B79343012301454,Degema,Rivers,South South,32445.0,36.32,17.49,60.4,lga_model,0.9,0.0,4.04,state_survey,55.44,34.6,74.56,lga_model,15.4,0.95,70.76,state_survey,27.01,0.15,medium
+84004449B50694594493004,Andoni,Rivers,South South,77275.0,31.3,14.44,54.94,lga_model,0.9,0.0,4.04,state_survey,54.87,34.09,74.12,lga_model,15.4,0.95,70.76,state_survey,25.62,0.05,standard
+84004449B2731272860047,Akpabuyo,Cross River,South South,206640.0,25.08,10.96,47.31,lga_model,1.2,0.0,5.13,state_survey,80.48,63.39,90.88,lga_model,93.3,48.28,99.95,state_survey,50.01,0.2,medium
+84004449B48458945930175,Oron,Akwa Ibom,South South,166310.0,12.93,4.97,28.91,lga_model,0.8,0.0,4.28,state_survey,49.45,29.28,69.8,lga_model,72.0,16.23,97.49,state_survey,33.8,0.0,standard
+84004449B17343096276614,Bakassi,Cross River,South South,42194.0,49.27,26.59,72.24,lga_model,1.2,0.0,5.13,state_survey,82.18,65.93,91.8,lga_model,93.3,48.28,99.95,state_survey,56.49,0.15,medium
+84004449B49219245637240,Calabar South,Cross River,South South,419830.0,14.53,5.75,31.48,lga_model,1.2,0.0,5.13,state_survey,52.36,31.67,72.28,lga_model,93.3,48.28,99.95,state_survey,40.35,0.05,standard
+84004449B52265122822920,Udung Uko,Akwa Ibom,South South,23972.0,19.59,8.07,39.84,lga_model,0.8,0.0,4.28,state_survey,60.51,39.36,78.4,lga_model,72.0,16.23,97.49,state_survey,38.23,0.15,medium
+84004449B84687177005066,Southern Ijaw,Bayelsa,South South,218170.0,30.83,14.09,54.53,lga_model,4.8,1.39,13.5,state_survey,57.56,36.49,76.25,lga_model,95.4,58.11,100.0,state_survey,47.15,0.15,medium
+84004449B76564266679550,Iwajowa,Oyo,South West,114850.0,25.15,10.93,47.57,lga_model,4.8,1.43,13.21,state_survey,85.17,70.77,93.3,lga_model,18.5,1.3,75.04,state_survey,33.41,0.2,medium
+84004449B60095048713484,Ibarapa North,Oyo,South West,96609.0,18.18,7.42,37.59,lga_model,4.8,1.43,13.21,state_survey,82.33,66.32,91.82,lga_model,18.5,1.3,75.04,state_survey,30.95,0.05,standard
+84004449B32369631315792,Okrika,Rivers,South South,235130.0,19.9,8.31,40.02,lga_model,0.9,0.0,4.04,state_survey,43.93,24.96,64.81,lga_model,15.4,0.95,70.76,state_survey,20.03,0.1,standard
+84004449B69379291163462,Imeko Afon,Ogun,South West,135730.0,40.68,20.26,64.85,lga_model,3.3,0.82,9.92,state_survey,71.44,51.52,85.58,lga_model,86.7,32.82,99.27,state_survey,50.53,0.1,standard
+84004449B4142757788176,Ibeno,Akwa Ibom,South South,98308.0,24.6,10.6,46.93,lga_model,0.8,0.0,4.28,state_survey,54.67,33.81,74.04,lga_model,72.0,16.23,97.49,state_survey,38.02,0.05,standard
+84004449B6033324400865,Nembe,Bayelsa,South South,70255.0,42.04,21.18,66.12,lga_model,4.8,1.39,13.5,state_survey,57.66,36.58,76.33,lga_model,95.4,58.11,100.0,state_survey,49.98,0.15,medium
+84004449B21711605797431,Ilaje,Ondo,South West,421740.0,34.13,15.99,58.34,lga_model,4.2,1.15,12.2,state_survey,68.39,47.76,83.74,lga_model,78.4,21.48,98.34,state_survey,46.28,0.2,medium
+84004449B37330022856675,Brass,Bayelsa,South South,59175.0,48.37,25.8,71.61,lga_model,4.8,1.39,13.5,state_survey,61.78,40.64,79.3,lga_model,95.4,58.11,100.0,state_survey,52.59,0.15,medium
+84004449B71293563853255,Warri North,Delta,South South,74875.0,36.52,17.45,60.86,lga_model,0.6,0.0,3.31,state_survey,49.43,29.29,69.75,lga_model,54.8,8.24,94.36,state_survey,35.34,0.2,medium
+84004449B18060055469389,Ese Odo,Ondo,South West,125090.0,32.69,15.12,56.76,lga_model,4.2,1.15,12.2,state_survey,72.65,52.87,86.38,lga_model,78.4,21.48,98.34,state_survey,46.98,0.25,medium
+84004449B41901767533341,Jalingo,Taraba,North East,337230.0,23.36,10.08,44.93,lga_model,15.3,5.87,33.65,state_survey,47.1,27.36,67.77,lga_model,97.7,69.73,100.0,state_survey,45.87,0.0,standard
+84004449B61674350075823,Burutu,Delta,South South,124500.0,33.46,15.58,57.62,lga_model,0.6,0.0,3.31,state_survey,51.47,31.01,71.45,lga_model,54.8,8.24,94.36,state_survey,35.08,0.15,medium
+84004449B9706684048122,Girei,Adamawa,North East,202140.0,54.58,31.06,76.25,lga_model,11.8,4.33,27.47,state_survey,60.48,39.45,78.3,lga_model,69.0,14.39,97.04,state_survey,48.96,0.0,standard
+84004449B17967373702545,Yorro,Taraba,North East,114610.0,53.82,30.37,75.72,lga_model,15.3,5.87,33.65,state_survey,73.18,53.59,86.69,lga_model,97.7,69.73,100.0,state_survey,60.0,0.1,standard
+84004449B25202437332830,Ardo-Kola,Taraba,North East,169580.0,64.86,40.88,83.23,lga_model,15.3,5.87,33.65,state_survey,75.08,56.02,87.81,lga_model,97.7,69.73,100.0,state_survey,63.24,0.0,standard
+84004449B50093914212992,Yola North,Adamawa,North East,355780.0,23.91,10.38,45.64,lga_model,11.8,4.33,27.47,state_survey,43.95,24.99,64.82,lga_model,69.0,14.39,97.04,state_survey,37.17,0.05,standard
+84004449B22241381270570,Yola South,Adamawa,North East,442520.0,30.98,14.3,54.49,lga_model,11.8,4.33,27.47,state_survey,44.61,25.5,65.42,lga_model,69.0,14.39,97.04,state_survey,39.1,0.0,standard
+84004449B22707724153528,Mbo,Akwa Ibom,South South,58935.0,29.32,13.17,52.9,lga_model,0.8,0.0,4.28,state_survey,65.67,44.76,81.96,lga_model,72.0,16.23,97.49,state_survey,41.95,0.05,standard
+84004449B15300816341396,Lau,Taraba,North East,109940.0,65.6,41.66,83.68,lga_model,15.3,5.87,33.65,state_survey,77.29,58.98,89.08,lga_model,97.7,69.73,100.0,state_survey,63.97,0.05,standard
+84004449B17712443682325,Ibarapa Central,Oyo,South West,113750.0,21.43,9.01,42.45,lga_model,4.8,1.43,13.21,state_survey,77.66,59.57,89.25,lga_model,18.5,1.3,75.04,state_survey,30.6,0.0,standard
+84004449B3059343593309,Abeokuta North,Ogun,South West,246960.0,22.9,9.78,44.48,lga_model,3.3,0.82,9.92,state_survey,45.75,26.36,66.48,lga_model,86.7,32.82,99.27,state_survey,39.66,0.0,standard
+84004449B3331504031221,Bonny,Rivers,South South,210530.0,19.3,8.02,39.12,lga_model,0.9,0.0,4.04,state_survey,47.96,28.14,68.43,lga_model,15.4,0.95,70.76,state_survey,20.89,0.1,standard
+84004449B72564122436211,Warri South-West,Delta,South South,33901.0,31.57,14.46,55.51,lga_model,0.6,0.0,3.31,state_survey,51.42,30.97,71.41,lga_model,54.8,8.24,94.36,state_survey,34.6,0.15,medium
+84004449B53921324408136,Warri South,Delta,South South,480710.0,10.31,3.83,24.02,lga_model,0.6,0.0,3.31,state_survey,28.05,14.07,47.92,lga_model,54.8,8.24,94.36,state_survey,23.44,0.0,standard
+84004449B86067996404952,Akuku Toru,Rivers,South South,73129.0,35.2,16.79,59.24,lga_model,0.9,0.0,4.04,state_survey,53.18,32.56,72.78,lga_model,15.4,0.95,70.76,state_survey,26.17,0.1,standard
+84004449B16179092933999,Isokan,Osun,South West,127550.0,18.06,7.29,37.62,lga_model,1.0,0.0,5.26,state_survey,55.65,34.67,74.82,lga_model,54.2,8.04,94.23,state_survey,32.23,0.0,standard
+84004449B61520207581850,Irewole,Osun,South West,154800.0,18.82,7.65,38.79,lga_model,1.0,0.0,5.26,state_survey,55.25,34.31,74.51,lga_model,54.2,8.04,94.23,state_survey,32.32,0.0,standard
+84004449B27035612136824,Essien Udim,Akwa Ibom,South South,341570.0,20.5,8.52,41.19,lga_model,0.8,0.0,4.28,state_survey,67.58,46.88,83.2,lga_model,72.0,16.23,97.49,state_survey,40.22,0.05,standard
+84004449B98060228987327,Onna,Akwa Ibom,South South,104380.0,25.16,10.9,47.68,lga_model,0.8,0.0,4.28,state_survey,65.11,44.14,81.58,lga_model,72.0,16.23,97.49,state_survey,40.77,0.05,standard
+84004449B44643250914735,Udenu,Enugu,South East,345180.0,13.87,5.42,30.47,lga_model,9.9,3.49,23.99,state_survey,61.66,40.49,79.24,lga_model,86.0,31.32,99.21,state_survey,42.86,0.15,medium
+84004449B17504212451884,Ogu Bolo,Rivers,South South,77365.0,19.79,8.26,39.86,lga_model,0.9,0.0,4.04,state_survey,47.47,27.74,68.01,lga_model,15.4,0.95,70.76,state_survey,20.89,0.15,medium
+84004449B31301553910276,Enugu South,Enugu,South East,276160.0,12.14,4.65,27.38,lga_model,9.9,3.49,23.99,state_survey,42.53,23.79,63.63,lga_model,86.0,31.32,99.21,state_survey,37.64,0.05,standard
+84004449B3183055854823,Ikot Ekpene,Akwa Ibom,South South,427070.0,14.19,5.54,31.12,lga_model,0.8,0.0,4.28,state_survey,46.69,27.04,67.41,lga_model,72.0,16.23,97.49,state_survey,33.42,0.0,standard
+84004449B87127701854971,Nsit Ubium,Akwa Ibom,South South,154190.0,24.0,10.29,46.13,lga_model,0.8,0.0,4.28,state_survey,60.2,39.06,78.18,lga_model,72.0,16.23,97.49,state_survey,39.25,0.1,standard
+84004449B33822772418490,Urue Offong/Oruko,Akwa Ibom,South South,51261.0,21.99,9.26,43.34,lga_model,0.8,0.0,4.28,state_survey,63.11,42.02,80.23,lga_model,72.0,16.23,97.49,state_survey,39.48,0.2,medium
+84004449B19357537557651,Abak,Akwa Ibom,South South,286840.0,15.04,5.92,32.58,lga_model,0.8,0.0,4.28,state_survey,58.49,37.38,76.94,lga_model,72.0,16.23,97.49,state_survey,36.58,0.0,standard
+84004449B63015305144701,Nkanu East,Enugu,South East,231990.0,29.65,13.41,53.17,lga_model,9.9,3.49,23.99,state_survey,74.76,55.56,87.63,lga_model,86.0,31.32,99.21,state_survey,50.08,0.0,standard
+84004449B496532855901,Igbo-Eze-South,Enugu,South East,346510.0,12.26,4.7,27.59,lga_model,9.9,3.49,23.99,state_survey,56.93,35.86,75.8,lga_model,86.0,31.32,99.21,state_survey,41.27,0.15,medium
+84004449B21719285579127,Nsukka,Enugu,South East,444530.0,16.09,6.44,34.22,lga_model,9.9,3.49,23.99,state_survey,59.65,38.48,77.81,lga_model,86.0,31.32,99.21,state_survey,42.91,0.0,standard
+84004449B34443433677287,Tai,Rivers,South South,135940.0,19.45,8.09,39.36,lga_model,0.9,0.0,4.04,state_survey,58.09,37.09,76.57,lga_model,15.4,0.95,70.76,state_survey,23.46,0.0,standard
+84004449B29044308220461,Ife North,Osun,South West,141660.0,18.21,7.36,37.85,lga_model,1.0,0.0,5.26,state_survey,60.76,39.59,78.6,lga_model,54.2,8.04,94.23,state_survey,33.54,0.1,standard
+84004449B80071942975334,Ayedade,Osun,South West,198310.0,27.88,12.3,51.29,lga_model,1.0,0.0,5.26,state_survey,65.1,44.11,81.59,lga_model,54.2,8.04,94.23,state_survey,37.05,0.1,standard
+84004449B27620470058359,Ayedire,Osun,South West,88733.0,26.34,11.46,49.35,lga_model,1.0,0.0,5.26,state_survey,62.63,41.5,79.91,lga_model,54.2,8.04,94.23,state_survey,36.04,0.05,standard
+84004449B77895349003618,Ahoada East,Rivers,South South,364170.0,19.68,8.21,39.7,lga_model,0.9,0.0,4.04,state_survey,51.39,31.01,71.33,lga_model,15.4,0.95,70.76,state_survey,21.84,0.0,standard
+84004449B88404221074157,Iseyin,Oyo,South West,348880.0,18.32,7.48,37.8,lga_model,4.8,1.43,13.21,state_survey,78.35,60.52,89.64,lga_model,18.5,1.3,75.04,state_survey,29.99,0.0,standard
+84004449B94824596250532,Itesiwaju,Oyo,South West,136590.0,29.63,13.38,53.18,lga_model,4.8,1.43,13.21,state_survey,85.92,71.98,93.69,lga_model,18.5,1.3,75.04,state_survey,34.71,0.1,standard
+84004449B64506251287847,Kajola,Oyo,South West,148880.0,19.41,8.01,39.48,lga_model,4.8,1.43,13.21,state_survey,77.28,59.05,89.04,lga_model,18.5,1.3,75.04,state_survey,30.0,0.05,standard
+84004449B5571246990478,Nkanu West,Enugu,South East,189430.0,26.41,11.61,49.18,lga_model,9.9,3.49,23.99,state_survey,73.48,53.93,86.88,lga_model,86.0,31.32,99.21,state_survey,48.95,0.0,standard
+84004449B30662020041768,Afikpo North,Ebonyi,South East,161960.0,18.65,7.72,38.04,lga_model,3.4,0.89,9.94,state_survey,83.26,67.26,92.48,lga_model,53.8,7.91,94.14,state_survey,39.78,0.0,standard
+84004449B21261046620873,Donga,Taraba,North East,233420.0,46.56,24.57,69.95,lga_model,15.3,5.87,33.65,state_survey,81.97,65.7,91.65,lga_model,97.7,69.73,100.0,state_survey,60.38,0.1,standard
+84004449B75829791201896,Oji-River,Enugu,South East,215030.0,23.63,10.15,45.51,lga_model,9.9,3.49,23.99,state_survey,72.03,52.11,86.01,lga_model,86.0,31.32,99.21,state_survey,47.89,0.05,standard
+84004449B9846768535291,Oyun,Kwara,North Central,88251.0,40.46,20.27,64.4,lga_model,4.0,1.11,11.47,state_survey,74.13,54.89,87.21,lga_model,98.7,80.04,100.0,state_survey,54.32,0.0,standard
+84004449B61116944198945,Ogbia,Bayelsa,South South,301280.0,18.25,7.47,37.66,lga_model,4.8,1.39,13.5,state_survey,54.6,33.74,73.99,lga_model,95.4,58.11,100.0,state_survey,43.26,0.1,standard
+84004449B9050210698698,Asari-Toru,Rivers,South South,40364.0,24.39,10.6,46.37,lga_model,0.9,0.0,4.04,state_survey,51.48,31.08,71.4,lga_model,15.4,0.95,70.76,state_survey,23.04,0.15,medium
+84004449B522177757348,Uyo,Akwa Ibom,South South,960460.0,10.58,3.94,24.56,lga_model,0.8,0.0,4.28,state_survey,41.87,23.33,62.97,lga_model,72.0,16.23,97.49,state_survey,31.31,0.05,standard
+84004449B56690279149675,Ikono,Akwa Ibom,South South,166670.0,30.3,13.72,54.05,lga_model,0.8,0.0,4.28,state_survey,71.1,51.01,85.42,lga_model,72.0,16.23,97.49,state_survey,43.55,0.1,standard
+84004449B46396512293260,Baruten,Kwara,North Central,338040.0,56.45,32.74,77.58,lga_model,4.0,1.11,11.47,state_survey,75.57,56.76,88.05,lga_model,98.7,80.04,100.0,state_survey,58.68,0.2,medium
+84004449B7836512197395,Lagelu,Oyo,South West,709410.0,7.94,2.84,19.26,lga_model,4.8,1.43,13.21,state_survey,54.41,33.65,73.77,lga_model,18.5,1.3,75.04,state_survey,21.41,0.0,standard
+84004449B81248251432556,Idah,Kogi,North Central,141090.0,51.37,28.36,73.83,lga_model,3.1,0.74,9.48,state_survey,69.8,49.37,84.66,lga_model,90.3,40.78,99.63,state_survey,53.64,0.0,standard
+84004449B57268688558155,Machina,Yobe,North East,84798.0,67.47,43.7,84.82,lga_model,4.2,1.16,12.07,state_survey,70.3,50.2,84.85,lga_model,96.6,65.26,100.0,state_survey,59.64,0.2,medium
+84004449B39758867942194,Ibaji,Kogi,North Central,184770.0,65.39,41.47,83.53,lga_model,3.1,0.74,9.48,state_survey,85.55,71.24,93.54,lga_model,90.3,40.78,99.63,state_survey,61.08,0.1,standard
+84004449B72389379397233,Municipal Area Council,FCT Abuja,North Central,3022300.0,16.05,6.42,34.17,lga_model,2.8,0.61,8.91,state_survey,21.89,10.41,40.02,lga_model,21.2,1.61,78.1,state_survey,15.49,0.05,standard
+84004449B85520018563597,Kaiama,Kwara,North Central,350440.0,71.83,48.9,87.29,lga_model,4.0,1.11,11.47,state_survey,77.39,59.2,89.09,lga_model,98.7,80.04,100.0,state_survey,62.98,0.3,low
+84004449B24502748844916,Bakura,Zamfara,North West,209520.0,89.34,75.27,96.02,lga_model,3.0,0.67,9.47,state_survey,47.0,27.35,67.61,lga_model,55.6,8.5,94.54,state_survey,48.73,0.0,standard
+84004449B48823473604859,Nguru,Yobe,North East,188780.0,44.23,22.85,67.95,lga_model,4.2,1.16,12.07,state_survey,62.26,41.29,79.54,lga_model,96.6,65.26,100.0,state_survey,51.82,0.0,standard
+84004449B77835575071403,Gummi,Zamfara,North West,358210.0,90.12,76.79,96.36,lga_model,3.0,0.67,9.47,state_survey,43.4,24.54,64.34,lga_model,55.6,8.5,94.54,state_survey,48.03,0.0,standard
+84004449B9503816297924,Ajingi,Kano,North West,200870.0,55.68,32.15,76.95,lga_model,9.9,3.57,23.63,state_survey,16.21,7.42,31.39,lga_model,17.2,1.15,73.29,state_survey,24.75,0.05,standard
+84004449B60283348591133,Port-Harcourt,Rivers,South South,884960.0,17.15,6.98,35.78,lga_model,0.9,0.0,4.04,state_survey,37.84,20.5,58.87,lga_model,15.4,0.95,70.76,state_survey,17.82,0.2,medium
+84004449B45717269799167,Augie,Kebbi,North West,97911.0,95.42,87.86,98.56,lga_model,4.8,1.43,13.22,state_survey,65.73,45.02,81.87,lga_model,95.2,58.28,100.0,state_survey,65.29,0.0,standard
+84004449B43642956096506,Kebbe,Sokoto,North West,113280.0,94.45,85.9,98.13,lga_model,2.5,0.54,7.87,state_survey,63.21,42.34,80.15,lga_model,96.5,64.95,100.0,state_survey,64.16,0.0,standard
+84004449B97862650060377,Surulere,Oyo,South West,135990.0,17.73,7.2,36.88,lga_model,4.8,1.43,13.21,state_survey,84.79,70.15,93.1,lga_model,18.5,1.3,75.04,state_survey,31.45,0.1,standard
+84004449B74708473938786,Ringim,Jigawa,North West,265830.0,78.28,57.36,90.76,lga_model,5.6,1.75,15.0,state_survey,56.98,36.14,75.65,lga_model,80.3,23.51,98.57,state_survey,55.29,0.05,standard
+84004449B1463687219875,Emuoha,Rivers,South South,299810.0,17.25,7.03,35.94,lga_model,0.9,0.0,4.04,state_survey,56.55,35.63,75.4,lga_model,15.4,0.95,70.76,state_survey,22.52,0.0,standard
+84004449B79585929458569,Isi-Uzo,Enugu,South East,203350.0,31.02,14.19,54.77,lga_model,9.9,3.49,23.99,state_survey,77.52,59.26,89.22,lga_model,86.0,31.32,99.21,state_survey,51.11,0.05,standard
+84004449B65315093692300,Yenegoa,Bayelsa,South South,1633700.0,15.47,6.15,33.17,lga_model,4.8,1.39,13.5,state_survey,47.2,27.44,67.87,lga_model,95.4,58.11,100.0,state_survey,40.72,0.0,standard
+84004449B96329498346445,Ilorin East,Kwara,North Central,263100.0,37.4,18.25,61.39,lga_model,4.0,1.11,11.47,state_survey,46.2,26.73,66.89,lga_model,98.7,80.04,100.0,state_survey,46.58,0.0,standard
+84004449B65857414992640,Alkaleri,Bauchi,North East,618970.0,75.96,54.19,89.55,lga_model,5.6,1.75,14.99,state_survey,43.27,24.53,64.11,lga_model,39.5,4.44,89.72,state_survey,41.08,0.05,standard
+84004449B53363884503253,Omumma,Rivers,South South,113290.0,23.62,10.2,45.33,lga_model,0.9,0.0,4.04,state_survey,69.72,49.46,84.51,lga_model,15.4,0.95,70.76,state_survey,27.41,0.05,standard
+84004449B35627737894142,Birnin Kudu,Jigawa,North West,425770.0,70.85,47.63,86.78,lga_model,5.6,1.75,15.0,state_survey,52.02,31.65,71.76,lga_model,80.3,23.51,98.57,state_survey,52.19,0.0,standard
+84004449B82071745884929,Takum,Taraba,North East,272570.0,40.47,20.23,64.48,lga_model,15.3,5.87,33.65,state_survey,81.86,65.53,91.59,lga_model,97.7,69.73,100.0,state_survey,58.83,0.1,standard
+84004449B74001195776750,Esan South-East,Edo,South South,204640.0,31.65,14.6,55.43,lga_model,1.8,0.24,6.45,state_survey,60.06,38.94,78.07,lga_model,22.9,1.82,79.74,state_survey,29.1,0.05,standard
+84004449B70157811850015,Ifedayo,Osun,South West,39902.0,26.36,11.48,49.37,lga_model,1.0,0.0,5.26,state_survey,63.87,42.79,80.76,lga_model,54.2,8.04,94.23,state_survey,36.36,0.15,medium
+84004449B12966757892410,Ori Ire,Oyo,South West,176160.0,18.59,7.61,38.22,lga_model,4.8,1.43,13.21,state_survey,83.59,68.25,92.48,lga_model,18.5,1.3,75.04,state_survey,31.37,0.1,standard
+84004449B37513020316415,Ifelodun,Kwara,North Central,247750.0,55.91,32.26,77.2,lga_model,4.0,1.11,11.47,state_survey,76.74,58.33,88.72,lga_model,98.7,80.04,100.0,state_survey,58.84,0.05,standard
+84004449B78375524792414,Maradun,Zamfara,North West,259830.0,88.47,73.64,95.65,lga_model,3.0,0.67,9.47,state_survey,45.14,25.88,65.94,lga_model,55.6,8.5,94.54,state_survey,48.05,0.0,standard
+84004449B71755022926804,Aninri,Enugu,South East,225450.0,28.42,12.72,51.69,lga_model,9.9,3.49,23.99,state_survey,75.69,56.78,88.17,lga_model,86.0,31.32,99.21,state_survey,50.0,0.0,standard
+84004449B93484932217539,Abakaliki,Ebonyi,South East,358820.0,16.91,6.89,35.32,lga_model,3.4,0.89,9.94,state_survey,86.5,72.49,94.11,lga_model,53.8,7.91,94.14,state_survey,40.15,0.0,standard
+84004449B47554739242395,Pategi,Kwara,North Central,99692.0,69.72,46.36,86.09,lga_model,4.0,1.11,11.47,state_survey,77.84,59.83,89.35,lga_model,98.7,80.04,100.0,state_survey,62.56,0.1,standard
+84004449B37776456079827,Biriniwa,Jigawa,North West,153700.0,81.42,62.01,92.32,lga_model,5.6,1.75,15.0,state_survey,59.55,38.61,77.55,lga_model,80.3,23.51,98.57,state_survey,56.72,0.15,medium
+84004449B76722116979739,Ussa,Taraba,North East,90481.0,40.37,20.16,64.39,lga_model,15.3,5.87,33.65,state_survey,81.53,65.03,91.41,lga_model,97.7,69.73,100.0,state_survey,58.72,0.15,medium
+84004449B89701706643364,Silame,Sokoto,North West,91397.0,94.56,86.14,98.17,lga_model,2.5,0.54,7.87,state_survey,60.74,39.8,78.41,lga_model,96.5,64.95,100.0,state_survey,63.57,0.0,standard
+84004449B22559462196110,Takai,Kano,North West,298920.0,65.26,41.48,83.37,lga_model,9.9,3.57,23.63,state_survey,19.09,8.96,35.77,lga_model,17.2,1.15,73.29,state_survey,27.86,0.05,standard
+84004449B62442847891659,Bwari,FCT Abuja,North Central,921790.0,17.82,7.25,37.02,lga_model,2.8,0.61,8.91,state_survey,26.51,13.07,46.15,lga_model,21.2,1.61,78.1,state_survey,17.08,0.0,standard
+84004449B87469309782440,Edu,Kwara,North Central,149370.0,72.04,49.15,87.41,lga_model,4.0,1.11,11.47,state_survey,77.21,58.96,88.99,lga_model,98.7,80.04,100.0,state_survey,62.99,0.05,standard
+84004449B73275092884958,Jema'A,Kaduna,North West,303210.0,65.77,41.96,83.72,lga_model,2.4,0.5,7.6,state_survey,74.14,55.03,87.16,lga_model,97.0,63.8,100.0,state_survey,59.83,0.05,standard
+84004449B88073589588918,Gumel,Jigawa,North West,215650.0,66.75,42.92,84.38,lga_model,5.6,1.75,15.0,state_survey,47.31,27.71,67.77,lga_model,80.3,23.51,98.57,state_survey,49.99,0.0,standard
+84004449B89021588176836,Binji,Sokoto,North West,110520.0,93.78,84.46,97.86,lga_model,2.5,0.54,7.87,state_survey,58.84,37.93,77.04,lga_model,96.5,64.95,100.0,state_survey,62.91,0.0,standard
+84004449B81577943742819,Kware,Sokoto,North West,273760.0,86.08,69.57,94.53,lga_model,2.5,0.54,7.87,state_survey,51.88,31.53,71.63,lga_model,96.5,64.95,100.0,state_survey,59.24,0.0,standard
+84004449B94322693825474,Bunza,Kebbi,North West,206820.0,93.76,84.14,97.9,lga_model,4.8,1.43,13.22,state_survey,61.09,40.14,78.67,lga_model,95.2,58.28,100.0,state_survey,63.71,0.0,standard
+84004449B58692235568301,Mopa-Muro,Kogi,North Central,65303.0,65.41,41.5,83.55,lga_model,3.1,0.74,9.48,state_survey,86.65,73.05,94.09,lga_model,90.3,40.78,99.63,state_survey,61.36,0.1,standard
+84004449B46672710702796,Sokoto North,Sokoto,North West,255400.0,54.96,31.3,76.61,lga_model,2.5,0.54,7.87,state_survey,36.3,19.51,57.15,lga_model,96.5,64.95,100.0,state_survey,47.57,0.2,medium
+84004449B66416093979354,Musawa,Katsina,North West,271500.0,82.94,64.32,93.07,lga_model,1.5,0.12,5.75,state_survey,42.56,24.0,63.42,lga_model,94.0,53.02,99.96,state_survey,55.25,0.05,standard
+84004449B35619544984491,Ethiope West,Delta,South South,331420.0,12.8,4.92,28.65,lga_model,0.6,0.0,3.31,state_survey,42.97,24.18,63.99,lga_model,54.8,8.24,94.36,state_survey,27.79,0.0,standard
+84004449B82613176449413,Ishielu,Ebonyi,South East,244330.0,33.72,15.93,57.56,lga_model,3.4,0.89,9.94,state_survey,94.05,86.38,97.69,lga_model,53.8,7.91,94.14,state_survey,46.24,0.05,standard
+84004449B3127942063331,Sakaba,Kebbi,North West,167150.0,93.86,84.36,97.94,lga_model,4.8,1.43,13.22,state_survey,71.91,52.2,85.82,lga_model,95.2,58.28,100.0,state_survey,66.44,0.1,standard
+84004449B82506017108846,Kudan,Kaduna,North West,147630.0,71.35,48.36,87.01,lga_model,2.4,0.5,7.6,state_survey,67.73,47.28,83.18,lga_model,97.0,63.8,100.0,state_survey,59.62,0.1,standard
+84004449B32850327292174,Kachia,Kaduna,North West,319880.0,66.75,43.03,84.32,lga_model,2.4,0.5,7.6,state_survey,78.32,60.61,89.57,lga_model,97.0,63.8,100.0,state_survey,61.12,0.05,standard
+84004449B71467972364987,Sabon Birni,Sokoto,North West,283580.0,91.61,79.93,96.95,lga_model,2.5,0.54,7.87,state_survey,55.97,35.19,74.88,lga_model,96.5,64.95,100.0,state_survey,61.65,0.1,standard
+84004449B94700079490524,Uzo-Uwani,Enugu,South East,186330.0,31.04,14.2,54.8,lga_model,9.9,3.49,23.99,state_survey,77.3,58.96,89.1,lga_model,86.0,31.32,99.21,state_survey,51.06,0.0,standard
+84004449B74394638554253,Jaba,Kaduna,North West,112060.0,62.11,38.15,81.41,lga_model,2.4,0.5,7.6,state_survey,78.69,61.13,89.78,lga_model,97.0,63.8,100.0,state_survey,60.05,0.05,standard
+84004449B67838620033021,Ibesikpo Asutan,Akwa Ibom,South South,352110.0,11.41,4.3,26.12,lga_model,0.8,0.0,4.28,state_survey,46.71,27.05,67.42,lga_model,72.0,16.23,97.49,state_survey,32.73,0.0,standard
+84004449B68241752369052,Sokoto South,Sokoto,North West,479340.0,56.21,32.4,77.52,lga_model,2.5,0.54,7.87,state_survey,35.85,19.2,56.67,lga_model,96.5,64.95,100.0,state_survey,47.77,0.15,medium
+84004449B32515082140410,Yabo,Sokoto,North West,166660.0,93.07,82.94,97.56,lga_model,2.5,0.54,7.87,state_survey,63.48,42.62,80.34,lga_model,96.5,64.95,100.0,state_survey,63.89,0.0,standard
+84004449B27422550871896,Damboa,Borno,North East,203840.0,48.25,25.75,71.47,lga_model,4.3,1.18,12.44,state_survey,71.46,51.57,85.58,lga_model,96.0,61.61,100.0,state_survey,55.0,0.05,standard
+84004449B34355629561950,Matazu,Katsina,North West,187300.0,83.27,64.85,93.23,lga_model,1.5,0.12,5.75,state_survey,44.27,25.3,65.02,lga_model,94.0,53.02,99.96,state_survey,55.76,0.05,standard
+84004449B82898679474282,Mashi,Katsina,North West,289990.0,82.21,63.17,92.73,lga_model,1.5,0.12,5.75,state_survey,39.75,21.94,60.69,lga_model,94.0,53.02,99.96,state_survey,54.37,0.1,standard
+84004449B27232036011917,Dan Musa,Katsina,North West,169950.0,82.38,63.43,92.81,lga_model,1.5,0.12,5.75,state_survey,43.22,24.5,64.04,lga_model,94.0,53.02,99.96,state_survey,55.27,0.0,standard
+84004449B98032986215701,Kura,Kano,North West,214480.0,35.65,17.2,59.49,lga_model,9.9,3.57,23.63,state_survey,14.77,6.67,29.1,lga_model,17.2,1.15,73.29,state_survey,19.38,0.0,standard
+84004449B15889126939505,Lere,Kaduna,North West,509750.0,84.32,66.75,93.67,lga_model,2.4,0.5,7.6,state_survey,70.19,50.14,84.74,lga_model,97.0,63.8,100.0,state_survey,63.48,0.0,standard
+84004449B86253395441507,Zango,Katsina,North West,292530.0,81.85,62.6,92.55,lga_model,1.5,0.12,5.75,state_survey,42.58,24.02,63.44,lga_model,94.0,53.02,99.96,state_survey,54.98,0.0,standard
+84004449B50411258881200,Wurno,Sokoto,North West,183450.0,86.14,69.67,94.56,lga_model,2.5,0.54,7.87,state_survey,53.04,32.54,72.57,lga_model,96.5,64.95,100.0,state_survey,59.54,0.0,standard
+84004449B54407790188174,Gudu,Sokoto,North West,78838.0,93.72,84.32,97.83,lga_model,2.5,0.54,7.87,state_survey,57.5,36.63,76.04,lga_model,96.5,64.95,100.0,state_survey,62.55,0.15,medium
+84004449B7561182392006,Gwiwa,Jigawa,North West,186570.0,83.0,64.49,93.08,lga_model,5.6,1.75,15.0,state_survey,58.99,38.06,77.15,lga_model,80.3,23.51,98.57,state_survey,56.97,0.1,standard
+84004449B93092711638208,Birnin Kebbi,Kebbi,North West,615500.0,79.96,59.26,91.78,lga_model,4.8,1.43,13.22,state_survey,50.46,30.3,70.47,lga_model,95.2,58.28,100.0,state_survey,57.6,0.05,standard
+84004449B53516434389450,Suru,Kebbi,North West,225860.0,95.69,88.48,98.67,lga_model,4.8,1.43,13.22,state_survey,64.01,43.16,80.71,lga_model,95.2,58.28,100.0,state_survey,64.93,0.0,standard
+84004449B69313880807258,Numan,Adamawa,North East,91003.0,42.38,21.57,66.23,lga_model,11.8,4.33,27.47,state_survey,70.22,50.07,84.81,lga_model,69.0,14.39,97.04,state_survey,48.35,0.0,standard
+84004449B2758479444622,Biu,Borno,North East,256740.0,33.88,15.93,57.91,lga_model,4.3,1.18,12.44,state_survey,59.25,38.23,77.4,lga_model,96.0,61.61,100.0,state_survey,48.36,0.0,standard
+84004449B61786972215293,Kaduna South,Kaduna,North West,530930.0,32.13,15.01,55.71,lga_model,2.4,0.5,7.6,state_survey,37.93,20.64,58.84,lga_model,97.0,63.8,100.0,state_survey,42.36,0.05,standard
+84004449B43857383487523,Dikwa,Borno,North East,107860.0,29.99,13.63,53.5,lga_model,4.3,1.18,12.44,state_survey,59.34,38.33,77.47,lga_model,96.0,61.61,100.0,state_survey,47.41,0.05,standard
+84004449B68854513994825,Zaria,Kaduna,North West,632160.0,36.85,17.92,60.79,lga_model,2.4,0.5,7.6,state_survey,40.36,22.38,61.29,lga_model,97.0,63.8,100.0,state_survey,44.15,0.0,standard
+84004449B93512854253127,Kalgo,Kebbi,North West,111200.0,94.05,84.78,98.01,lga_model,4.8,1.43,13.22,state_survey,64.68,43.89,81.17,lga_model,95.2,58.28,100.0,state_survey,64.68,0.0,standard
+84004449B66360800957097,Yankwashi,Jigawa,North West,129160.0,80.51,60.63,91.87,lga_model,5.6,1.75,15.0,state_survey,60.54,39.6,78.27,lga_model,80.3,23.51,98.57,state_survey,56.74,0.0,standard
+84004449B27305757834110,Kaura,Kaduna,North West,172740.0,77.83,56.85,90.49,lga_model,2.4,0.5,7.6,state_survey,73.4,54.07,86.71,lga_model,97.0,63.8,100.0,state_survey,62.66,0.05,standard
+84004449B57364751970918,Lamurde,Adamawa,North East,115040.0,42.51,21.66,66.35,lga_model,11.8,4.33,27.47,state_survey,73.18,53.71,86.63,lga_model,69.0,14.39,97.04,state_survey,49.12,0.05,standard
+84004449B93620075536034,Monguno,Borno,North East,184510.0,24.89,10.83,47.13,lga_model,4.3,1.18,12.44,state_survey,56.81,35.89,75.59,lga_model,96.0,61.61,100.0,state_survey,45.5,0.15,medium
+84004449B22173764912661,Enugu East,Enugu,South East,437160.0,13.03,5.04,28.98,lga_model,9.9,3.49,23.99,state_survey,43.71,24.68,64.73,lga_model,86.0,31.32,99.21,state_survey,38.16,0.0,standard
+84004449B64645615509157,Ngala,Borno,North East,178490.0,25.86,11.35,48.4,lga_model,4.3,1.18,12.44,state_survey,52.57,32.05,72.28,lga_model,96.0,61.61,100.0,state_survey,44.68,0.15,medium
+84004449B83800309048446,Gubio,Borno,North East,299920.0,34.68,16.41,58.76,lga_model,4.3,1.18,12.44,state_survey,60.36,39.33,78.21,lga_model,96.0,61.61,100.0,state_survey,48.83,0.2,medium
+84004449B79855185161443,Yagba East,Kogi,North Central,292100.0,57.82,33.96,78.58,lga_model,3.1,0.74,9.48,state_survey,80.03,62.76,90.63,lga_model,90.3,40.78,99.63,state_survey,57.81,0.05,standard
+84004449B30526966221241,Chibok,Borno,North East,136130.0,39.3,19.36,63.48,lga_model,4.3,1.18,12.44,state_survey,67.24,46.63,82.91,lga_model,96.0,61.61,100.0,state_survey,51.71,0.0,standard
+84004449B44908854892832,Tureta,Sokoto,North West,129260.0,95.2,87.57,98.43,lga_model,2.5,0.54,7.87,state_survey,55.92,35.15,74.84,lga_model,96.5,64.95,100.0,state_survey,62.53,0.15,medium
+84004449B83932840085602,Gashaka,Taraba,North East,152200.0,44.78,23.25,68.41,lga_model,15.3,5.87,33.65,state_survey,81.8,65.44,91.56,lga_model,97.7,69.73,100.0,state_survey,59.89,0.15,medium
+84004449B78099804372811,Bauchi,Bauchi,North East,629600.0,34.63,16.48,58.55,lga_model,5.6,1.75,14.99,state_survey,28.64,14.52,48.48,lga_model,39.5,4.44,89.72,state_survey,27.09,0.0,standard
+84004449B19046754420644,Hawul,Borno,North East,188170.0,38.9,19.1,63.09,lga_model,4.3,1.18,12.44,state_survey,73.08,53.58,86.57,lga_model,96.0,61.61,100.0,state_survey,53.07,0.1,standard
+84004449B29004310123347,Uruan,Akwa Ibom,South South,180560.0,15.87,6.3,33.95,lga_model,0.8,0.0,4.28,state_survey,65.21,44.25,81.64,lga_model,72.0,16.23,97.49,state_survey,38.47,0.05,standard
+84004449B47337658918282,Mayo-Belwa,Adamawa,North East,186300.0,65.25,41.33,83.45,lga_model,11.8,4.33,27.47,state_survey,74.86,55.86,87.63,lga_model,69.0,14.39,97.04,state_survey,55.23,0.05,standard
+84004449B19487595772786,Mubi South,Adamawa,North East,226640.0,33.02,15.5,56.8,lga_model,11.8,4.33,27.47,state_survey,64.75,43.88,81.26,lga_model,69.0,14.39,97.04,state_survey,44.64,0.0,standard
+84004449B30530852095851,Etsako West,Edo,South South,496900.0,13.88,5.44,30.41,lga_model,1.8,0.24,6.45,state_survey,37.7,20.35,58.8,lga_model,22.9,1.82,79.74,state_survey,19.07,0.0,standard
+84004449B10191773418196,Fune,Yobe,North East,450010.0,76.06,54.27,89.62,lga_model,4.2,1.16,12.07,state_survey,68.88,48.52,83.95,lga_model,96.6,65.26,100.0,state_survey,61.43,0.15,medium
+84004449B63640747971576,Mobbar,Borno,North East,303690.0,27.41,12.19,50.37,lga_model,4.3,1.18,12.44,state_survey,62.67,41.68,79.84,lga_model,96.0,61.61,100.0,state_survey,47.6,0.15,medium
+84004449B23244199467408,Potiskum,Yobe,North East,447930.0,34.31,16.26,58.26,lga_model,4.2,1.16,12.07,state_survey,53.59,32.98,73.07,lga_model,96.6,65.26,100.0,state_survey,47.18,0.05,standard
+84004449B67611001430112,Gwoza,Borno,North East,313450.0,36.25,17.39,60.42,lga_model,4.3,1.18,12.44,state_survey,69.67,49.43,84.47,lga_model,96.0,61.61,100.0,state_survey,51.56,0.05,standard
+84004449B35362866673868,Guzamala,Borno,North East,194630.0,37.01,17.87,61.2,lga_model,4.3,1.18,12.44,state_survey,64.57,43.69,81.14,lga_model,96.0,61.61,100.0,state_survey,50.47,0.15,medium
+84004449B2102549444879,Maiha,Adamawa,North East,191770.0,66.72,42.92,84.34,lga_model,11.8,4.33,27.47,state_survey,74.02,54.76,87.13,lga_model,69.0,14.39,97.04,state_survey,55.38,0.05,standard
+84004449B77317842638770,Gulani,Yobe,North East,193460.0,75.69,53.77,89.43,lga_model,4.2,1.16,12.07,state_survey,74.77,55.77,87.56,lga_model,96.6,65.26,100.0,state_survey,62.82,0.1,standard
+84004449B9371242263509,Zing,Taraba,North East,200990.0,57.12,33.28,78.11,lga_model,15.3,5.87,33.65,state_survey,68.32,47.73,83.68,lga_model,97.7,69.73,100.0,state_survey,59.61,0.0,standard
+84004449B3320153260239,Orelope,Oyo,South West,127040.0,35.43,16.82,59.66,lga_model,4.8,1.43,13.21,state_survey,84.18,69.18,92.79,lga_model,18.5,1.3,75.04,state_survey,35.73,0.1,standard
+84004449B72954728988696,Nsit Ibom,Akwa Ibom,South South,186580.0,15.14,5.97,32.74,lga_model,0.8,0.0,4.28,state_survey,59.49,38.35,77.66,lga_model,72.0,16.23,97.49,state_survey,36.86,0.1,standard
+84004449B8565393987477,Fufore,Adamawa,North East,313190.0,67.93,44.27,85.07,lga_model,11.8,4.33,27.47,state_survey,73.4,53.98,86.76,lga_model,69.0,14.39,97.04,state_survey,55.53,0.15,medium
+84004449B97501956311718,Mkpat Enin,Akwa Ibom,South South,158350.0,26.28,11.5,49.13,lga_model,0.8,0.0,4.28,state_survey,62.92,41.82,80.09,lga_model,72.0,16.23,97.49,state_survey,40.5,0.1,standard
+84004449B1351511763793,Owan West,Edo,South South,146010.0,21.84,9.25,42.94,lga_model,1.8,0.24,6.45,state_survey,49.98,29.74,70.23,lga_model,22.9,1.82,79.74,state_survey,24.13,0.05,standard
+84004449B42815043889089,Kaga,Borno,North East,141980.0,63.26,39.08,82.3,lga_model,4.3,1.18,12.44,state_survey,59.76,38.74,77.77,lga_model,96.0,61.61,100.0,state_survey,55.83,0.0,standard
+84004449B659303908638,Karim Lamido,Taraba,North East,210220.0,64.46,40.45,82.98,lga_model,15.3,5.87,33.65,state_survey,80.29,63.21,90.74,lga_model,97.7,69.73,100.0,state_survey,64.44,0.05,standard
+84004449B77242595258404,Kukawa,Borno,North East,216380.0,22.32,9.49,43.61,lga_model,4.3,1.18,12.44,state_survey,61.53,40.51,79.04,lga_model,96.0,61.61,100.0,state_survey,46.04,0.1,standard
+84004449B71881404454090,Gombi,Adamawa,North East,444410.0,62.53,38.5,81.73,lga_model,11.8,4.33,27.47,state_survey,68.6,48.18,83.79,lga_model,69.0,14.39,97.04,state_survey,52.98,0.05,standard
+84004449B52260173525589,Guyuk,Adamawa,North East,275910.0,53.9,30.48,75.75,lga_model,11.8,4.33,27.47,state_survey,73.36,53.92,86.73,lga_model,69.0,14.39,97.04,state_survey,52.02,0.1,standard
+84004449B22396644556501,Tudun Wada,Kano,North West,299220.0,49.63,27.08,72.33,lga_model,9.9,3.57,23.63,state_survey,25.05,12.32,44.03,lga_model,17.2,1.15,73.29,state_survey,25.45,0.05,standard
+84004449B76861652222,Saki West,Oyo,South West,388990.0,19.03,7.82,38.89,lga_model,4.8,1.43,13.21,state_survey,80.76,63.97,90.97,lga_model,18.5,1.3,75.04,state_survey,30.77,0.0,standard
+84004449B97570233160512,Toungo,Adamawa,North East,83608.0,58.28,34.38,78.89,lga_model,11.8,4.33,27.47,state_survey,78.66,60.99,89.8,lga_model,69.0,14.39,97.04,state_survey,54.43,0.2,medium
+84004449B60007672067516,Abua/Odual,Rivers,South South,108690.0,24.14,10.47,46.03,lga_model,0.9,0.0,4.04,state_survey,64.19,43.26,80.89,lga_model,15.4,0.95,70.76,state_survey,26.16,0.05,standard
+84004449B88937931216071,Bungudu,Zamfara,North West,575000.0,88.72,74.11,95.76,lga_model,3.0,0.67,9.47,state_survey,43.04,24.27,64.0,lga_model,55.6,8.5,94.54,state_survey,47.59,0.0,standard
+84004449B89026599073626,Shani,Borno,North East,185710.0,51.85,28.61,74.33,lga_model,4.3,1.18,12.44,state_survey,65.48,44.67,81.75,lga_model,96.0,61.61,100.0,state_survey,54.41,0.05,standard
+84004449B16574623907930,Shagari,Sokoto,North West,206470.0,94.87,86.84,98.3,lga_model,2.5,0.54,7.87,state_survey,61.41,40.48,78.89,lga_model,96.5,64.95,100.0,state_survey,63.82,0.0,standard
+84004449B97879119107479,Yunusari,Yobe,North East,236460.0,65.06,41.07,83.36,lga_model,4.2,1.16,12.07,state_survey,72.96,53.45,86.48,lga_model,96.6,65.26,100.0,state_survey,59.7,0.25,medium
+84004449B41744184151126,Ganye,Adamawa,North East,263600.0,66.25,42.41,84.06,lga_model,11.8,4.33,27.47,state_survey,69.6,49.34,84.42,lga_model,69.0,14.39,97.04,state_survey,54.16,0.1,standard
+84004449B42149254076091,Jada,Adamawa,North East,296610.0,64.68,40.72,83.09,lga_model,11.8,4.33,27.47,state_survey,71.44,51.55,85.57,lga_model,69.0,14.39,97.04,state_survey,54.23,0.05,standard
+84004449B33354343393737,Bali,Taraba,North East,273010.0,57.88,33.98,78.64,lga_model,15.3,5.87,33.65,state_survey,81.41,64.85,91.35,lga_model,97.7,69.73,100.0,state_survey,63.07,0.25,medium
+84004449B8753086328249,Shelleng,Adamawa,North East,411430.0,67.64,43.94,84.89,lga_model,11.8,4.33,27.47,state_survey,72.25,52.54,86.06,lga_model,69.0,14.39,97.04,state_survey,55.17,0.05,standard
+84004449B21522479739231,Okitipupa,Ondo,South West,308560.0,18.04,7.33,37.43,lga_model,4.2,1.15,12.2,state_survey,66.87,46.05,82.77,lga_model,78.4,21.48,98.34,state_survey,41.88,0.0,standard
+84004449B89354107636562,Bayo,Borno,North East,123220.0,54.33,30.7,76.2,lga_model,4.3,1.18,12.44,state_survey,67.93,47.41,83.36,lga_model,96.0,61.61,100.0,state_survey,55.64,0.05,standard
+84004449B9887691303781,Ikot Abasi,Akwa Ibom,South South,152850.0,16.34,6.52,34.73,lga_model,0.8,0.0,4.28,state_survey,56.45,35.45,75.41,lga_model,72.0,16.23,97.49,state_survey,36.4,0.0,standard
+84004449B81778243882570,Maiduguri,Borno,North East,1558700.0,13.86,5.43,30.38,lga_model,4.3,1.18,12.44,state_survey,36.65,19.69,57.6,lga_model,96.0,61.61,100.0,state_survey,37.7,0.15,medium
+84004449B9474791746580,Gujba,Yobe,North East,181810.0,75.41,53.4,89.28,lga_model,4.2,1.16,12.07,state_survey,74.39,55.28,87.34,lga_model,96.6,65.26,100.0,state_survey,62.65,0.05,standard
+84004449B22324369200215,Esan North-East,Edo,South South,321040.0,12.94,5.01,28.76,lga_model,1.8,0.24,6.45,state_survey,33.38,17.44,54.18,lga_model,22.9,1.82,79.74,state_survey,17.76,0.05,standard
+84004449B79948409414548,Tafawa-Balewa,Bauchi,North East,385580.0,68.35,44.75,85.31,lga_model,5.6,1.75,14.99,state_survey,49.32,29.34,69.51,lga_model,39.5,4.44,89.72,state_survey,40.69,0.1,standard
+84004449B98674710147218,Nangere,Yobe,North East,200190.0,76.29,54.57,89.74,lga_model,4.2,1.16,12.07,state_survey,66.62,45.95,82.49,lga_model,96.6,65.26,100.0,state_survey,60.93,0.1,standard
+84004449B47098773460366,Ika,Akwa Ibom,South South,106420.0,24.04,10.31,46.18,lga_model,0.8,0.0,4.28,state_survey,60.17,39.02,78.16,lga_model,72.0,16.23,97.49,state_survey,39.25,0.05,standard
+84004449B42639341873651,Dambam,Bauchi,North East,313880.0,78.35,57.51,90.79,lga_model,5.6,1.75,14.99,state_survey,36.66,19.75,57.54,lga_model,39.5,4.44,89.72,state_survey,40.03,0.0,standard
+84004449B93827954079615,Ganjuwa,Bauchi,North East,538620.0,73.02,50.35,87.97,lga_model,5.6,1.75,14.99,state_survey,48.85,28.96,69.11,lga_model,39.5,4.44,89.72,state_survey,41.74,0.2,medium
+84004449B75110542643759,Nganzai,Borno,North East,177380.0,36.74,17.7,60.92,lga_model,4.3,1.18,12.44,state_survey,59.84,38.81,77.83,lga_model,96.0,61.61,100.0,state_survey,49.22,0.15,medium
+84004449B78575651546739,Ahoada West,Rivers,South South,141560.0,23.77,10.28,45.53,lga_model,0.9,0.0,4.04,state_survey,56.89,35.95,75.67,lga_model,15.4,0.95,70.76,state_survey,24.24,0.0,standard
+84004449B76167424233393,Song,Adamawa,North East,346040.0,65.42,41.51,83.55,lga_model,11.8,4.33,27.47,state_survey,75.47,56.65,87.98,lga_model,69.0,14.39,97.04,state_survey,55.42,0.05,standard
+84004449B87451880423503,Oshimili North,Delta,South South,280590.0,11.67,4.42,26.59,lga_model,0.6,0.0,3.31,state_survey,32.55,16.9,53.23,lga_model,54.8,8.24,94.36,state_survey,24.9,0.0,standard
+84004449B9479007743138,Gokana,Rivers,South South,171280.0,15.63,6.26,33.31,lga_model,0.9,0.0,4.04,state_survey,48.03,28.2,68.5,lga_model,15.4,0.95,70.76,state_survey,19.99,0.0,standard
+84004449B69589633510188,Bukkuyum,Zamfara,North West,318580.0,86.57,70.21,94.81,lga_model,3.0,0.67,9.47,state_survey,56.83,35.88,75.63,lga_model,55.6,8.5,94.54,state_survey,50.5,0.15,medium
+84004449B68138298126985,Damaturu,Yobe,North East,435470.0,45.94,24.09,69.43,lga_model,4.2,1.16,12.07,state_survey,56.16,35.31,75.07,lga_model,96.6,65.26,100.0,state_survey,50.72,0.0,standard
+84004449B2799676455061,Geidam,Yobe,North East,295870.0,65.41,41.45,83.58,lga_model,4.2,1.16,12.07,state_survey,73.18,53.73,86.61,lga_model,96.6,65.26,100.0,state_survey,59.85,0.2,medium
+84004449B59139806834003,Tarmuwa,Yobe,North East,202490.0,73.8,51.29,88.42,lga_model,4.2,1.16,12.07,state_survey,70.62,50.59,85.05,lga_model,96.6,65.26,100.0,state_survey,61.31,0.3,low
+84004449B67429845523451,Madagali,Adamawa,North East,250750.0,40.58,20.33,64.54,lga_model,11.8,4.33,27.47,state_survey,73.01,53.49,86.52,lga_model,69.0,14.39,97.04,state_survey,48.6,0.0,standard
+84004449B35674873877713,Michika,Adamawa,North East,201540.0,45.13,23.54,68.69,lga_model,11.8,4.33,27.47,state_survey,74.62,55.54,87.48,lga_model,69.0,14.39,97.04,state_survey,50.14,0.0,standard
+84004449B22484757822523,Mubi North,Adamawa,North East,182390.0,44.52,23.09,68.15,lga_model,11.8,4.33,27.47,state_survey,66.11,45.36,82.17,lga_model,69.0,14.39,97.04,state_survey,47.86,0.0,standard
+84004449B20778767791738,Owan East,Edo,South South,183690.0,35.99,17.22,60.15,lga_model,1.8,0.24,6.45,state_survey,59.85,38.72,77.91,lga_model,22.9,1.82,79.74,state_survey,30.13,0.05,standard
+84004449B65772765768990,Hong,Adamawa,North East,147490.0,66.54,42.72,84.23,lga_model,11.8,4.33,27.47,state_survey,70.14,49.98,84.76,lga_model,69.0,14.39,97.04,state_survey,54.37,0.05,standard
+84004449B5228324501421,Nassarawa,Kano,North West,839330.0,16.08,6.54,33.85,lga_model,9.9,3.57,23.63,state_survey,8.68,3.66,18.58,lga_model,17.2,1.15,73.29,state_survey,12.97,0.3,low
+84004449B60744203722262,Sabuwa,Katsina,North West,249110.0,81.1,61.44,92.19,lga_model,1.5,0.12,5.75,state_survey,56.0,35.23,74.9,lga_model,94.0,53.02,99.96,state_survey,58.15,0.05,standard
+84004449B39899875045281,Ohaozara,Ebonyi,South East,141330.0,24.81,10.86,46.84,lga_model,3.4,0.89,9.94,state_survey,89.78,78.22,95.71,lga_model,53.8,7.91,94.14,state_survey,42.95,0.0,standard
+84004449B1232903319615,Kaura Namoda,Zamfara,North West,385930.0,89.61,75.79,96.14,lga_model,3.0,0.67,9.47,state_survey,36.09,19.29,57.06,lga_model,55.6,8.5,94.54,state_survey,46.08,0.1,standard
+84004449B86580014442640,Dutsi,Katsina,North West,221890.0,83.55,65.31,93.36,lga_model,1.5,0.12,5.75,state_survey,48.58,28.74,68.87,lga_model,94.0,53.02,99.96,state_survey,56.91,0.05,standard
+84004449B1881931926558,Kabo,Kano,North West,279970.0,70.39,47.27,86.43,lga_model,9.9,3.57,23.63,state_survey,24.67,12.1,43.53,lga_model,17.2,1.15,73.29,state_survey,30.54,0.0,standard
+84004449B69890505048220,Dandume,Katsina,North West,246380.0,81.09,61.43,92.19,lga_model,1.5,0.12,5.75,state_survey,51.86,31.51,71.61,lga_model,94.0,53.02,99.96,state_survey,57.11,0.0,standard
+84004449B50753243251426,Dawakin Tofa,Kano,North West,351990.0,59.6,35.76,79.69,lga_model,9.9,3.57,23.63,state_survey,15.44,7.02,30.18,lga_model,17.2,1.15,73.29,state_survey,25.53,0.0,standard
+84004449B68212341431676,Gezawa,Kano,North West,482310.0,31.89,14.9,55.38,lga_model,9.9,3.57,23.63,state_survey,11.29,4.92,23.27,lga_model,17.2,1.15,73.29,state_survey,17.57,0.05,standard
+84004449B9331443018285,Bodinga,Sokoto,North West,318400.0,84.62,67.08,93.86,lga_model,2.5,0.54,7.87,state_survey,62.53,41.62,79.68,lga_model,96.5,64.95,100.0,state_survey,61.54,0.0,standard
+84004449B61436902400500,Zurmi,Zamfara,North West,314230.0,88.8,74.25,95.79,lga_model,3.0,0.67,9.47,state_survey,46.99,27.34,67.6,lga_model,55.6,8.5,94.54,state_survey,48.6,0.05,standard
+84004449B29727711155736,Warawa,Kano,North West,211060.0,69.91,46.71,86.15,lga_model,9.9,3.57,23.63,state_survey,24.29,11.88,43.03,lga_model,17.2,1.15,73.29,state_survey,30.33,0.0,standard
+84004449B12987645377819,Tangaza,Sokoto,North West,169510.0,92.47,81.69,97.31,lga_model,2.5,0.54,7.87,state_survey,60.0,39.06,77.88,lga_model,96.5,64.95,100.0,state_survey,62.87,0.1,standard
+84004449B17668059878021,Maigatari,Jigawa,North West,243320.0,76.46,54.82,89.82,lga_model,5.6,1.75,15.0,state_survey,55.93,35.16,74.85,lga_model,80.3,23.51,98.57,state_survey,54.57,0.1,standard
+84004449B43606969747337,Danja,Katsina,North West,166990.0,80.43,60.42,91.86,lga_model,1.5,0.12,5.75,state_survey,55.04,34.34,74.15,lga_model,94.0,53.02,99.96,state_survey,57.74,0.1,standard
+84004449B70054209724564,Fagge,Kano,North West,374560.0,16.87,6.91,35.13,lga_model,9.9,3.57,23.63,state_survey,8.67,3.65,18.55,lga_model,17.2,1.15,73.29,state_survey,13.16,0.2,medium
+84004449B32188970210277,Jibia,Katsina,North West,217500.0,72.32,49.35,87.64,lga_model,1.5,0.12,5.75,state_survey,41.35,23.1,62.26,lga_model,94.0,53.02,99.96,state_survey,52.29,0.0,standard
+84004449B65190975434062,Eleme,Rivers,South South,506750.0,15.86,6.37,33.7,lga_model,0.9,0.0,4.04,state_survey,41.27,22.96,62.29,lga_model,15.4,0.95,70.76,state_survey,18.36,0.0,standard
+84004449B96337789025442,Bebeji,Kano,North West,307490.0,69.87,46.65,86.13,lga_model,9.9,3.57,23.63,state_survey,26.43,13.14,45.81,lga_model,17.2,1.15,73.29,state_survey,30.85,0.05,standard
+84004449B38831800168628,Rano,Kano,North West,322120.0,65.71,41.96,83.65,lga_model,9.9,3.57,23.63,state_survey,27.13,13.56,46.69,lga_model,17.2,1.15,73.29,state_survey,29.99,0.05,standard
+84004449B19403018274746,Tarauni,Kano,North West,378040.0,16.41,6.69,34.38,lga_model,9.9,3.57,23.63,state_survey,9.08,3.85,19.31,lga_model,17.2,1.15,73.29,state_survey,13.15,0.3,low
+84004449B2744267640181,Etinan,Akwa Ibom,South South,165380.0,23.92,10.25,46.02,lga_model,0.8,0.0,4.28,state_survey,57.72,36.64,76.37,lga_model,72.0,16.23,97.49,state_survey,38.61,0.05,standard
+84004449B97490121732821,Yewa South,Ogun,South West,490880.0,14.89,5.89,32.19,lga_model,3.3,0.82,9.92,state_survey,50.25,30.03,70.39,lga_model,86.7,32.82,99.27,state_survey,38.79,0.0,standard
+84004449B47668592871826,Argungu,Kebbi,North West,256840.0,93.56,83.7,97.82,lga_model,4.8,1.43,13.22,state_survey,58.57,37.65,76.85,lga_model,95.2,58.28,100.0,state_survey,63.03,0.05,standard
+84004449B83756218628996,Kiru,Kano,North West,471810.0,66.23,42.52,83.96,lga_model,9.9,3.57,23.63,state_survey,24.44,11.97,43.23,lga_model,17.2,1.15,73.29,state_survey,29.44,0.05,standard
+84004449B50784332444517,Batagarawa,Katsina,North West,281970.0,66.72,42.8,84.41,lga_model,1.5,0.12,5.75,state_survey,32.37,16.89,52.84,lga_model,94.0,53.02,99.96,state_survey,48.65,0.05,standard
+84004449B96622480844315,Bomadi,Delta,South South,80357.0,20.0,8.28,40.44,lga_model,0.6,0.0,3.31,state_survey,44.54,25.37,65.44,lga_model,54.8,8.24,94.36,state_survey,29.98,0.1,standard
+84004449B29878923689477,Kwaya Kusar,Borno,North East,117630.0,45.21,23.47,68.9,lga_model,4.3,1.18,12.44,state_survey,66.98,46.33,82.74,lga_model,96.0,61.61,100.0,state_survey,53.12,0.0,standard
+84004449B14351533051715,Igbo-Etiti,Enugu,South East,274390.0,18.26,7.46,37.68,lga_model,9.9,3.49,23.99,state_survey,69.58,49.16,84.5,lga_model,86.0,31.32,99.21,state_survey,45.94,0.15,medium
+84004449B23957962021120,Doguwa,Kano,North West,226130.0,70.26,47.12,86.35,lga_model,9.9,3.57,23.63,state_survey,24.7,12.12,43.58,lga_model,17.2,1.15,73.29,state_survey,30.52,0.05,standard
+84004449B16714618792777,Bade,Yobe,North East,201250.0,64.22,40.18,82.83,lga_model,4.2,1.16,12.07,state_survey,69.19,48.89,84.15,lga_model,96.6,65.26,100.0,state_survey,58.55,0.0,standard
+84004449B31540721944520,Itu,Akwa Ibom,South South,295480.0,11.68,4.42,26.62,lga_model,0.8,0.0,4.28,state_survey,49.67,29.47,69.99,lga_model,72.0,16.23,97.49,state_survey,33.54,0.0,standard
+84004449B24810064517562,Bama,Borno,North East,339020.0,47.29,25.02,70.68,lga_model,4.3,1.18,12.44,state_survey,65.88,45.11,82.01,lga_model,96.0,61.61,100.0,state_survey,53.37,0.05,standard
+84004449B90748205599582,Gada,Sokoto,North West,310010.0,92.78,82.34,97.44,lga_model,2.5,0.54,7.87,state_survey,57.73,36.86,76.22,lga_model,96.5,64.95,100.0,state_survey,62.38,0.05,standard
+84004449B73349755305004,Gusau,Zamfara,North West,972090.0,64.82,40.5,83.4,lga_model,3.0,0.67,9.47,state_survey,31.63,16.34,52.12,lga_model,55.6,8.5,94.54,state_survey,38.76,0.0,standard
+84004449B16278923839149,Lagos Mainland,Lagos,South West,287980.0,9.71,3.55,22.97,lga_model,0.7,0.0,3.55,state_survey,33.61,17.61,54.39,lga_model,51.8,7.32,93.65,state_survey,23.95,0.45,low
+84004449B51727592409500,Kaita,Katsina,North West,265900.0,78.39,57.44,90.85,lga_model,1.5,0.12,5.75,state_survey,40.95,22.81,61.87,lga_model,94.0,53.02,99.96,state_survey,53.71,0.1,standard
+84004449B20911130688351,Minjibir,Kano,North West,285510.0,57.44,33.73,78.2,lga_model,9.9,3.57,23.63,state_survey,20.98,10.0,38.5,lga_model,17.2,1.15,73.29,state_survey,26.38,0.05,standard
+84004449B83991568890388,Ini,Akwa Ibom,South South,126430.0,21.19,8.86,42.19,lga_model,0.8,0.0,4.28,state_survey,66.13,45.26,82.26,lga_model,72.0,16.23,97.49,state_survey,40.03,0.1,standard
+84004449B29574259367804,Talata Mafara,Zamfara,North West,347030.0,89.51,75.6,96.1,lga_model,3.0,0.67,9.47,state_survey,39.82,21.9,60.88,lga_model,55.6,8.5,94.54,state_survey,46.98,0.0,standard
+84004449B5075906752484,Gwandu,Kebbi,North West,178810.0,93.36,83.26,97.73,lga_model,4.8,1.43,13.22,state_survey,65.14,44.38,81.48,lga_model,95.2,58.28,100.0,state_survey,64.62,0.0,standard
+84004449B53699379598277,Birnin Magaji-Kiyaw,Zamfara,North West,188350.0,88.68,74.03,95.74,lga_model,3.0,0.67,9.47,state_survey,40.32,22.26,61.38,lga_model,55.6,8.5,94.54,state_survey,46.9,0.1,standard
+84004449B64378487839934,Shanono,Kano,North West,168690.0,65.83,42.09,83.72,lga_model,9.9,3.57,23.63,state_survey,23.54,11.44,42.03,lga_model,17.2,1.15,73.29,state_survey,29.12,0.1,standard
+84004449B53174064204838,Rogo,Kano,North West,340030.0,68.63,45.21,85.41,lga_model,9.9,3.57,23.63,state_survey,23.81,11.6,42.4,lga_model,17.2,1.15,73.29,state_survey,29.89,0.1,standard
+84004449B75155131627410,Batsari,Katsina,North West,292060.0,82.47,63.58,92.85,lga_model,1.5,0.12,5.75,state_survey,42.13,23.68,63.01,lga_model,94.0,53.02,99.96,state_survey,55.02,0.05,standard
+84004449B38191659730974,Eket,Akwa Ibom,South South,445050.0,19.72,8.13,40.02,lga_model,0.8,0.0,4.28,state_survey,50.77,30.39,70.9,lga_model,72.0,16.23,97.49,state_survey,35.82,0.0,standard
+84004449B53048243120683,Okobo,Akwa Ibom,South South,86160.0,21.33,8.93,42.4,lga_model,0.8,0.0,4.28,state_survey,62.5,41.38,79.8,lga_model,72.0,16.23,97.49,state_survey,39.16,0.05,standard
+84004449B62923529874850,Kano Municipal,Kano,North West,251430.0,15.9,6.45,33.55,lga_model,9.9,3.57,23.63,state_survey,8.92,3.77,19.02,lga_model,17.2,1.15,73.29,state_survey,12.98,0.45,low
+84004449B96186232699799,Bursari,Yobe,North East,233070.0,75.7,53.78,89.43,lga_model,4.2,1.16,12.07,state_survey,72.82,53.28,86.4,lga_model,96.6,65.26,100.0,state_survey,62.33,0.25,medium
+84004449B62202544773839,Maiyama,Kebbi,North West,196510.0,94.12,84.92,98.04,lga_model,4.8,1.43,13.22,state_survey,69.85,49.72,84.54,lga_model,95.2,58.28,100.0,state_survey,65.99,0.0,standard
+84004449B39593366386599,Lagos Island,Lagos,South West,55546.0,10.19,3.76,23.92,lga_model,0.7,0.0,3.55,state_survey,32.14,16.65,52.74,lga_model,51.8,7.32,93.65,state_survey,23.71,0.45,low
+84004449B56250061283746,Madobi,Kano,North West,255950.0,62.54,38.65,81.65,lga_model,9.9,3.57,23.63,state_survey,27.25,13.63,46.84,lga_model,17.2,1.15,73.29,state_survey,29.22,0.05,standard
+84004449B50119631386302,Miga,Jigawa,North West,147330.0,81.66,62.39,92.44,lga_model,5.6,1.75,15.0,state_survey,60.02,39.08,77.9,lga_model,80.3,23.51,98.57,state_survey,56.89,0.05,standard
+84004449B69162617197814,Rimi,Katsina,North West,227680.0,78.19,57.15,90.74,lga_model,1.5,0.12,5.75,state_survey,40.72,22.64,61.65,lga_model,94.0,53.02,99.96,state_survey,53.6,0.0,standard
+84004449B11892195229113,Gabasawa,Kano,North West,245390.0,52.63,29.53,74.68,lga_model,9.9,3.57,23.63,state_survey,13.63,6.09,27.25,lga_model,17.2,1.15,73.29,state_survey,23.34,0.05,standard
+84004449B6271605451261,Aleiro,Kebbi,North West,113350.0,87.02,70.8,95.05,lga_model,4.8,1.43,13.22,state_survey,56.83,35.99,75.55,lga_model,95.2,58.28,100.0,state_survey,60.96,0.0,standard
+84004449B2070748465052,Ungogo,Kano,North West,874490.0,19.82,8.35,39.68,lga_model,9.9,3.57,23.63,state_survey,9.16,3.89,19.46,lga_model,17.2,1.15,73.29,state_survey,14.02,0.05,standard
+84004449B69640499448435,Tambuwal,Sokoto,North West,323520.0,94.53,86.07,98.16,lga_model,2.5,0.54,7.87,state_survey,56.68,35.86,75.42,lga_model,96.5,64.95,100.0,state_survey,62.55,0.0,standard
+84004449B45504307071951,Jega,Kebbi,North West,265800.0,89.46,75.33,96.11,lga_model,4.8,1.43,13.22,state_survey,57.09,36.23,75.74,lga_model,95.2,58.28,100.0,state_survey,61.64,0.0,standard
+84004449B12640100979932,Katsina,Katsina,North West,602670.0,32.23,14.96,56.03,lga_model,1.5,0.12,5.75,state_survey,24.57,12.09,43.31,lga_model,94.0,53.02,99.96,state_survey,38.08,0.1,standard
+84004449B34448914611879,Dawakin Kudu,Kano,North West,458330.0,43.25,22.28,66.89,lga_model,9.9,3.57,23.63,state_survey,17.94,8.34,34.05,lga_model,17.2,1.15,73.29,state_survey,22.07,0.0,standard
+84004449B64602589082140,Arewa Dandi,Kebbi,North West,198330.0,94.92,86.71,98.36,lga_model,4.8,1.43,13.22,state_survey,61.12,40.17,78.7,lga_model,95.2,58.28,100.0,state_survey,64.01,0.0,standard
+84004449B74531267686614,Etim Ekpo,Akwa Ibom,South South,172030.0,23.99,10.28,46.11,lga_model,0.8,0.0,4.28,state_survey,60.46,39.31,78.36,lga_model,72.0,16.23,97.49,state_survey,39.31,0.1,standard
+84004449B46612059444341,Albasu,Kano,North West,284800.0,68.96,45.6,85.6,lga_model,9.9,3.57,23.63,state_survey,17.4,8.05,33.24,lga_model,17.2,1.15,73.29,state_survey,28.37,0.05,standard
+84004449B62453983144079,Marte,Borno,North East,112560.0,39.25,19.33,63.43,lga_model,4.3,1.18,12.44,state_survey,76.61,58.18,88.64,lga_model,96.0,61.61,100.0,state_survey,54.04,0.25,medium
+84004449B81870682442051,Kumbotso,Kano,North West,1122500.0,20.22,8.54,40.27,lga_model,9.9,3.57,23.63,state_survey,9.21,3.91,19.55,lga_model,17.2,1.15,73.29,state_survey,14.13,0.0,standard
+84004449B82491635686335,Kazaure,Jigawa,North West,308490.0,72.76,49.98,87.84,lga_model,5.6,1.75,15.0,state_survey,54.75,34.07,73.93,lga_model,80.3,23.51,98.57,state_survey,53.35,0.0,standard
+84004449B47765509462918,Malumfashi,Katsina,North West,299130.0,79.5,59.04,91.4,lga_model,1.5,0.12,5.75,state_survey,52.04,31.67,71.77,lga_model,94.0,53.02,99.96,state_survey,56.76,0.0,standard
+84004449B84438029211628,Udi,Enugu,South East,356970.0,17.22,6.97,36.04,lga_model,9.9,3.49,23.99,state_survey,67.41,46.66,83.11,lga_model,86.0,31.32,99.21,state_survey,45.13,0.05,standard
+84004449B76079821352345,Dutse,Jigawa,North West,474330.0,68.55,44.94,85.45,lga_model,5.6,1.75,15.0,state_survey,50.18,30.07,70.23,lga_model,80.3,23.51,98.57,state_survey,51.16,0.0,standard
+84004449B1946874526456,Gwaram,Jigawa,North West,366490.0,81.11,61.54,92.17,lga_model,5.6,1.75,15.0,state_survey,58.11,37.22,76.5,lga_model,80.3,23.51,98.57,state_survey,56.28,0.0,standard
+84004449B66633194012572,Zangon Kataf,Kaduna,North West,365690.0,79.5,59.24,91.33,lga_model,2.4,0.5,7.6,state_survey,78.03,60.2,89.41,lga_model,97.0,63.8,100.0,state_survey,64.23,0.05,standard
+84004449B6623190681013,Kiyawa,Jigawa,North West,253280.0,68.66,45.06,85.52,lga_model,5.6,1.75,15.0,state_survey,52.52,32.08,72.16,lga_model,80.3,23.51,98.57,state_survey,51.77,0.05,standard
+84004449B59131769813690,Zaki,Bauchi,North East,283900.0,77.75,56.66,90.48,lga_model,5.6,1.75,14.99,state_survey,44.15,25.2,64.92,lga_model,39.5,4.44,89.72,state_survey,41.75,0.15,medium
+84004449B45199970041280,Opobo/Nkoro,Rivers,South South,25325.0,23.4,10.08,45.02,lga_model,0.9,0.0,4.04,state_survey,50.45,30.2,70.55,lga_model,15.4,0.95,70.76,state_survey,22.54,0.1,standard
+84004449B2958164155764,Shira,Bauchi,North East,369860.0,77.64,56.5,90.42,lga_model,5.6,1.75,14.99,state_survey,38.06,20.72,58.99,lga_model,39.5,4.44,89.72,state_survey,40.2,0.05,standard
+84004449B18238523549774,Dass,Bauchi,North East,176450.0,74.58,52.35,88.81,lga_model,5.6,1.75,14.99,state_survey,54.22,33.59,73.52,lga_model,39.5,4.44,89.72,state_survey,43.47,0.0,standard
+84004449B89768116153303,Enugu North,Enugu,South East,317890.0,11.33,4.29,25.89,lga_model,9.9,3.49,23.99,state_survey,40.56,22.35,61.74,lga_model,86.0,31.32,99.21,state_survey,36.95,0.2,medium
+84004449B60457572301093,Buji,Jigawa,North West,140170.0,80.59,60.76,91.92,lga_model,5.6,1.75,15.0,state_survey,57.94,37.05,76.37,lga_model,80.3,23.51,98.57,state_survey,56.11,0.1,standard
+84004449B14245173017810,Ukanafun,Akwa Ibom,South South,167620.0,18.87,7.72,38.73,lga_model,0.8,0.0,4.28,state_survey,69.23,48.78,84.26,lga_model,72.0,16.23,97.49,state_survey,40.22,0.1,standard
+84004449B41075690234097,Agaie,Niger,North Central,184930.0,90.3,77.32,96.39,lga_model,11.2,4.11,26.19,state_survey,68.62,48.24,83.78,lga_model,90.6,41.68,99.65,state_survey,65.18,0.0,standard
+84004449B81757100791154,Bagwai,Kano,North West,277560.0,70.08,46.9,86.25,lga_model,9.9,3.57,23.63,state_survey,23.6,11.48,42.12,lga_model,17.2,1.15,73.29,state_survey,30.2,0.05,standard
+84004449B78887461045572,Kajuru,Kaduna,North West,192860.0,79.61,59.41,91.39,lga_model,2.4,0.5,7.6,state_survey,77.68,59.73,89.21,lga_model,97.0,63.8,100.0,state_survey,64.17,0.05,standard
+84004449B38782520923301,Katcha,Niger,North Central,170910.0,94.25,85.45,98.05,lga_model,11.2,4.11,26.19,state_survey,74.18,55.01,87.21,lga_model,90.6,41.68,99.65,state_survey,67.56,0.0,standard
+84004449B86077831130564,Kafur,Katsina,North West,289050.0,81.48,62.03,92.38,lga_model,1.5,0.12,5.75,state_survey,51.98,31.62,71.72,lga_model,94.0,53.02,99.96,state_survey,57.24,0.1,standard
+84004449B5471941385256,Wasagu-Danko,Kebbi,North West,491880.0,94.51,85.8,98.2,lga_model,4.8,1.43,13.22,state_survey,71.94,52.24,85.84,lga_model,95.2,58.28,100.0,state_survey,66.61,0.0,standard
+84004449B78046868345820,Bida,Niger,North Central,336500.0,64.88,40.81,83.29,lga_model,11.2,4.11,26.19,state_survey,49.08,29.1,69.35,lga_model,90.6,41.68,99.65,state_survey,53.94,0.0,standard
+84004449B23091218399335,Kirfi,Bauchi,North East,233210.0,74.62,52.4,88.84,lga_model,5.6,1.75,14.99,state_survey,36.49,19.63,57.36,lga_model,39.5,4.44,89.72,state_survey,39.05,0.05,standard
+84004449B94708124626533,Dandi,Kebbi,North West,157220.0,95.24,87.44,98.49,lga_model,4.8,1.43,13.22,state_survey,64.23,43.4,80.86,lga_model,95.2,58.28,100.0,state_survey,64.87,0.0,standard
+84004449B68046827877479,Bagudu,Kebbi,North West,384630.0,94.83,86.5,98.32,lga_model,4.8,1.43,13.22,state_survey,71.39,51.57,85.5,lga_model,95.2,58.28,100.0,state_survey,66.55,0.0,standard
+84004449B22596070026850,Kankara,Katsina,North West,351190.0,82.51,63.63,92.87,lga_model,1.5,0.12,5.75,state_survey,53.69,33.12,73.09,lga_model,94.0,53.02,99.96,state_survey,57.92,0.0,standard
+84004449B73774065169455,Itas/Gadau,Bauchi,North East,385490.0,73.25,50.64,88.1,lga_model,5.6,1.75,14.99,state_survey,39.77,21.94,60.72,lga_model,39.5,4.44,89.72,state_survey,39.53,0.1,standard
+84004449B35366216247234,Apapa,Lagos,South West,201460.0,10.42,3.85,24.36,lga_model,0.7,0.0,3.55,state_survey,33.79,17.72,54.59,lga_model,51.8,7.32,93.65,state_survey,24.18,0.3,low
+84004449B90765828923895,Ondo East,Ondo,South West,58190.0,21.54,9.05,42.68,lga_model,4.2,1.15,12.2,state_survey,69.43,48.97,84.4,lga_model,78.4,21.48,98.34,state_survey,43.39,0.2,medium
+84004449B68424927937095,Warji,Bauchi,North East,182080.0,76.64,55.11,89.9,lga_model,5.6,1.75,14.99,state_survey,47.48,27.83,67.92,lga_model,39.5,4.44,89.72,state_survey,42.31,0.1,standard
+84004449B13619257897186,Katagum,Bauchi,North East,370940.0,63.18,39.16,82.14,lga_model,5.6,1.75,14.99,state_survey,32.95,17.26,53.51,lga_model,39.5,4.44,89.72,state_survey,35.31,0.0,standard
+84004449B34197019698414,Mani,Katsina,North West,235590.0,81.46,61.99,92.36,lga_model,1.5,0.12,5.75,state_survey,41.72,23.38,62.61,lga_model,94.0,53.02,99.96,state_survey,54.67,0.05,standard
+84004449B60875368726655,Sanga,Kaduna,North West,216310.0,73.81,51.43,88.37,lga_model,2.4,0.5,7.6,state_survey,77.99,60.16,89.39,lga_model,97.0,63.8,100.0,state_survey,62.8,0.05,standard
+84004449B13284663347406,Bogoro,Bauchi,North East,167120.0,74.0,51.59,88.5,lga_model,5.6,1.75,14.99,state_survey,50.05,29.96,70.13,lga_model,39.5,4.44,89.72,state_survey,42.29,0.05,standard
+84004449B30138557891529,Fika,Yobe,North East,256680.0,74.84,52.64,88.98,lga_model,4.2,1.16,12.07,state_survey,69.49,49.24,84.34,lga_model,96.6,65.26,100.0,state_survey,61.28,0.05,standard
+84004449B62268577099434,Kuje,FCT Abuja,North Central,315840.0,25.43,11.08,47.93,lga_model,2.8,0.61,8.91,state_survey,49.66,29.35,70.08,lga_model,21.2,1.61,78.1,state_survey,24.77,0.0,standard
+84004449B74188195323196,Sule Tankarkar,Jigawa,North West,141680.0,68.8,45.22,85.6,lga_model,5.6,1.75,15.0,state_survey,52.71,32.26,72.32,lga_model,80.3,23.51,98.57,state_survey,51.85,0.2,medium
+84004449B33426720848048,Ibadan North East,Oyo,South West,274960.0,11.17,4.22,25.61,lga_model,4.8,1.43,13.21,state_survey,50.63,30.35,70.72,lga_model,18.5,1.3,75.04,state_survey,21.28,0.25,medium
+84004449B40403094504722,Bindawa,Katsina,North West,202240.0,83.65,65.46,93.41,lga_model,1.5,0.12,5.75,state_survey,42.32,23.82,63.19,lga_model,94.0,53.02,99.96,state_survey,55.37,0.05,standard
+84004449B67712059790846,Ilorin South,Kwara,North Central,585760.0,33.41,15.76,57.19,lga_model,4.0,1.11,11.47,state_survey,41.68,23.27,62.7,lga_model,98.7,80.04,100.0,state_survey,44.45,0.0,standard
+84004449B85345288693768,Gamawa,Bauchi,North East,419690.0,78.16,57.23,90.69,lga_model,5.6,1.75,14.99,state_survey,39.49,21.74,60.44,lga_model,39.5,4.44,89.72,state_survey,40.69,0.15,medium
+84004449B25244628999327,Kafin Hausa,Jigawa,North West,519060.0,81.65,62.38,92.43,lga_model,5.6,1.75,15.0,state_survey,57.0,36.16,75.67,lga_model,80.3,23.51,98.57,state_survey,56.14,0.05,standard
+84004449B96453349355228,Ado Odo/Ota,Ogun,South West,3415300.0,13.81,5.4,30.33,lga_model,3.3,0.82,9.92,state_survey,38.85,21.21,59.91,lga_model,86.7,32.82,99.27,state_survey,35.67,0.0,standard
+84004449B8092509503722,Garko,Kano,North West,249300.0,59.17,35.35,79.4,lga_model,9.9,3.57,23.63,state_survey,27.45,13.75,47.09,lga_model,17.2,1.15,73.29,state_survey,28.43,0.05,standard
+84004449B72219888524723,Kubau,Kaduna,North West,432820.0,84.34,66.79,93.68,lga_model,2.4,0.5,7.6,state_survey,72.29,52.69,86.04,lga_model,97.0,63.8,100.0,state_survey,64.01,0.05,standard
+84004449B37801807948570,Wukari,Taraba,North East,410350.0,48.93,26.38,71.92,lga_model,15.3,5.87,33.65,state_survey,79.88,62.61,90.52,lga_model,97.7,69.73,100.0,state_survey,60.45,0.05,standard
+84004449B35558768613037,Gwarzo,Kano,North West,317490.0,57.1,33.43,77.96,lga_model,9.9,3.57,23.63,state_survey,23.13,11.21,41.48,lga_model,17.2,1.15,73.29,state_survey,26.83,0.05,standard
+84004449B92236916864197,Oyigbo,Rivers,South South,544760.0,16.07,6.47,34.03,lga_model,0.9,0.0,4.04,state_survey,43.45,24.59,64.37,lga_model,15.4,0.95,70.76,state_survey,18.95,0.05,standard
+84004449B65866036896916,Ughelli South,Delta,South South,484920.0,12.08,4.6,27.35,lga_model,0.6,0.0,3.31,state_survey,44.37,25.24,65.29,lga_model,54.8,8.24,94.36,state_survey,27.96,0.0,standard
+84004449B56098362997024,Fakai,Kebbi,North West,181350.0,94.43,85.61,98.17,lga_model,4.8,1.43,13.22,state_survey,75.79,57.15,88.13,lga_model,95.2,58.28,100.0,state_survey,67.55,0.25,medium
+84004449B82224038848296,Kaugama,Jigawa,North West,159690.0,83.36,65.08,93.25,lga_model,5.6,1.75,15.0,state_survey,60.16,39.22,78.0,lga_model,80.3,23.51,98.57,state_survey,57.35,0.0,standard
+84004449B25122711875230,Esan Central,Edo,South South,180530.0,16.04,6.43,34.06,lga_model,1.8,0.24,6.45,state_survey,49.61,29.43,69.92,lga_model,22.9,1.82,79.74,state_survey,22.59,0.1,standard
+84004449B47427436120205,Goronyo,Sokoto,North West,188110.0,94.97,87.06,98.34,lga_model,2.5,0.54,7.87,state_survey,56.97,36.13,75.64,lga_model,96.5,64.95,100.0,state_survey,62.73,0.05,standard
+84004449B60765226524792,Ibarapa East,Oyo,South West,143300.0,21.62,9.11,42.72,lga_model,4.8,1.43,13.21,state_survey,83.18,67.62,92.27,lga_model,18.5,1.3,75.04,state_survey,32.02,0.0,standard
+84004449B91365017846866,Ikpoba-Okha,Edo,South South,574880.0,10.95,4.14,25.12,lga_model,1.8,0.24,6.45,state_survey,25.67,12.64,44.93,lga_model,22.9,1.82,79.74,state_survey,15.33,0.0,standard
+84004449B56802385083499,Awgu,Enugu,South East,223190.0,36.69,17.62,60.94,lga_model,9.9,3.49,23.99,state_survey,76.38,57.71,88.58,lga_model,86.0,31.32,99.21,state_survey,52.24,0.05,standard
+84004449B40631956575945,Olorunsogo,Oyo,South West,103890.0,18.19,7.42,37.61,lga_model,4.8,1.43,13.21,state_survey,81.42,64.94,91.33,lga_model,18.5,1.3,75.04,state_survey,30.73,0.0,standard
+84004449B10153969246644,Kabba/Bunu,Kogi,North Central,217830.0,69.0,45.49,85.7,lga_model,3.1,0.74,9.48,state_survey,85.84,71.72,93.69,lga_model,90.3,40.78,99.63,state_survey,62.06,0.05,standard
+84004449B84206864186250,Ningi,Bauchi,North East,664020.0,72.85,50.14,87.88,lga_model,5.6,1.75,14.99,state_survey,53.85,33.26,73.24,lga_model,39.5,4.44,89.72,state_survey,42.95,0.1,standard
+84004449B18682838884827,Kurmi,Taraba,North East,117990.0,39.41,19.52,63.46,lga_model,15.3,5.87,33.65,state_survey,81.22,64.57,91.25,lga_model,97.7,69.73,100.0,state_survey,58.41,0.25,medium
+84004449B75348496545912,Bakori,Katsina,North West,223360.0,81.46,62.0,92.37,lga_model,1.5,0.12,5.75,state_survey,52.18,31.79,71.88,lga_model,94.0,53.02,99.96,state_survey,57.29,0.1,standard
+84004449B97077543862914,Nsit Atai,Akwa Ibom,South South,91225.0,24.93,10.78,47.37,lga_model,0.8,0.0,4.28,state_survey,60.6,39.45,78.46,lga_model,72.0,16.23,97.49,state_survey,39.58,0.1,standard
+84004449B30960739991275,Kankia,Katsina,North West,197980.0,79.09,58.44,91.2,lga_model,1.5,0.12,5.75,state_survey,41.08,22.91,62.0,lga_model,94.0,53.02,99.96,state_survey,53.92,0.0,standard
+84004449B11149091880642,Gagarawa,Jigawa,North West,111180.0,80.54,60.68,91.89,lga_model,5.6,1.75,15.0,state_survey,57.03,36.19,75.69,lga_model,80.3,23.51,98.57,state_survey,55.87,0.15,medium
+84004449B53505896009205,Giade,Bauchi,North East,296310.0,74.35,52.06,88.69,lga_model,5.6,1.75,14.99,state_survey,35.12,18.7,55.9,lga_model,39.5,4.44,89.72,state_survey,38.64,0.05,standard
+84004449B98458274973567,Iguegben,Edo,South South,112920.0,26.54,11.72,49.28,lga_model,1.8,0.24,6.45,state_survey,50.73,30.37,70.85,lga_model,22.9,1.82,79.74,state_survey,25.49,0.1,standard
+84004449B54157235383359,Akure North,Ondo,South West,394920.0,14.0,5.45,30.76,lga_model,4.2,1.15,12.2,state_survey,58.05,36.92,76.64,lga_model,78.4,21.48,98.34,state_survey,38.66,0.0,standard
+84004449B85269184764848,Khana,Rivers,South South,338960.0,21.14,8.93,41.84,lga_model,0.9,0.0,4.04,state_survey,58.22,37.22,76.66,lga_model,15.4,0.95,70.76,state_survey,23.92,0.0,standard
+84004449B55366886835837,Oruk Anam,Akwa Ibom,South South,261850.0,17.86,7.24,37.16,lga_model,0.8,0.0,4.28,state_survey,66.17,45.31,82.29,lga_model,72.0,16.23,97.49,state_survey,39.21,0.1,standard
+84004449B64711192807527,Misau,Bauchi,North East,422250.0,78.52,57.75,90.87,lga_model,5.6,1.75,14.99,state_survey,35.02,18.64,55.8,lga_model,39.5,4.44,89.72,state_survey,39.66,0.0,standard
+84004449B99465006226226,Kolokuma/Opokuma,Bayelsa,South South,122360.0,23.08,9.87,44.73,lga_model,4.8,1.39,13.5,state_survey,58.49,37.37,76.94,lga_model,95.4,58.11,100.0,state_survey,45.44,0.05,standard
+84004449B70528213113809,Karaye,Kano,North West,242020.0,71.82,49.0,87.24,lga_model,9.9,3.57,23.63,state_survey,23.44,11.39,41.9,lga_model,17.2,1.15,73.29,state_survey,30.59,0.05,standard
+84004449B84100135495566,Sagbama,Bayelsa,South South,181600.0,25.48,11.12,47.96,lga_model,4.8,1.39,13.5,state_survey,55.55,34.6,74.72,lga_model,95.4,58.11,100.0,state_survey,45.31,0.15,medium
+84004449B1555834141522,Garki,Jigawa,North West,223920.0,68.37,44.73,85.35,lga_model,5.6,1.75,15.0,state_survey,51.88,31.52,71.64,lga_model,80.3,23.51,98.57,state_survey,51.54,0.2,medium
+84004449B64210675733922,Mai'Adua,Katsina,North West,382860.0,81.87,62.64,92.56,lga_model,1.5,0.12,5.75,state_survey,38.41,20.98,59.34,lga_model,94.0,53.02,99.96,state_survey,53.95,0.0,standard
+84004449B47100739720865,Ezza North,Ebonyi,South East,206920.0,25.6,11.28,47.88,lga_model,3.4,0.89,9.94,state_survey,91.9,82.15,96.7,lga_model,53.8,7.91,94.14,state_survey,43.68,0.0,standard
+84004449B41068539592461,Ibi,Taraba,North East,115050.0,61.56,37.49,81.12,lga_model,15.3,5.87,33.65,state_survey,80.32,63.26,90.76,lga_model,97.7,69.73,100.0,state_survey,63.72,0.2,medium
+84004449B99424263527124,Omala,Kogi,North Central,142230.0,66.64,42.83,84.3,lga_model,3.1,0.74,9.48,state_survey,85.29,70.83,93.41,lga_model,90.3,40.78,99.63,state_survey,61.33,0.05,standard
+84004449B88159475712980,Ile Oluji/Okeigbo,Ondo,South West,458390.0,14.22,5.55,31.14,lga_model,4.2,1.15,12.2,state_survey,63.96,42.87,80.83,lga_model,78.4,21.48,98.34,state_survey,40.19,0.0,standard
+84004449B26676347913877,Baure,Katsina,North West,340650.0,75.01,52.79,89.1,lga_model,1.5,0.12,5.75,state_survey,49.31,29.35,69.49,lga_model,94.0,53.02,99.96,state_survey,54.96,0.0,standard
+84004449B86258112415393,Dutsin Ma,Katsina,North West,283930.0,85.58,68.7,94.3,lga_model,1.5,0.12,5.75,state_survey,39.93,22.07,60.87,lga_model,94.0,53.02,99.96,state_survey,55.25,0.0,standard
+84004449B42897587826605,Uhunmwonde,Edo,South South,288910.0,17.3,7.03,36.12,lga_model,1.8,0.24,6.45,state_survey,33.14,17.28,53.91,lga_model,22.9,1.82,79.74,state_survey,18.79,0.0,standard
+84004449B96971531554224,Taura,Jigawa,North West,186890.0,73.29,50.65,88.14,lga_model,5.6,1.75,15.0,state_survey,54.05,33.44,73.38,lga_model,80.3,23.51,98.57,state_survey,53.31,0.0,standard
+84004449B16473442269812,Ughelli North,Delta,South South,608680.0,10.4,3.87,24.2,lga_model,0.6,0.0,3.31,state_survey,37.0,19.87,58.07,lga_model,54.8,8.24,94.36,state_survey,25.7,0.0,standard
+84004449B57896137328677,Orhionmwon,Edo,South South,217030.0,31.33,14.41,55.06,lga_model,1.8,0.24,6.45,state_survey,58.68,37.58,77.06,lga_model,22.9,1.82,79.74,state_survey,28.68,0.05,standard
+84004449B90831293248323,Soba,Kaduna,North West,385740.0,83.46,65.34,93.26,lga_model,2.4,0.5,7.6,state_survey,71.05,51.17,85.28,lga_model,97.0,63.8,100.0,state_survey,63.48,0.1,standard
+84004449B77224291721441,Karasuwa,Yobe,North East,120270.0,63.51,39.45,82.38,lga_model,4.2,1.16,12.07,state_survey,70.34,50.24,84.87,lga_model,96.6,65.26,100.0,state_survey,58.66,0.2,medium
+84004449B66351444840585,Ondo West,Ondo,South West,350360.0,12.99,5.0,28.99,lga_model,4.2,1.15,12.2,state_survey,60.6,39.41,78.49,lga_model,78.4,21.48,98.34,state_survey,39.05,0.0,standard
+84004449B49811936757176,Ika South,Delta,South South,201500.0,17.57,7.1,36.7,lga_model,0.6,0.0,3.31,state_survey,40.88,22.63,61.98,lga_model,54.8,8.24,94.36,state_survey,28.46,0.0,standard
+84004449B43824241108050,Oye,Ekiti,South West,228880.0,18.68,7.55,38.72,lga_model,1.4,0.01,6.28,state_survey,68.78,48.13,84.04,lga_model,34.1,3.45,87.35,state_survey,30.74,0.1,standard
+84004449B49310937775861,Bichi,Kano,North West,422130.0,67.34,43.75,84.64,lga_model,9.9,3.57,23.63,state_survey,16.12,7.37,31.25,lga_model,17.2,1.15,73.29,state_survey,27.64,0.0,standard
+84004449B81734436277286,Kwali,FCT Abuja,North Central,192630.0,40.91,20.38,65.1,lga_model,2.8,0.61,8.91,state_survey,52.43,31.71,72.36,lga_model,21.2,1.61,78.1,state_survey,29.33,0.0,standard
+84004449B47610874086341,Oyo West,Oyo,South West,386120.0,11.95,4.56,27.05,lga_model,4.8,1.43,13.21,state_survey,55.03,34.22,74.25,lga_model,18.5,1.3,75.04,state_survey,22.57,0.0,standard
+84004449B54329298660371,Kusada,Katsina,North West,144720.0,82.03,62.89,92.64,lga_model,1.5,0.12,5.75,state_survey,41.86,23.48,62.75,lga_model,94.0,53.02,99.96,state_survey,54.85,0.0,standard
+84004449B87112740756825,Roni,Jigawa,North West,183540.0,82.17,63.18,92.68,lga_model,5.6,1.75,15.0,state_survey,56.71,35.89,75.44,lga_model,80.3,23.51,98.57,state_survey,56.19,0.0,standard
+84004449B20806448319279,Toro,Bauchi,North East,529610.0,73.73,51.25,88.36,lga_model,5.6,1.75,14.99,state_survey,54.3,33.66,73.59,lga_model,39.5,4.44,89.72,state_survey,43.28,0.05,standard
+84004449B96857899605271,Akure South,Ondo,South West,690570.0,12.49,4.78,28.09,lga_model,4.2,1.15,12.2,state_survey,50.66,30.27,70.85,lga_model,78.4,21.48,98.34,state_survey,36.44,0.0,standard
+84004449B59034776191050,Igabi,Kaduna,North West,1185000.0,57.97,34.17,78.62,lga_model,2.4,0.5,7.6,state_survey,48.98,29.08,69.21,lga_model,97.0,63.8,100.0,state_survey,51.59,0.0,standard
+84004449B25175559460562,Okene,Kogi,North Central,282670.0,44.29,22.92,67.95,lga_model,3.1,0.74,9.48,state_survey,68.99,48.43,84.15,lga_model,90.3,40.78,99.63,state_survey,51.67,0.05,standard
+84004449B76321499688593,Onitsha South,Anambra,South East,77417.0,12.54,4.79,28.24,lga_model,3.5,0.91,10.32,state_survey,25.41,12.51,44.55,lga_model,31.4,3.02,85.86,state_survey,18.21,0.3,low
+84004449B46928198430986,Agatu,Benue,North Central,68006.0,19.6,8.15,39.63,lga_model,2.8,0.61,8.88,state_survey,75.25,56.25,87.9,lga_model,48.8,6.52,92.84,state_survey,36.61,0.1,standard
+84004449B23928621614182,Dala,Kano,North West,303960.0,16.27,6.62,34.16,lga_model,9.9,3.57,23.63,state_survey,8.64,3.64,18.5,lga_model,17.2,1.15,73.29,state_survey,13.0,0.35,low
+84004449B40708429818190,Anka,Zamfara,North West,194710.0,84.99,67.47,94.1,lga_model,3.0,0.67,9.47,state_survey,58.49,37.46,76.87,lga_model,55.6,8.5,94.54,state_survey,50.52,0.05,standard
+84004449B83799364788828,Tofa,Kano,North West,170150.0,49.54,27.01,72.26,lga_model,9.9,3.57,23.63,state_survey,19.29,9.07,36.06,lga_model,17.2,1.15,73.29,state_survey,23.98,0.05,standard
+84004449B89126057343053,Ingawa,Katsina,North West,251130.0,83.35,64.98,93.27,lga_model,1.5,0.12,5.75,state_survey,47.06,27.51,67.54,lga_model,94.0,53.02,99.96,state_survey,56.48,0.0,standard
+84004449B85325419681798,Uvwie,Delta,South South,409420.0,10.2,3.78,23.82,lga_model,0.6,0.0,3.31,state_survey,27.34,13.64,47.04,lga_model,54.8,8.24,94.36,state_survey,23.24,0.1,standard
+84004449B13179754366680,Idanre,Ondo,South West,228450.0,28.56,12.75,51.96,lga_model,4.2,1.15,12.2,state_survey,66.66,45.8,82.63,lga_model,78.4,21.48,98.34,state_survey,44.45,0.1,standard
+84004449B33614872998728,Okpe,Delta,South South,208710.0,12.63,4.84,28.35,lga_model,0.6,0.0,3.31,state_survey,37.42,20.17,58.51,lga_model,54.8,8.24,94.36,state_survey,26.36,0.0,standard
+84004449B85686042648414,Anambra West,Anambra,South East,81227.0,33.54,15.59,57.77,lga_model,3.5,0.91,10.32,state_survey,60.74,39.65,78.52,lga_model,31.4,3.02,85.86,state_survey,32.29,0.1,standard
+84004449B96719274875010,Mushin,Lagos,South West,344010.0,10.86,4.04,25.19,lga_model,0.7,0.0,3.55,state_survey,32.61,16.95,53.27,lga_model,51.8,7.32,93.65,state_survey,23.99,0.5,low
+84004449B20475790544945,Shagamu,Ogun,South West,591060.0,12.69,4.9,28.35,lga_model,3.3,0.82,9.92,state_survey,37.17,20.04,58.19,lga_model,86.7,32.82,99.27,state_survey,34.97,0.0,standard
+84004449B66211361166529,Biase,Cross River,South South,115430.0,37.07,17.95,61.2,lga_model,1.2,0.0,5.13,state_survey,78.19,60.12,89.62,lga_model,93.3,48.28,99.95,state_survey,52.44,0.15,medium
+84004449B56903100112273,Gaya,Kano,North West,285270.0,66.71,43.05,84.26,lga_model,9.9,3.57,23.63,state_survey,16.07,7.35,31.19,lga_model,17.2,1.15,73.29,state_survey,27.47,0.05,standard
+84004449B63904778408605,Charanchi,Katsina,North West,225330.0,80.38,60.36,91.84,lga_model,1.5,0.12,5.75,state_survey,40.01,22.13,60.95,lga_model,94.0,53.02,99.96,state_survey,53.97,0.05,standard
+84004449B89276460429009,Etsako Central,Edo,South South,123460.0,29.77,13.51,53.24,lga_model,1.8,0.24,6.45,state_survey,62.31,41.2,79.65,lga_model,22.9,1.82,79.74,state_survey,29.19,0.0,standard
+84004449B41247280443997,Darazo,Bauchi,North East,479070.0,68.58,45.01,85.45,lga_model,5.6,1.75,14.99,state_survey,38.59,21.1,59.54,lga_model,39.5,4.44,89.72,state_survey,38.07,0.0,standard
+84004449B85621509296274,Ijumu,Kogi,North Central,261060.0,53.41,30.05,75.38,lga_model,3.1,0.74,9.48,state_survey,85.62,71.36,93.58,lga_model,90.3,40.78,99.63,state_survey,58.11,0.05,standard
+84004449B70769954177842,Irepodun,Kwara,North Central,201160.0,52.17,29.05,74.41,lga_model,4.0,1.11,11.47,state_survey,75.72,56.96,88.14,lga_model,98.7,80.04,100.0,state_survey,57.65,0.0,standard
+84004449B39533311671994,Egbeda,Oyo,South West,661810.0,8.36,3.01,20.12,lga_model,4.8,1.43,13.21,state_survey,53.46,32.8,73.02,lga_model,18.5,1.3,75.04,state_survey,21.28,0.0,standard
+84004449B80268129059653,Akoko South East,Ondo,South West,69586.0,23.11,9.84,44.88,lga_model,4.2,1.15,12.2,state_survey,77.88,59.74,89.43,lga_model,78.4,21.48,98.34,state_survey,45.9,0.1,standard
+84004449B9433189967958,Faskari,Katsina,North West,332850.0,81.22,61.63,92.25,lga_model,1.5,0.12,5.75,state_survey,54.57,33.92,73.79,lga_model,94.0,53.02,99.96,state_survey,57.82,0.0,standard
+84004449B7687579004050,Makarfi,Kaduna,North West,218120.0,73.88,51.53,88.4,lga_model,2.4,0.5,7.6,state_survey,66.76,46.18,82.54,lga_model,97.0,63.8,100.0,state_survey,60.01,0.05,standard
+84004449B96500001601589,Udu,Delta,South South,418370.0,9.27,3.39,22.0,lga_model,0.6,0.0,3.31,state_survey,30.2,15.4,50.51,lga_model,54.8,8.24,94.36,state_survey,23.72,0.0,standard
+84004449B79117007204492,Bunkure,Kano,North West,243580.0,67.05,43.43,84.47,lga_model,9.9,3.57,23.63,state_survey,28.6,14.45,48.5,lga_model,17.2,1.15,73.29,state_survey,30.69,0.05,standard
+84004449B55369676333239,Funtua,Katsina,North West,284080.0,74.45,52.06,88.8,lga_model,1.5,0.12,5.75,state_survey,35.89,19.23,56.71,lga_model,94.0,53.02,99.96,state_survey,51.46,0.0,standard
+84004449B18250803168300,Dambatta,Kano,North West,438750.0,48.5,26.19,71.41,lga_model,9.9,3.57,23.63,state_survey,14.47,6.52,28.63,lga_model,17.2,1.15,73.29,state_survey,22.52,0.0,standard
+84004449B5502739293516,Jakusko,Yobe,North East,273030.0,75.62,53.67,89.39,lga_model,4.2,1.16,12.07,state_survey,72.66,53.08,86.3,lga_model,96.6,65.26,100.0,state_survey,62.27,0.2,medium
+84004449B19369670777438,Gwale,Kano,North West,652400.0,16.14,6.56,33.95,lga_model,9.9,3.57,23.63,state_survey,8.6,3.62,18.42,lga_model,17.2,1.15,73.29,state_survey,12.96,0.25,medium
+84004449B13765001706972,Babura,Jigawa,North West,317000.0,68.74,45.15,85.56,lga_model,5.6,1.75,15.0,state_survey,55.01,34.31,74.13,lga_model,80.3,23.51,98.57,state_survey,52.41,0.0,standard
+84004449B96444626876591,Sapele,Delta,South South,385610.0,14.3,5.59,31.29,lga_model,0.6,0.0,3.31,state_survey,38.86,21.17,59.97,lga_model,54.8,8.24,94.36,state_survey,27.14,0.0,standard
+84004449B50563471744981,Ika North East,Delta,South South,299750.0,15.27,6.03,32.94,lga_model,0.6,0.0,3.31,state_survey,43.16,24.32,64.16,lga_model,54.8,8.24,94.36,state_survey,28.46,0.0,standard
+84004449B42525369352052,Surulere,Lagos,South West,382240.0,10.51,3.89,24.52,lga_model,0.7,0.0,3.55,state_survey,32.83,17.1,53.52,lga_model,51.8,7.32,93.65,state_survey,23.96,0.45,low
+84004449B49745290716368,Garun Malam,Kano,North West,157360.0,59.52,35.68,79.64,lga_model,9.9,3.57,23.63,state_survey,26.3,13.06,45.64,lga_model,17.2,1.15,73.29,state_survey,28.23,0.05,standard
+84004449B31377771286044,Offa,Kwara,North Central,155350.0,28.73,13.02,51.79,lga_model,4.0,1.11,11.47,state_survey,47.6,27.84,68.12,lga_model,98.7,80.04,100.0,state_survey,44.76,0.05,standard
+84004449B52501720527002,Shomolu,Lagos,South West,226180.0,11.03,4.11,25.52,lga_model,0.7,0.0,3.55,state_survey,32.8,17.08,53.49,lga_model,51.8,7.32,93.65,state_survey,24.08,0.6,low
+84004449B16056750580231,Makoda,Kano,North West,357810.0,53.96,30.65,75.68,lga_model,9.9,3.57,23.63,state_survey,18.24,8.5,34.5,lga_model,17.2,1.15,73.29,state_survey,24.82,0.05,standard
+84004449B98532358196308,Rimin Gado,Kano,North West,196260.0,66.69,43.03,84.24,lga_model,9.9,3.57,23.63,state_survey,24.25,11.86,42.98,lga_model,17.2,1.15,73.29,state_survey,29.51,0.05,standard
+84004449B28299844240312,Yusufari,Yobe,North East,213380.0,63.04,38.97,82.09,lga_model,4.2,1.16,12.07,state_survey,69.96,49.8,84.64,lga_model,96.6,65.26,100.0,state_survey,58.45,0.4,low
+84004449B16197470176645,Bassa,Kogi,North Central,175890.0,65.07,41.14,83.34,lga_model,3.1,0.74,9.48,state_survey,85.71,71.5,93.62,lga_model,90.3,40.78,99.63,state_survey,61.05,0.05,standard
+84004449B754181912962,Jahun,Jigawa,North West,297100.0,68.43,44.8,85.38,lga_model,5.6,1.75,15.0,state_survey,52.6,32.16,72.23,lga_model,80.3,23.51,98.57,state_survey,51.73,0.05,standard
+84004449B55778044804420,Kurfi,Katsina,North West,190130.0,82.46,63.56,92.85,lga_model,1.5,0.12,5.75,state_survey,41.42,23.16,62.33,lga_model,94.0,53.02,99.96,state_survey,54.85,0.05,standard
+84004449B58535784997627,Esan West,Edo,South South,369940.0,20.97,8.82,41.69,lga_model,1.8,0.24,6.45,state_survey,38.47,20.89,59.59,lga_model,22.9,1.82,79.74,state_survey,21.04,0.0,standard
+84004449B87884049286555,Kaduna North,Kaduna,North West,650970.0,32.03,14.95,55.6,lga_model,2.4,0.5,7.6,state_survey,38.01,20.7,58.92,lga_model,97.0,63.8,100.0,state_survey,42.36,0.1,standard
+84004449B72621407665433,Daura,Katsina,North West,381990.0,65.72,41.71,83.8,lga_model,1.5,0.12,5.75,state_survey,35.23,18.78,56.0,lga_model,94.0,53.02,99.96,state_survey,49.11,0.05,standard
+84004449B61991685776659,Gassol,Taraba,North East,236950.0,67.15,43.36,84.63,lga_model,15.3,5.87,33.65,state_survey,76.2,57.5,88.46,lga_model,97.7,69.73,100.0,state_survey,64.09,0.2,medium
+84004449B23012304287021,Auyo,Jigawa,North West,158010.0,81.54,62.2,92.38,lga_model,5.6,1.75,15.0,state_survey,61.06,40.12,78.65,lga_model,80.3,23.51,98.57,state_survey,57.13,0.0,standard
+84004449B80876767506579,Wudil,Kano,North West,251470.0,51.54,28.62,73.84,lga_model,9.9,3.57,23.63,state_survey,18.35,8.56,34.68,lga_model,17.2,1.15,73.29,state_survey,24.25,0.0,standard
+84004449B48298581622223,Ikara,Kaduna,North West,348330.0,81.14,61.7,92.15,lga_model,2.4,0.5,7.6,state_survey,70.0,49.91,84.62,lga_model,97.0,63.8,100.0,state_survey,62.63,0.05,standard
+84004449B36268951562254,Ifedore,Ondo,South West,540080.0,13.04,5.03,29.08,lga_model,4.2,1.15,12.2,state_survey,54.34,33.47,73.81,lga_model,78.4,21.48,98.34,state_survey,37.5,0.0,standard
+84004449B17979806041247,Lavun,Niger,North Central,181970.0,91.0,78.7,96.7,lga_model,11.2,4.11,26.19,state_survey,78.74,61.14,89.83,lga_model,90.6,41.68,99.65,state_survey,67.89,0.0,standard
+84004449B3867944857212,Dange Shuni,Sokoto,North West,387660.0,81.81,62.55,92.53,lga_model,2.5,0.54,7.87,state_survey,55.98,35.21,74.89,lga_model,96.5,64.95,100.0,state_survey,59.2,0.05,standard
+84004449B29239845324256,Yewa North,Ogun,South West,179040.0,34.4,16.22,58.52,lga_model,3.3,0.82,9.92,state_survey,71.59,51.7,85.68,lga_model,86.7,32.82,99.27,state_survey,49.0,0.0,standard
+84004449B72083501903328,Tsafe,Zamfara,North West,376520.0,87.22,71.36,95.1,lga_model,3.0,0.67,9.47,state_survey,50.32,30.08,70.45,lga_model,55.6,8.5,94.54,state_survey,49.04,0.05,standard
+84004449B22026898417202,Ekiti,Kwara,North Central,82724.0,52.93,29.68,74.99,lga_model,4.0,1.11,11.47,state_survey,75.55,56.74,88.04,lga_model,98.7,80.04,100.0,state_survey,57.8,0.0,standard
+84004449B36631032657730,Zuru,Kebbi,North West,374490.0,94.56,85.91,98.22,lga_model,4.8,1.43,13.22,state_survey,67.19,46.65,82.83,lga_model,95.2,58.28,100.0,state_survey,65.44,0.05,standard
+84004449B68885531922143,Yagba West,Kogi,North Central,227650.0,63.9,39.91,82.61,lga_model,3.1,0.74,9.48,state_survey,84.46,69.48,92.98,lga_model,90.3,40.78,99.63,state_survey,60.44,0.05,standard
+84004449B41899872344368,Kogi,Kogi,North Central,150510.0,70.11,46.79,86.34,lga_model,3.1,0.74,9.48,state_survey,87.23,74.03,94.39,lga_model,90.3,40.78,99.63,state_survey,62.69,0.05,standard
+84004449B30033322818077,Olamaboro,Kogi,North Central,220100.0,52.89,29.62,74.99,lga_model,3.1,0.74,9.48,state_survey,79.31,61.72,90.24,lga_model,90.3,40.78,99.63,state_survey,56.4,0.15,medium
+84004449B13523647749611,Odigbo,Ondo,South West,334900.0,18.49,7.55,38.13,lga_model,4.2,1.15,12.2,state_survey,67.28,46.5,83.03,lga_model,78.4,21.48,98.34,state_survey,42.09,0.0,standard
+84004449B73872161569833,Agege,Lagos,South West,234010.0,10.86,4.04,25.19,lga_model,0.7,0.0,3.55,state_survey,32.61,16.95,53.27,lga_model,51.8,7.32,93.65,state_survey,23.99,0.55,low
+84004449B4372740788873,Kibiya,Kano,North West,227190.0,64.72,40.91,83.03,lga_model,9.9,3.57,23.63,state_survey,27.0,13.48,46.53,lga_model,17.2,1.15,73.29,state_survey,29.71,0.05,standard
+84004449B61961061818482,Isin,Kwara,North Central,43957.0,63.48,39.5,82.32,lga_model,4.0,1.11,11.47,state_survey,77.39,59.21,89.09,lga_model,98.7,80.04,100.0,state_survey,60.89,0.15,medium
+84004449B90760184363567,Sabon Gari,Kaduna,North West,456400.0,35.58,17.12,59.48,lga_model,2.4,0.5,7.6,state_survey,41.66,23.33,62.55,lga_model,97.0,63.8,100.0,state_survey,44.16,0.0,standard
+84004449B60898210372940,Malam Madori,Jigawa,North West,309590.0,80.58,60.73,91.91,lga_model,5.6,1.75,15.0,state_survey,56.44,35.63,75.24,lga_model,80.3,23.51,98.57,state_survey,55.73,0.0,standard
+84004449B29896941487799,Lokoja,Kogi,North Central,507210.0,56.55,32.8,77.68,lga_model,3.1,0.74,9.48,state_survey,66.3,45.37,82.42,lga_model,90.3,40.78,99.63,state_survey,54.06,0.0,standard
+84004449B21203241402188,Ede South,Osun,South West,124950.0,15.39,6.05,33.29,lga_model,1.0,0.0,5.26,state_survey,54.72,33.83,74.1,lga_model,54.2,8.04,94.23,state_survey,31.33,0.0,standard
+84004449B85588044368912,Giwa,Kaduna,North West,381530.0,83.01,64.62,93.05,lga_model,2.4,0.5,7.6,state_survey,71.6,51.84,85.62,lga_model,97.0,63.8,100.0,state_survey,63.5,0.05,standard
+84004449B80219318564041,Ikole,Ekiti,South West,251740.0,25.04,10.72,47.79,lga_model,1.4,0.01,6.28,state_survey,65.43,44.37,81.87,lga_model,34.1,3.45,87.35,state_survey,31.49,0.15,medium
+84004449B96104255465140,Kunchi,Kano,North West,147840.0,71.54,48.66,87.08,lga_model,9.9,3.57,23.63,state_survey,20.76,9.87,38.18,lga_model,17.2,1.15,73.29,state_survey,29.85,0.05,standard
+84004449B1764953430183,Guri,Jigawa,North West,171180.0,64.35,40.34,82.91,lga_model,5.6,1.75,15.0,state_survey,62.55,41.64,79.69,lga_model,80.3,23.51,98.57,state_survey,53.2,0.1,standard
+84004449B68174719322088,Maru,Zamfara,North West,523190.0,85.55,68.42,94.35,lga_model,3.0,0.67,9.47,state_survey,58.74,37.7,77.05,lga_model,55.6,8.5,94.54,state_survey,50.72,0.1,standard
+84004449B55585961821073,Dukku,Gombe,North East,255180.0,43.68,22.45,67.46,lga_model,2.7,0.59,8.54,state_survey,56.25,35.42,75.12,lga_model,52.5,7.53,93.82,state_survey,38.78,0.0,standard
+84004449B46866347279325,Wamakko,Sokoto,North West,706940.0,64.1,40.0,82.79,lga_model,2.5,0.54,7.87,state_survey,38.67,21.16,59.6,lga_model,96.5,64.95,100.0,state_survey,50.44,0.0,standard
+84004449B89639452065681,Oke Ero,Kwara,North Central,53226.0,63.21,39.23,82.15,lga_model,4.0,1.11,11.47,state_survey,75.36,56.49,87.93,lga_model,98.7,80.04,100.0,state_survey,60.32,0.05,standard
+84004449B79945760705311,Oshodi/Isolo,Lagos,South West,768120.0,10.6,3.93,24.7,lga_model,0.7,0.0,3.55,state_survey,33.25,17.37,54.0,lga_model,51.8,7.32,93.65,state_survey,24.09,0.35,low
+84004449B83910485082966,Abadam,Borno,North East,150490.0,21.19,8.92,42.01,lga_model,4.3,1.18,12.44,state_survey,66.09,45.35,82.16,lga_model,96.0,61.61,100.0,state_survey,46.9,0.2,medium
+84004449B80565283735924,Moba,Ekiti,South West,158060.0,23.47,9.91,45.68,lga_model,1.4,0.01,6.28,state_survey,72.26,52.3,86.2,lga_model,34.1,3.45,87.35,state_survey,32.81,0.1,standard
+84004449B79242532201818,Gwagwalada,FCT Abuja,North Central,487990.0,21.2,8.9,42.11,lga_model,2.8,0.61,8.91,state_survey,25.15,12.27,44.41,lga_model,21.2,1.61,78.1,state_survey,17.59,0.0,standard
+84004449B75204298648217,Kagarko,Kaduna,North West,262290.0,66.85,43.14,84.38,lga_model,2.4,0.5,7.6,state_survey,76.34,57.91,88.44,lga_model,97.0,63.8,100.0,state_survey,60.65,0.05,standard
+84004449B55468522860011,Abaji,FCT Abuja,North Central,132190.0,50.66,27.57,73.47,lga_model,2.8,0.61,8.91,state_survey,58.93,37.69,77.35,lga_model,21.2,1.61,78.1,state_survey,33.4,0.0,standard
+84004449B96136446354489,Sardauna,Taraba,North East,310450.0,40.45,20.21,64.46,lga_model,15.3,5.87,33.65,state_survey,81.76,65.38,91.54,lga_model,97.7,69.73,100.0,state_survey,58.8,0.35,low
+84004449B80906616780254,Shanga,Kebbi,North West,249350.0,94.63,86.05,98.24,lga_model,4.8,1.43,13.22,state_survey,76.9,58.64,88.77,lga_model,95.2,58.28,100.0,state_survey,67.88,0.1,standard
+84004449B69249233601113,Birnin Gwari,Kaduna,North West,351340.0,81.35,62.03,92.25,lga_model,2.4,0.5,7.6,state_survey,73.93,54.76,87.03,lga_model,97.0,63.8,100.0,state_survey,63.67,0.05,standard
+84004449B32367201107927,Ngaski,Kebbi,North West,228720.0,94.46,85.68,98.18,lga_model,4.8,1.43,13.22,state_survey,77.46,59.4,89.09,lga_model,95.2,58.28,100.0,state_survey,67.98,0.1,standard
+84004449B24369086957710,Chikun,Kaduna,North West,1310900.0,42.06,21.4,65.85,lga_model,2.4,0.5,7.6,state_survey,44.71,25.65,65.43,lga_model,97.0,63.8,100.0,state_survey,46.54,0.0,standard
+84004449B89336048678753,Yauri,Kebbi,North West,102330.0,80.43,59.97,92.01,lga_model,4.8,1.43,13.22,state_survey,58.33,37.41,76.67,lga_model,95.2,58.28,100.0,state_survey,59.69,0.1,standard
+84004449B1497076421534,Kauru,Kaduna,North West,320220.0,82.96,64.54,93.03,lga_model,2.4,0.5,7.6,state_survey,73.23,53.86,86.61,lga_model,97.0,63.8,100.0,state_survey,63.9,0.2,medium
+84004449B93438423532468,Demsa,Adamawa,North East,185090.0,69.75,46.36,86.13,lga_model,11.8,4.33,27.47,state_survey,65.48,44.67,81.75,lga_model,69.0,14.39,97.04,state_survey,54.01,0.0,standard
+84004449B98012679372492,Umuahia South,Abia,South East,280750.0,8.71,3.14,20.91,lga_model,1.5,0.11,5.87,state_survey,24.15,11.73,42.99,lga_model,72.9,16.81,97.63,state_survey,26.81,0.0,standard
+84004449B93713003832764,Obokun,Osun,South West,133470.0,26.77,11.7,49.9,lga_model,1.0,0.0,5.26,state_survey,66.33,45.46,82.41,lga_model,54.2,8.04,94.23,state_survey,37.08,0.15,medium
+84004449B69887758084712,Owerri West,Imo,South East,330300.0,8.41,3.0,20.39,lga_model,0.8,0.0,3.91,state_survey,20.93,9.91,38.58,lga_model,26.5,2.3,82.67,state_survey,14.16,0.0,standard
+84004449B86875900444971,Nasarawa,Nasarawa,North Central,355910.0,56.63,32.91,77.71,lga_model,4.2,1.19,11.91,state_survey,60.25,39.23,78.12,lga_model,57.2,9.04,94.9,state_survey,44.57,0.0,standard
+84004449B23163626061593,Idemili South,Anambra,South East,391120.0,9.54,3.49,22.57,lga_model,3.5,0.91,10.32,state_survey,30.04,15.32,50.29,lga_model,31.4,3.02,85.86,state_survey,18.62,0.0,standard
+84004449B99719514038318,Aba North,Abia,South East,217590.0,10.67,3.97,24.75,lga_model,1.5,0.11,5.87,state_survey,21.25,10.09,39.03,lga_model,72.9,16.81,97.63,state_survey,26.58,0.1,standard
+84004449B57777765432433,Odeda,Ogun,South West,159280.0,29.51,13.34,52.98,lga_model,3.3,0.82,9.92,state_survey,66.78,46.08,82.63,lga_model,86.7,32.82,99.27,state_survey,46.57,0.0,standard
+84004449B4161646407181,Ijebu East,Ogun,South West,263480.0,31.13,14.27,54.87,lga_model,3.3,0.82,9.92,state_survey,57.43,36.45,76.07,lga_model,86.7,32.82,99.27,state_survey,44.64,0.1,standard
+84004449B88791176811341,Okpokwu,Benue,North Central,125010.0,17.31,7.04,36.09,lga_model,2.8,0.61,8.88,state_survey,72.47,52.71,86.25,lga_model,48.8,6.52,92.84,state_survey,35.35,0.0,standard
+84004449B64183111122385,Shomgom,Gombe,North East,169730.0,36.89,17.86,60.97,lga_model,2.7,0.59,8.54,state_survey,64.72,43.91,81.21,lga_model,52.5,7.53,93.82,state_survey,39.2,0.0,standard
+84004449B92434802386663,Ado-Ekiti,Ekiti,South West,1259600.0,13.0,4.95,29.26,lga_model,1.4,0.01,6.28,state_survey,48.34,28.26,68.96,lga_model,34.1,3.45,87.35,state_survey,24.21,0.0,standard
+84004449B65150686936213,Ahiazu-Mbaise,Imo,South East,242690.0,8.44,3.01,20.45,lga_model,0.8,0.0,3.91,state_survey,26.59,13.16,46.16,lga_model,26.5,2.3,82.67,state_survey,15.58,0.1,standard
+84004449B32592556681357,Ankpa,Kogi,North Central,365280.0,59.31,35.34,79.6,lga_model,3.1,0.74,9.48,state_survey,77.29,58.9,89.11,lga_model,90.3,40.78,99.63,state_survey,57.5,0.0,standard
+84004449B37132586589867,Nkwerre,Imo,South East,89471.0,8.66,3.1,20.9,lga_model,0.8,0.0,3.91,state_survey,25.6,12.58,44.9,lga_model,26.5,2.3,82.67,state_survey,15.39,0.0,standard
+84004449B26054131185969,Apa,Benue,North Central,76412.0,17.52,7.14,36.43,lga_model,2.8,0.61,8.88,state_survey,73.28,53.72,86.74,lga_model,48.8,6.52,92.84,state_survey,35.6,0.0,standard
+84004449B51660742058130,Kwande,Benue,North Central,482230.0,24.24,10.5,46.23,lga_model,2.8,0.61,8.88,state_survey,72.79,53.11,86.45,lga_model,48.8,6.52,92.84,state_survey,37.16,0.05,standard
+84004449B19330247564659,Ikom,Cross River,South South,300400.0,27.05,12.02,49.85,lga_model,1.2,0.0,5.13,state_survey,75.21,56.1,87.93,lga_model,93.3,48.28,99.95,state_survey,49.19,0.0,standard
+84004449B91257920892999,Ido-Osi,Ekiti,South West,250950.0,22.66,9.5,44.56,lga_model,1.4,0.01,6.28,state_survey,58.71,37.47,77.19,lga_model,34.1,3.45,87.35,state_survey,29.22,0.15,medium
+84004449B57391669339659,Ukwa East,Abia,South East,126430.0,16.37,6.53,34.83,lga_model,1.5,0.11,5.87,state_survey,42.16,23.53,63.28,lga_model,72.9,16.81,97.63,state_survey,33.23,0.05,standard
+84004449B8002029448037,Ukwa West,Abia,South East,123470.0,16.18,6.44,34.51,lga_model,1.5,0.11,5.87,state_survey,36.55,19.52,57.65,lga_model,72.9,16.81,97.63,state_survey,31.78,0.0,standard
+84004449B31941700446757,Nnewi South,Anambra,South East,489570.0,9.32,3.4,22.13,lga_model,3.5,0.91,10.32,state_survey,36.96,19.87,57.99,lga_model,31.4,3.02,85.86,state_survey,20.29,0.05,standard
+84004449B86605717688724,Bende,Abia,South East,242860.0,22.82,9.67,44.54,lga_model,1.5,0.11,5.87,state_survey,50.61,30.23,70.8,lga_model,72.9,16.81,97.63,state_survey,36.96,0.05,standard
+84004449B57712332952699,Okigwe,Imo,South East,197090.0,11.23,4.19,25.92,lga_model,0.8,0.0,3.91,state_survey,30.98,15.86,51.5,lga_model,26.5,2.3,82.67,state_survey,17.38,0.1,standard
+84004449B7491984045602,Jama'Are,Bauchi,North East,148990.0,63.24,39.23,82.19,lga_model,5.6,1.75,14.99,state_survey,33.16,17.4,53.74,lga_model,39.5,4.44,89.72,state_survey,35.38,0.0,standard
+84004449B60780825274174,Kokona,Nasarawa,North Central,170520.0,51.45,28.46,73.86,lga_model,4.2,1.19,11.91,state_survey,64.62,43.75,81.16,lga_model,57.2,9.04,94.9,state_survey,44.37,0.05,standard
+84004449B58744542183281,Mafa,Borno,North East,134330.0,23.79,10.25,45.65,lga_model,4.3,1.18,12.44,state_survey,54.65,33.9,73.92,lga_model,96.0,61.61,100.0,state_survey,44.68,0.0,standard
+84004449B44338311327738,Akko,Gombe,North East,591900.0,19.62,8.18,39.59,lga_model,2.7,0.59,8.54,state_survey,40.15,22.2,61.12,lga_model,52.5,7.53,93.82,state_survey,28.74,0.0,standard
+84004449B68976498834401,Ushongo,Benue,North Central,332940.0,25.76,11.31,48.23,lga_model,2.8,0.61,8.88,state_survey,69.55,49.17,84.45,lga_model,48.8,6.52,92.84,state_survey,36.73,0.05,standard
+84004449B24160236490733,Ehime-Mbano,Imo,South East,250870.0,11.67,4.39,26.75,lga_model,0.8,0.0,3.91,state_survey,36.42,19.43,57.52,lga_model,26.5,2.3,82.67,state_survey,18.85,0.05,standard
+84004449B69549304339148,Ideato South,Imo,South East,105090.0,10.91,4.06,25.31,lga_model,0.8,0.0,3.91,state_survey,29.34,14.83,49.56,lga_model,26.5,2.3,82.67,state_survey,16.89,0.1,standard
+84004449B38531186933546,Ife South,Osun,South West,97860.0,22.12,9.28,43.67,lga_model,1.0,0.0,5.26,state_survey,65.69,44.75,81.98,lga_model,54.2,8.04,94.23,state_survey,35.75,0.25,medium
+84004449B81507187137306,Oyi,Anambra,South East,308180.0,13.83,5.36,30.54,lga_model,3.5,0.91,10.32,state_survey,31.77,16.42,52.31,lga_model,31.4,3.02,85.86,state_survey,20.13,0.0,standard
+84004449B64649042730392,Ekiti South-West,Ekiti,South West,166850.0,12.82,4.87,28.94,lga_model,1.4,0.01,6.28,state_survey,56.71,35.56,75.7,lga_model,34.1,3.45,87.35,state_survey,26.26,0.1,standard
+84004449B39942491303394,Ayamelum,Anambra,South East,73538.0,20.93,8.71,41.87,lga_model,3.5,0.91,10.32,state_survey,58.77,37.71,77.09,lga_model,31.4,3.02,85.86,state_survey,28.65,0.0,standard
+84004449B30789979501014,Aboh-Mbaise,Imo,South East,311570.0,9.63,3.51,22.84,lga_model,0.8,0.0,3.91,state_survey,26.24,12.95,45.72,lga_model,26.5,2.3,82.67,state_survey,15.79,0.05,standard
+84004449B94934345846502,Ilejemeje,Ekiti,South West,45708.0,24.82,10.61,47.51,lga_model,1.4,0.01,6.28,state_survey,73.38,53.7,86.86,lga_model,34.1,3.45,87.35,state_survey,33.43,0.1,standard
+84004449B23460101405806,Mbatoli,Imo,South East,384090.0,7.93,2.8,19.4,lga_model,0.8,0.0,3.91,state_survey,22.05,10.54,40.14,lga_model,26.5,2.3,82.67,state_survey,14.32,0.0,standard
+84004449B15179292785668,Akamkpa,Cross River,South South,161580.0,29.65,13.47,53.03,lga_model,1.2,0.0,5.13,state_survey,74.56,55.25,87.55,lga_model,93.3,48.28,99.95,state_survey,49.68,0.2,medium
+84004449B91007021530621,Obi Nwga,Abia,South East,354130.0,13.29,5.13,29.58,lga_model,1.5,0.11,5.87,state_survey,33.23,17.3,54.06,lga_model,72.9,16.81,97.63,state_survey,30.23,0.0,standard
+84004449B95521319316714,Logo,Benue,North Central,229250.0,28.09,12.58,51.17,lga_model,2.8,0.61,8.88,state_survey,74.64,55.46,87.55,lga_model,48.8,6.52,92.84,state_survey,38.58,0.05,standard
+84004449B47803368576423,Guma,Benue,North Central,226930.0,38.79,19.04,62.95,lga_model,2.8,0.61,8.88,state_survey,77.54,59.34,89.22,lga_model,48.8,6.52,92.84,state_survey,41.98,0.15,medium
+84004449B24760108385416,Ogoja,Cross River,South South,345540.0,27.03,12.01,49.83,lga_model,1.2,0.0,5.13,state_survey,76.6,57.94,88.72,lga_model,93.3,48.28,99.95,state_survey,49.53,0.0,standard
+84004449B89658809488951,Ohafia,Abia,South East,364990.0,19.47,8.0,39.69,lga_model,1.5,0.11,5.87,state_survey,37.37,20.09,58.51,lga_model,72.9,16.81,97.63,state_survey,32.81,0.0,standard
+84004449B20853769431558,Orumba North,Anambra,South East,296450.0,10.32,3.83,24.1,lga_model,3.5,0.91,10.32,state_survey,37.44,20.2,58.49,lga_model,31.4,3.02,85.86,state_survey,20.67,0.0,standard
+84004449B71555119934593,Ado,Benue,North Central,123990.0,18.3,7.51,37.64,lga_model,2.8,0.61,8.88,state_survey,74.65,55.47,87.55,lga_model,48.8,6.52,92.84,state_survey,36.14,0.1,standard
+84004449B21533036493052,Toto,Nasarawa,North Central,141510.0,48.94,26.45,71.86,lga_model,4.2,1.19,11.91,state_survey,69.61,49.36,84.42,lga_model,57.2,9.04,94.9,state_survey,44.99,0.1,standard
+84004449B22639783999786,Egbedore,Osun,South West,336640.0,13.44,5.17,29.94,lga_model,1.0,0.0,5.26,state_survey,46.41,26.79,67.18,lga_model,54.2,8.04,94.23,state_survey,28.76,0.0,standard
+84004449B43863179433926,Owerri North,Imo,South East,435720.0,7.4,2.58,18.31,lga_model,0.8,0.0,3.91,state_survey,16.65,7.61,32.22,lga_model,26.5,2.3,82.67,state_survey,12.84,0.0,standard
+84004449B15067428153321,Idemili North,Anambra,South East,581010.0,10.06,3.71,23.59,lga_model,3.5,0.91,10.32,state_survey,30.1,15.36,50.36,lga_model,31.4,3.02,85.86,state_survey,18.76,0.0,standard
+84004449B37559573896591,Isiala-Ngwa South,Abia,South East,187560.0,21.75,9.13,43.04,lga_model,1.5,0.11,5.87,state_survey,50.51,30.14,70.71,lga_model,72.9,16.81,97.63,state_survey,36.67,0.1,standard
+84004449B7036142643092,Funakaye,Gombe,North East,402450.0,27.9,12.51,50.86,lga_model,2.7,0.59,8.54,state_survey,45.64,26.35,66.31,lga_model,52.5,7.53,93.82,state_survey,32.19,0.0,standard
+84004449B24213696514562,Katsina-Ala,Benue,North Central,495330.0,31.93,14.78,55.71,lga_model,2.8,0.61,8.88,state_survey,76.68,58.16,88.72,lga_model,48.8,6.52,92.84,state_survey,40.05,0.05,standard
+84004449B83508079828045,Mokwa,Niger,North Central,215610.0,89.5,75.79,96.05,lga_model,11.2,4.11,26.19,state_survey,77.36,59.23,89.06,lga_model,90.6,41.68,99.65,state_survey,67.17,0.0,standard
+84004449B19225155396425,Aba South,Abia,South East,236160.0,9.92,3.66,23.32,lga_model,1.5,0.11,5.87,state_survey,23.33,11.26,41.9,lga_model,72.9,16.81,97.63,state_survey,26.91,0.1,standard
+84004449B62102894371550,Edati,Niger,North Central,63412.0,86.67,70.59,94.8,lga_model,11.2,4.11,26.19,state_survey,78.89,61.35,89.91,lga_model,90.6,41.68,99.65,state_survey,66.84,0.15,medium
+84004449B43556807759530,Odogbolu,Ogun,South West,254770.0,19.64,8.14,39.77,lga_model,3.3,0.82,9.92,state_survey,47.73,27.95,68.24,lga_model,86.7,32.82,99.27,state_survey,39.34,0.0,standard
+84004449B67540021771961,Balanga,Gombe,North East,342810.0,39.54,19.59,63.6,lga_model,2.7,0.59,8.54,state_survey,69.3,49.05,84.2,lga_model,52.5,7.53,93.82,state_survey,41.01,0.05,standard
+84004449B77051915575658,Ijebu North East,Ogun,South West,54758.0,25.26,11.01,47.66,lga_model,3.3,0.82,9.92,state_survey,55.56,34.7,74.65,lga_model,86.7,32.82,99.27,state_survey,42.7,0.1,standard
+84004449B39703412553454,Oturkpo,Benue,North Central,283710.0,15.67,6.27,33.43,lga_model,2.8,0.61,8.88,state_survey,55.97,35.01,75.03,lga_model,48.8,6.52,92.84,state_survey,30.81,0.0,standard
+84004449B59661938684891,Abi,Cross River,South South,93712.0,37.06,17.94,61.19,lga_model,1.2,0.0,5.13,state_survey,72.55,52.68,86.35,lga_model,93.3,48.28,99.95,state_survey,51.03,0.0,standard
+84004449B85161518176926,Ideato North,Imo,South East,368640.0,9.54,3.47,22.66,lga_model,0.8,0.0,3.91,state_survey,24.96,12.2,44.07,lga_model,26.5,2.3,82.67,state_survey,15.45,0.05,standard
+84004449B99793787348733,Oriade,Osun,South West,158620.0,19.39,7.93,39.67,lga_model,1.0,0.0,5.26,state_survey,62.12,40.96,79.55,lga_model,54.2,8.04,94.23,state_survey,34.18,0.1,standard
+84004449B83734592433931,Illela,Sokoto,North West,259840.0,92.21,81.15,97.2,lga_model,2.5,0.54,7.87,state_survey,51.48,31.19,71.31,lga_model,96.5,64.95,100.0,state_survey,60.67,0.0,standard
+84004449B62952561697941,Nwangele,Imo,South East,146250.0,11.3,4.22,26.04,lga_model,0.8,0.0,3.91,state_survey,33.81,17.69,54.71,lga_model,26.5,2.3,82.67,state_survey,18.1,0.05,standard
+84004449B15472842893984,Ife East,Osun,South West,419520.0,12.92,4.94,29.0,lga_model,1.0,0.0,5.26,state_survey,51.65,31.12,71.65,lga_model,54.2,8.04,94.23,state_survey,29.94,0.0,standard
+84004449B32220220095685,Obanliku,Cross River,South South,176160.0,43.76,22.47,67.58,lga_model,1.2,0.0,5.13,state_survey,76.65,58.0,88.75,lga_model,93.3,48.28,99.95,state_survey,53.73,0.2,medium
+84004449B28206525737290,Onuimo,Imo,South East,62197.0,12.1,4.57,27.53,lga_model,0.8,0.0,3.91,state_survey,36.87,19.74,58.0,lga_model,26.5,2.3,82.67,state_survey,19.07,0.15,medium
+84004449B623928205856,Qua'An Pan,Plateau,North Central,301350.0,70.13,46.91,86.3,lga_model,7.9,2.71,19.74,state_survey,81.7,65.35,91.48,lga_model,48.4,6.43,92.71,state_survey,52.03,0.1,standard
+84004449B48948794804613,Ngor-Okpala,Imo,South East,225470.0,14.85,5.8,32.4,lga_model,0.8,0.0,3.91,state_survey,38.99,21.22,60.17,lga_model,26.5,2.3,82.67,state_survey,20.29,0.0,standard
+84004449B35326467689659,Ona Ara,Oyo,South West,375450.0,7.8,2.78,18.97,lga_model,4.8,1.43,13.21,state_survey,56.16,35.26,75.13,lga_model,18.5,1.3,75.04,state_survey,21.82,0.0,standard
+84004449B2501118708527,Igbo-Eze North,Enugu,South East,402980.0,21.33,8.97,42.28,lga_model,9.9,3.49,23.99,state_survey,63.4,42.29,80.44,lga_model,86.0,31.32,99.21,state_survey,45.16,0.25,medium
+84004449B10378631032962,Oju,Benue,North Central,199200.0,17.38,7.07,36.21,lga_model,2.8,0.61,8.88,state_survey,72.08,52.22,86.01,lga_model,48.8,6.52,92.84,state_survey,35.26,0.0,standard
+84004449B35324931030278,Boluwaduro,Osun,South West,53034.0,28.56,12.68,52.12,lga_model,1.0,0.0,5.26,state_survey,68.83,48.29,84.02,lga_model,54.2,8.04,94.23,state_survey,38.15,0.1,standard
+84004449B85493721249292,Shinkafi,Zamfara,North West,168700.0,89.42,75.43,96.06,lga_model,3.0,0.67,9.47,state_survey,41.91,23.42,62.92,lga_model,55.6,8.5,94.54,state_survey,47.48,0.1,standard
+84004449B70438309407569,Orsu,Imo,South East,178740.0,8.12,2.88,19.81,lga_model,0.8,0.0,3.91,state_survey,25.97,12.8,45.38,lga_model,26.5,2.3,82.67,state_survey,15.35,0.1,standard
+84004449B45416588624780,Anaocha,Anambra,South East,432780.0,9.29,3.39,22.09,lga_model,3.5,0.91,10.32,state_survey,35.03,18.56,55.94,lga_model,31.4,3.02,85.86,state_survey,19.81,0.1,standard
+84004449B72673775621138,Bekwarra,Cross River,South South,211190.0,35.9,17.21,60.0,lga_model,1.2,0.0,5.13,state_survey,75.15,56.01,87.89,lga_model,93.3,48.28,99.95,state_survey,51.39,0.0,standard
+84004449B58162058047962,Umu-Nneochi,Abia,South East,255550.0,13.88,5.39,30.61,lga_model,1.5,0.11,5.87,state_survey,46.54,26.89,67.31,lga_model,72.9,16.81,97.63,state_survey,33.7,0.05,standard
+84004449B44654351070798,Ose,Ondo,South West,152060.0,25.96,11.33,48.69,lga_model,4.2,1.15,12.2,state_survey,77.59,59.34,89.26,lga_model,78.4,21.48,98.34,state_survey,46.54,0.1,standard
+84004449B87856069828234,Nnewi North,Anambra,South East,396200.0,9.49,3.47,22.48,lga_model,3.5,0.91,10.32,state_survey,29.39,14.92,49.52,lga_model,31.4,3.02,85.86,state_survey,18.45,0.0,standard
+84004449B9832250267713,Akoko North West,Ondo,South West,164470.0,19.41,7.99,39.53,lga_model,4.2,1.15,12.2,state_survey,75.6,56.67,88.13,lga_model,78.4,21.48,98.34,state_survey,44.4,0.05,standard
+84004449B9026313589851,Ilesha East,Osun,South West,168680.0,19.54,8.0,39.89,lga_model,1.0,0.0,5.26,state_survey,59.48,38.32,77.68,lga_model,54.2,8.04,94.23,state_survey,33.56,0.0,standard
+84004449B26968450157265,Njikoka,Anambra,South East,180700.0,9.26,3.37,22.02,lga_model,3.5,0.91,10.32,state_survey,31.33,16.13,51.8,lga_model,31.4,3.02,85.86,state_survey,18.87,0.0,standard
+84004449B12336519032182,Ohaji/Egbema,Imo,South East,204730.0,11.71,4.4,26.82,lga_model,0.8,0.0,3.91,state_survey,22.04,10.53,40.14,lga_model,26.5,2.3,82.67,state_survey,15.26,0.0,standard
+84004449B30654974218264,Gombe,Gombe,North East,303600.0,5.87,2.01,14.77,lga_model,2.7,0.59,8.54,state_survey,30.41,15.61,50.61,lga_model,52.5,7.53,93.82,state_survey,22.87,0.3,low
+84004449B57391653611271,Owerri Municipal,Imo,South East,363050.0,8.95,3.22,21.48,lga_model,0.8,0.0,3.91,state_survey,14.35,6.42,28.56,lga_model,26.5,2.3,82.67,state_survey,12.65,0.1,standard
+84004449B39001492866258,Keana,Nasarawa,North Central,64830.0,65.92,42.09,83.83,lga_model,4.2,1.19,11.91,state_survey,62.79,41.82,79.92,lga_model,57.2,9.04,94.9,state_survey,47.53,0.15,medium
+84004449B268104193716,Ohaukwu,Ebonyi,South East,490000.0,30.39,13.96,53.8,lga_model,3.4,0.89,9.94,state_survey,92.88,84.04,97.16,lga_model,53.8,7.91,94.14,state_survey,45.12,0.05,standard
+84004449B13493974097780,Gbonyin,Ekiti,South West,158580.0,18.41,7.42,38.29,lga_model,1.4,0.01,6.28,state_survey,60.89,39.62,78.76,lga_model,34.1,3.45,87.35,state_survey,28.7,0.1,standard
+84004449B2728815876109,Isiala Mbano,Imo,South East,254410.0,10.79,4.01,25.09,lga_model,0.8,0.0,3.91,state_survey,28.44,14.28,48.46,lga_model,26.5,2.3,82.67,state_survey,16.63,0.05,standard
+84004449B86384367359572,Irepodun/Ifelodun,Ekiti,South West,296720.0,14.57,5.64,32.01,lga_model,1.4,0.01,6.28,state_survey,61.75,40.48,79.36,lga_model,34.1,3.45,87.35,state_survey,27.95,0.1,standard
+84004449B82118124970372,Obowo,Imo,South East,156730.0,9.29,3.37,22.16,lga_model,0.8,0.0,3.91,state_survey,32.67,16.94,53.43,lga_model,26.5,2.3,82.67,state_survey,17.31,0.1,standard
+84004449B44317308409034,Isuikwuato,Abia,South East,210720.0,17.63,7.12,36.84,lga_model,1.5,0.11,5.87,state_survey,45.87,26.36,66.7,lga_model,72.9,16.81,97.63,state_survey,34.47,0.1,standard
+84004449B41378238383357,Makurdi,Benue,North Central,703060.0,10.51,3.95,24.26,lga_model,2.8,0.61,8.88,state_survey,46.74,27.09,67.44,lga_model,48.8,6.52,92.84,state_survey,27.21,0.0,standard
+84004449B74110842360281,Gboko,Benue,North Central,738540.0,32.2,14.94,56.02,lga_model,2.8,0.61,8.88,state_survey,60.64,39.5,78.48,lga_model,48.8,6.52,92.84,state_survey,36.11,0.0,standard
+84004449B61235836592073,Ife Central,Osun,South West,294920.0,12.28,4.66,27.84,lga_model,1.0,0.0,5.26,state_survey,49.72,29.48,70.05,lga_model,54.2,8.04,94.23,state_survey,29.3,0.0,standard
+84004449B70054045610888,Isiala-Ngwa North,Abia,South East,274240.0,18.71,7.63,38.53,lga_model,1.5,0.11,5.87,state_survey,44.99,25.68,65.91,lga_model,72.9,16.81,97.63,state_survey,34.52,0.05,standard
+84004449B86272171325144,Yakurr,Cross River,South South,220910.0,26.39,11.66,49.01,lga_model,1.2,0.0,5.13,state_survey,66.13,45.17,82.32,lga_model,93.3,48.28,99.95,state_survey,46.75,0.0,standard
+84004449B41373955885413,Billiri,Gombe,North East,422620.0,28.05,12.59,51.05,lga_model,2.7,0.59,8.54,state_survey,45.43,26.18,66.12,lga_model,52.5,7.53,93.82,state_survey,32.17,0.0,standard
+84004449B78933166764355,Dunukofia,Anambra,South East,224330.0,10.31,3.82,24.07,lga_model,3.5,0.91,10.32,state_survey,35.13,18.62,56.04,lga_model,31.4,3.02,85.86,state_survey,20.08,0.05,standard
+84004449B68004963314180,Osisioma Ngwa,Abia,South East,394540.0,8.98,3.26,21.46,lga_model,1.5,0.11,5.87,state_survey,24.98,12.21,44.08,lga_model,72.9,16.81,97.63,state_survey,27.09,0.0,standard
+84004449B61418990523037,Ola Oluwa,Osun,South West,57842.0,27.13,11.89,50.35,lga_model,1.0,0.0,5.26,state_survey,69.75,49.36,84.6,lga_model,54.2,8.04,94.23,state_survey,38.02,0.1,standard
+84004449B5921069974190,Wamba,Nasarawa,North Central,93092.0,42.37,21.59,66.18,lga_model,4.2,1.19,11.91,state_survey,68.7,48.31,83.85,lga_model,57.2,9.04,94.9,state_survey,43.12,0.1,standard
+84004449B47985033068277,Boripe,Osun,South West,176330.0,19.7,8.08,40.14,lga_model,1.0,0.0,5.26,state_survey,58.9,37.75,77.26,lga_model,54.2,8.04,94.23,state_survey,33.45,0.0,standard
+84004449B86375813652322,Yala,Cross River,South South,385440.0,32.78,15.3,56.63,lga_model,1.2,0.0,5.13,state_survey,79.31,61.7,90.24,lga_model,93.3,48.28,99.95,state_survey,51.65,0.0,standard
+84004449B11692131570956,Aguata,Anambra,South East,649130.0,9.17,3.34,21.85,lga_model,3.5,0.91,10.32,state_survey,34.57,18.25,55.44,lga_model,31.4,3.02,85.86,state_survey,19.66,0.05,standard
+84004449B43427547072576,Calabar Municipal,Cross River,South South,507920.0,14.09,5.55,30.73,lga_model,1.2,0.0,5.13,state_survey,51.89,31.26,71.9,lga_model,93.3,48.28,99.95,state_survey,40.12,0.05,standard
+84004449B77182055529033,Onitsha North,Anambra,South East,309830.0,11.53,4.35,26.39,lga_model,3.5,0.91,10.32,state_survey,25.51,12.57,44.68,lga_model,31.4,3.02,85.86,state_survey,17.98,0.05,standard
+84004449B63826531054620,Ukum,Benue,North Central,426400.0,21.55,9.12,42.49,lga_model,2.8,0.61,8.88,state_survey,70.76,50.61,85.21,lga_model,48.8,6.52,92.84,state_survey,35.98,0.05,standard
+84004449B23432797033522,Isa,Sokoto,North West,151890.0,95.07,87.29,98.38,lga_model,2.5,0.54,7.87,state_survey,53.45,32.91,72.9,lga_model,96.5,64.95,100.0,state_survey,61.88,0.05,standard
+84004449B39984270505166,Ogun Waterside,Ogun,South West,91235.0,42.25,21.33,66.3,lga_model,3.3,0.82,9.92,state_survey,67.41,46.79,83.04,lga_model,86.7,32.82,99.27,state_survey,49.91,0.2,medium
+84004449B88070639777612,Ifelodun,Osun,South West,195200.0,18.54,7.52,38.36,lga_model,1.0,0.0,5.26,state_survey,57.06,35.99,75.89,lga_model,54.2,8.04,94.23,state_survey,32.7,0.0,standard
+84004449B31922077132422,Arochukwu,Abia,South East,298760.0,17.08,6.86,35.98,lga_model,1.5,0.11,5.87,state_survey,38.0,20.53,59.16,lga_model,72.9,16.81,97.63,state_survey,32.37,0.05,standard
+84004449B52176406588773,Ijebu Ode,Ogun,South West,340710.0,18.94,7.8,38.71,lga_model,3.3,0.82,9.92,state_survey,40.55,22.43,61.6,lga_model,86.7,32.82,99.27,state_survey,37.37,0.0,standard
+84004449B9334004671916,Magumeri,Borno,North East,304190.0,36.84,17.77,61.03,lga_model,4.3,1.18,12.44,state_survey,65.93,45.17,82.05,lga_model,96.0,61.61,100.0,state_survey,50.77,0.2,medium
+84004449B78181297587630,Boki,Cross River,South South,205790.0,29.58,13.43,52.95,lga_model,1.2,0.0,5.13,state_survey,73.22,53.53,86.75,lga_model,93.3,48.28,99.95,state_survey,49.32,0.2,medium
+84004449B39670537422434,Kwami,Gombe,North East,225850.0,36.02,17.31,60.08,lga_model,2.7,0.59,8.54,state_survey,49.07,29.11,69.32,lga_model,52.5,7.53,93.82,state_survey,35.07,0.0,standard
+84004449B29239199937717,Ekiti East,Ekiti,South West,173820.0,18.14,7.29,37.87,lga_model,1.4,0.01,6.28,state_survey,60.77,39.5,78.67,lga_model,34.1,3.45,87.35,state_survey,28.6,0.15,medium
+84004449B13441785284656,Moro,Kwara,North Central,229860.0,67.95,44.33,85.06,lga_model,4.0,1.11,11.47,state_survey,78.17,60.28,89.53,lga_model,98.7,80.04,100.0,state_survey,62.2,0.1,standard
+84004449B25520564206626,Ezinihitte,Imo,South East,212870.0,10.47,3.87,24.47,lga_model,0.8,0.0,3.91,state_survey,31.61,16.26,52.23,lga_model,26.5,2.3,82.67,state_survey,17.34,0.05,standard
+84004449B88038298444520,Kala Balge,Borno,North East,66123.0,39.99,19.81,64.14,lga_model,4.3,1.18,12.44,state_survey,71.13,51.17,85.38,lga_model,96.0,61.61,100.0,state_survey,52.85,0.15,medium
+84004449B85484966812393,Awe,Nasarawa,North Central,175740.0,64.1,40.15,82.7,lga_model,4.2,1.19,11.91,state_survey,62.72,41.75,79.87,lga_model,57.2,9.04,94.9,state_survey,47.06,0.15,medium
+84004449B60935860103858,Orolu,Osun,South West,86691.0,12.93,4.94,29.02,lga_model,1.0,0.0,5.26,state_survey,50.57,30.2,70.76,lga_model,54.2,8.04,94.23,state_survey,29.67,0.0,standard
+84004449B16254314466563,Obubra,Cross River,South South,174340.0,28.43,12.79,51.57,lga_model,1.2,0.0,5.13,state_survey,78.82,61.01,89.98,lga_model,93.3,48.28,99.95,state_survey,50.44,0.0,standard
+84004449B90265147108581,Akoko-Edo,Edo,South South,290090.0,27.84,12.43,50.91,lga_model,1.8,0.24,6.45,state_survey,61.13,40.0,78.83,lga_model,22.9,1.82,79.74,state_survey,28.42,0.0,standard
+84004449B72505907106714,Osogbo,Osun,South West,509810.0,13.03,4.99,29.21,lga_model,1.0,0.0,5.26,state_survey,43.7,24.68,64.72,lga_model,54.2,8.04,94.23,state_survey,27.98,0.1,standard
+84004449B30634084295053,Ise/Orun,Ekiti,South West,147550.0,15.54,6.08,33.66,lga_model,1.4,0.01,6.28,state_survey,60.84,39.56,78.72,lga_model,34.1,3.45,87.35,state_survey,27.97,0.0,standard
+84004449B98892785242059,Njaba,Imo,South East,145570.0,8.81,3.16,21.2,lga_model,0.8,0.0,3.91,state_survey,23.87,11.57,42.63,lga_model,26.5,2.3,82.67,state_survey,15.0,0.1,standard
+84004449B85682834856401,Obi,Benue,North Central,82558.0,18.12,7.43,37.37,lga_model,2.8,0.61,8.88,state_survey,76.32,57.68,88.52,lga_model,48.8,6.52,92.84,state_survey,36.51,0.0,standard
+84004449B29222195435267,Buruku,Benue,North Central,421700.0,34.54,16.35,58.59,lga_model,2.8,0.61,8.88,state_survey,73.2,53.62,86.69,lga_model,48.8,6.52,92.84,state_survey,39.84,0.05,standard
+84004449B96533308031067,Obudu,Cross River,South South,291140.0,26.6,11.78,49.28,lga_model,1.2,0.0,5.13,state_survey,71.28,51.13,85.58,lga_model,93.3,48.28,99.95,state_survey,48.1,0.15,medium
+84004449B68000604773066,Orlu,Imo,South East,375120.0,7.88,2.78,19.3,lga_model,0.8,0.0,3.91,state_survey,20.54,9.7,38.02,lga_model,26.5,2.3,82.67,state_survey,13.93,0.0,standard
+84004449B38899068049371,Iwo,Osun,South West,280330.0,14.47,5.63,31.73,lga_model,1.0,0.0,5.26,state_survey,47.0,27.26,67.71,lga_model,54.2,8.04,94.23,state_survey,29.17,0.05,standard
+84004449B32538790560436,Awka North,Anambra,South East,155420.0,16.8,6.72,35.52,lga_model,3.5,0.91,10.32,state_survey,41.35,22.99,62.4,lga_model,31.4,3.02,85.86,state_survey,23.26,0.0,standard
+84004449B19127136178084,Tarka,Benue,North Central,156480.0,39.23,19.33,63.38,lga_model,2.8,0.61,8.88,state_survey,74.88,55.77,87.68,lga_model,48.8,6.52,92.84,state_survey,41.43,0.1,standard
+84004449B6251090826558,Umuahia North,Abia,South East,484940.0,8.44,3.03,20.36,lga_model,1.5,0.11,5.87,state_survey,22.64,10.87,40.96,lga_model,72.9,16.81,97.63,state_survey,26.37,0.0,standard
+84004449B23272069491452,Odo Otin,Osun,South West,138260.0,19.57,8.02,39.94,lga_model,1.0,0.0,5.26,state_survey,60.12,38.95,78.14,lga_model,54.2,8.04,94.23,state_survey,33.72,0.15,medium
+84004449B68727483236746,Ihiala,Anambra,South East,594340.0,10.4,3.86,24.26,lga_model,3.5,0.91,10.32,state_survey,39.84,21.9,60.92,lga_model,31.4,3.02,85.86,state_survey,21.29,0.0,standard
+84004449B45412100620101,Ilesha West,Osun,South West,345670.0,21.22,8.82,42.37,lga_model,1.0,0.0,5.26,state_survey,56.25,35.24,75.28,lga_model,54.2,8.04,94.23,state_survey,33.17,0.0,standard
+84004449B64882646784935,Kaltungo,Gombe,North East,323970.0,22.2,9.48,43.34,lga_model,2.7,0.59,8.54,state_survey,50.54,30.34,70.56,lga_model,52.5,7.53,93.82,state_survey,31.98,0.0,standard
+84004449B86189299012328,Irepodun,Osun,South West,83500.0,12.84,4.9,28.85,lga_model,1.0,0.0,5.26,state_survey,48.03,28.09,68.61,lga_model,54.2,8.04,94.23,state_survey,29.02,0.0,standard
+84004449B37645550260517,Ebonyi,Ebonyi,South East,407540.0,16.9,6.89,35.31,lga_model,3.4,0.89,9.94,state_survey,84.8,69.69,93.26,lga_model,53.8,7.91,94.14,state_survey,39.73,0.0,standard
+84004449B63226314697092,Lafia,Nasarawa,North Central,609850.0,48.25,25.91,71.29,lga_model,4.2,1.19,11.91,state_survey,37.58,20.34,58.57,lga_model,57.2,9.04,94.9,state_survey,36.81,0.0,standard
+84004449B18902895616240,Ijebu North,Ogun,South West,295140.0,19.77,8.21,39.96,lga_model,3.3,0.82,9.92,state_survey,51.5,31.1,71.43,lga_model,86.7,32.82,99.27,state_survey,40.32,0.0,standard
+84004449B2812201594668,Ndokwa West,Delta,South South,208470.0,16.04,6.39,34.23,lga_model,0.6,0.0,3.31,state_survey,44.68,25.48,65.57,lga_model,54.8,8.24,94.36,state_survey,29.03,0.0,standard
+84004449B44616715648094,Ikeduru,Imo,South East,266120.0,11.2,4.18,25.86,lga_model,0.8,0.0,3.91,state_survey,25.83,12.71,45.19,lga_model,26.5,2.3,82.67,state_survey,16.08,0.1,standard
+84004449B91347836391242,Okehi,Kogi,North Central,271350.0,59.55,35.57,79.76,lga_model,3.1,0.74,9.48,state_survey,81.22,64.5,91.27,lga_model,90.3,40.78,99.63,state_survey,58.54,0.05,standard
+84004449B64016075019853,Yamaltu/Deba,Gombe,North East,352450.0,29.05,13.15,52.27,lga_model,2.7,0.59,8.54,state_survey,49.73,29.66,69.88,lga_model,52.5,7.53,93.82,state_survey,33.49,0.0,standard
+84004449B92172916769902,Emure,Ekiti,South West,95309.0,15.66,6.14,33.86,lga_model,1.4,0.01,6.28,state_survey,61.09,39.82,78.9,lga_model,34.1,3.45,87.35,state_survey,28.06,0.05,standard
+84004449B51802185221212,Ikere,Ekiti,South West,306380.0,15.59,6.11,33.76,lga_model,1.4,0.01,6.28,state_survey,61.93,40.67,79.49,lga_model,34.1,3.45,87.35,state_survey,28.26,0.0,standard
+84004449B53855384282431,Oguta,Imo,South East,204470.0,12.24,4.63,27.79,lga_model,0.8,0.0,3.91,state_survey,30.32,15.44,50.72,lga_model,26.5,2.3,82.67,state_survey,17.47,0.0,standard
+84004449B77988105285069,Konshisha,Benue,North Central,433370.0,29.97,13.64,53.45,lga_model,2.8,0.61,8.88,state_survey,72.1,52.24,86.02,lga_model,48.8,6.52,92.84,state_survey,38.42,0.05,standard
+84004449B1227140425592,Ejigbo,Osun,South West,195700.0,16.08,6.37,34.44,lga_model,1.0,0.0,5.26,state_survey,54.93,34.02,74.26,lga_model,54.2,8.04,94.23,state_survey,31.55,0.1,standard
+84004449B61663909485916,Gwer West,Benue,North Central,80984.0,28.25,12.67,51.37,lga_model,2.8,0.61,8.88,state_survey,75.24,56.24,87.89,lga_model,48.8,6.52,92.84,state_survey,38.77,0.1,standard
+84004449B20091106818957,Etung,Cross River,South South,65873.0,29.35,13.3,52.67,lga_model,1.2,0.0,5.13,state_survey,74.43,55.08,87.47,lga_model,93.3,48.28,99.95,state_survey,49.57,0.25,medium
+84004449B65793486596851,Ekwusigo,Anambra,South East,284890.0,9.52,3.48,22.54,lga_model,3.5,0.91,10.32,state_survey,31.01,15.93,51.43,lga_model,31.4,3.02,85.86,state_survey,18.86,0.0,standard
+84004449B59406945293768,Ijero,Ekiti,South West,214840.0,22.34,9.34,44.12,lga_model,1.4,0.01,6.28,state_survey,57.28,36.1,76.13,lga_model,34.1,3.45,87.35,state_survey,28.78,0.1,standard
+84004449B66398262603433,Ugwunagbo,Abia,South East,84053.0,13.38,5.17,29.74,lga_model,1.5,0.11,5.87,state_survey,28.5,14.32,48.54,lga_model,72.9,16.81,97.63,state_survey,29.07,0.0,standard
+84004449B15924089019422,Olorunda,Osun,South West,210090.0,14.88,5.82,32.43,lga_model,1.0,0.0,5.26,state_survey,50.92,30.49,71.05,lga_model,54.2,8.04,94.23,state_survey,30.25,0.0,standard
+84004449B12048447501890,Nasarawa Egon,Nasarawa,North Central,142790.0,60.97,36.99,80.68,lga_model,4.2,1.19,11.91,state_survey,61.52,40.5,79.02,lga_model,57.2,9.04,94.9,state_survey,45.97,0.0,standard
+84004449B44011825127987,Ede North,Osun,South West,254730.0,13.61,5.24,30.22,lga_model,1.0,0.0,5.26,state_survey,49.08,28.95,69.5,lga_model,54.2,8.04,94.23,state_survey,29.47,0.0,standard
+84004449B81514527042467,Afikpo South,Ebonyi,South East,65809.0,23.94,10.4,45.68,lga_model,3.4,0.89,9.94,state_survey,90.26,79.09,95.94,lga_model,53.8,7.91,94.14,state_survey,42.85,0.0,standard
+84004449B66018531376313,Oru West,Imo,South East,265780.0,9.37,3.4,22.33,lga_model,0.8,0.0,3.91,state_survey,24.82,12.12,43.89,lga_model,26.5,2.3,82.67,state_survey,15.37,0.0,standard
+84004449B72339968157815,Anambra East,Anambra,South East,195090.0,21.23,8.87,42.31,lga_model,3.5,0.91,10.32,state_survey,40.78,22.58,61.85,lga_model,31.4,3.02,85.86,state_survey,24.23,0.0,standard
+84004449B71347602480989,Vandeikya,Benue,North Central,275150.0,22.71,9.71,44.12,lga_model,2.8,0.61,8.88,state_survey,69.27,48.84,84.27,lga_model,48.8,6.52,92.84,state_survey,35.89,0.0,standard
+84004449B6155374109414,Atakunmosa West,Osun,South West,82475.0,22.13,9.28,43.68,lga_model,1.0,0.0,5.26,state_survey,66.87,46.06,82.76,lga_model,54.2,8.04,94.23,state_survey,36.05,0.15,medium
+84004449B85883929390840,Ogbaru,Anambra,South East,226020.0,12.18,4.63,27.58,lga_model,3.5,0.91,10.32,state_survey,30.44,15.57,50.76,lga_model,31.4,3.02,85.86,state_survey,19.38,0.0,standard
+84004449B76598114385813,Ikwuano,Abia,South East,160420.0,16.11,6.4,34.39,lga_model,1.5,0.11,5.87,state_survey,39.1,21.31,60.28,lga_model,72.9,16.81,97.63,state_survey,32.4,0.05,standard
+84004449B27984521425245,Keffi,Nasarawa,North Central,233790.0,24.18,10.54,45.96,lga_model,4.2,1.19,11.91,state_survey,32.36,16.84,52.92,lga_model,57.2,9.04,94.9,state_survey,29.49,0.0,standard
+84004449B57408266524747,Adavi,Kogi,North Central,414160.0,47.51,25.31,70.72,lga_model,3.1,0.74,9.48,state_survey,73.14,53.45,86.7,lga_model,90.3,40.78,99.63,state_survey,53.51,0.0,standard
+84004449B10203882910115,Oru East,Imo,South East,222940.0,9.04,3.26,21.67,lga_model,0.8,0.0,3.91,state_survey,24.06,11.68,42.88,lga_model,26.5,2.3,82.67,state_survey,15.1,0.05,standard
+84004449B74537628916842,Remo North,Ogun,South West,94572.0,19.41,8.03,39.43,lga_model,3.3,0.82,9.92,state_survey,50.18,29.97,70.33,lga_model,86.7,32.82,99.27,state_survey,39.9,0.05,standard
+84004449B27309558382389,Karu,Nasarawa,North Central,1023800.0,24.28,10.59,46.1,lga_model,4.2,1.19,11.91,state_survey,32.57,16.97,53.15,lga_model,57.2,9.04,94.9,state_survey,29.56,0.0,standard
+84004449B46756896341671,Ikenne,Ogun,South West,198660.0,17.08,6.91,35.8,lga_model,3.3,0.82,9.92,state_survey,37.53,20.28,58.55,lga_model,86.7,32.82,99.27,state_survey,36.15,0.05,standard
+84004449B20615349299140,Ila,Osun,South West,111860.0,24.96,10.73,47.55,lga_model,1.0,0.0,5.26,state_survey,62.42,41.28,79.76,lga_model,54.2,8.04,94.23,state_survey,35.65,0.1,standard
+84004449B73688506940939,Doma,Nasarawa,North Central,184760.0,55.54,31.93,76.92,lga_model,4.2,1.19,11.91,state_survey,55.35,34.55,74.46,lga_model,57.2,9.04,94.9,state_survey,43.07,0.0,standard
+84004449B76718564130533,Nafada,Gombe,North East,118730.0,44.23,22.84,67.95,lga_model,2.7,0.59,8.54,state_survey,58.67,37.72,76.94,lga_model,52.5,7.53,93.82,state_survey,39.53,0.05,standard
+84004449B89544592405765,Gwer East,Benue,North Central,280350.0,27.07,12.02,49.9,lga_model,2.8,0.61,8.88,state_survey,77.32,59.03,89.09,lga_model,48.8,6.52,92.84,state_survey,39.0,0.0,standard
+84004449B78440467234847,Efon,Ekiti,South West,91973.0,15.34,5.99,33.32,lga_model,1.4,0.01,6.28,state_survey,61.85,40.59,79.43,lga_model,34.1,3.45,87.35,state_survey,28.17,0.15,medium
+84004449B29655532683,Ihitte/Uboma,Imo,South East,107700.0,11.06,4.12,25.6,lga_model,0.8,0.0,3.91,state_survey,35.52,18.82,56.56,lga_model,26.5,2.3,82.67,state_survey,18.47,0.05,standard
+84004449B26205088323078,Ekiti West,Ekiti,South West,163810.0,18.25,7.35,38.05,lga_model,1.4,0.01,6.28,state_survey,60.11,38.84,78.21,lga_model,34.1,3.45,87.35,state_survey,28.47,0.1,standard
+84004449B98022320009110,Atisbo,Oyo,South West,112140.0,25.79,11.27,48.41,lga_model,4.8,1.43,13.21,state_survey,85.27,70.92,93.35,lga_model,18.5,1.3,75.04,state_survey,33.59,0.05,standard
+84004449B11325493227696,Isu,Imo,South East,137930.0,8.74,3.14,21.07,lga_model,0.8,0.0,3.91,state_survey,23.84,11.55,42.58,lga_model,26.5,2.3,82.67,state_survey,14.97,0.1,standard
+84004449B14204074224525,Ogbadibo,Benue,North Central,163910.0,16.36,6.59,34.57,lga_model,2.8,0.61,8.88,state_survey,66.17,45.32,82.27,lga_model,48.8,6.52,92.84,state_survey,33.53,0.15,medium
+84004449B68191633432948,Atakunmosa East,Osun,South West,44627.0,26.38,11.49,49.4,lga_model,1.0,0.0,5.26,state_survey,67.16,46.38,82.95,lga_model,54.2,8.04,94.23,state_survey,37.19,0.3,low
+84004449B29540959920408,Akwanga,Nasarawa,North Central,236940.0,42.74,21.85,66.52,lga_model,4.2,1.19,11.91,state_survey,58.04,37.07,76.5,lga_model,57.2,9.04,94.9,state_survey,40.55,0.0,standard
+84004449B16032527455372,Rafi,Niger,North Central,330680.0,91.85,80.4,97.05,lga_model,11.2,4.11,26.19,state_survey,77.61,59.57,89.2,lga_model,90.6,41.68,99.65,state_survey,67.81,0.1,standard
+84004449B38755843668667,Odukpani,Cross River,South South,331040.0,23.41,10.08,45.07,lga_model,1.2,0.0,5.13,state_survey,73.49,53.87,86.91,lga_model,93.3,48.28,99.95,state_survey,47.85,0.05,standard
+84004449B58815658300741,Gbako,Niger,North Central,100160.0,93.32,83.46,97.67,lga_model,11.2,4.11,26.19,state_survey,73.93,54.69,87.06,lga_model,90.6,41.68,99.65,state_survey,67.26,0.05,standard
+84004449B40133937090651,Ukwuani,Delta,South South,169230.0,17.12,6.89,35.98,lga_model,0.6,0.0,3.31,state_survey,41.37,22.99,62.46,lga_model,54.8,8.24,94.36,state_survey,28.47,0.0,standard
+84004449B85525729578092,Awka South,Anambra,South East,524280.0,9.25,3.37,22.0,lga_model,3.5,0.91,10.32,state_survey,28.17,14.17,48.04,lga_model,31.4,3.02,85.86,state_survey,18.08,0.0,standard
+84004449B57419564971803,Gurara,Niger,North Central,131660.0,88.29,73.51,95.52,lga_model,11.2,4.11,26.19,state_survey,75.6,56.86,88.04,lga_model,90.6,41.68,99.65,state_survey,66.42,0.05,standard
+84004449B88061435140521,Kontagora,Niger,North Central,268090.0,85.4,68.39,94.22,lga_model,11.2,4.11,26.19,state_survey,54.13,33.47,73.49,lga_model,90.6,41.68,99.65,state_survey,60.33,0.0,standard
+84004449B8005011854104,Mashegu,Niger,North Central,314740.0,91.25,79.2,96.8,lga_model,11.2,4.11,26.19,state_survey,77.67,59.65,89.23,lga_model,90.6,41.68,99.65,state_survey,67.68,0.0,standard
+84004449B95252892236905,Wushishi,Niger,North Central,114420.0,93.59,84.04,97.78,lga_model,11.2,4.11,26.19,state_survey,77.82,59.85,89.31,lga_model,90.6,41.68,99.65,state_survey,68.3,0.1,standard
+84004449B50567771162885,Shiroro,Niger,North Central,373060.0,93.05,82.9,97.56,lga_model,11.2,4.11,26.19,state_survey,77.66,59.63,89.22,lga_model,90.6,41.68,99.65,state_survey,68.13,0.15,medium
+84004449B78823791601160,Borgu,Niger,North Central,414300.0,90.64,77.99,96.54,lga_model,11.2,4.11,26.19,state_survey,79.68,62.48,90.36,lga_model,90.6,41.68,99.65,state_survey,68.03,0.25,medium
+84004449B90455496308954,Lapai,Niger,North Central,201870.0,90.82,78.34,96.62,lga_model,11.2,4.11,26.19,state_survey,76.29,57.78,88.44,lga_model,90.6,41.68,99.65,state_survey,67.23,0.05,standard
+84004449B61883902147889,Akoko South West,Ondo,South West,192650.0,15.7,6.23,33.66,lga_model,4.2,1.15,12.2,state_survey,60.92,39.74,78.72,lga_model,78.4,21.48,98.34,state_survey,39.81,0.0,standard
+84004449B78103463846487,Rijau,Niger,North Central,346700.0,92.85,82.47,97.47,lga_model,11.2,4.11,26.19,state_survey,76.76,58.4,88.71,lga_model,90.6,41.68,99.65,state_survey,67.85,0.2,medium
+84004449B49614598703533,Chanchaga,Niger,North Central,477420.0,62.47,38.32,81.76,lga_model,11.2,4.11,26.19,state_survey,44.64,25.55,65.42,lga_model,90.6,41.68,99.65,state_survey,52.23,0.0,standard
+84004449B70205588197181,Mariga,Niger,North Central,444690.0,87.68,72.39,95.25,lga_model,11.2,4.11,26.19,state_survey,79.04,61.57,90.0,lga_model,90.6,41.68,99.65,state_survey,67.13,0.15,medium
+84004449B1610977738881,Munya,Niger,North Central,186630.0,93.15,83.1,97.6,lga_model,11.2,4.11,26.19,state_survey,77.37,59.24,89.06,lga_model,90.6,41.68,99.65,state_survey,68.08,0.15,medium
+84004449B6490551592186,Bosso,Niger,North Central,366830.0,90.1,76.93,96.31,lga_model,11.2,4.11,26.19,state_survey,71.58,51.75,85.64,lga_model,90.6,41.68,99.65,state_survey,65.87,0.0,standard
+84004449B91872344495309,Suleja,Niger,North Central,231450.0,62.9,38.75,82.04,lga_model,11.2,4.11,26.19,state_survey,49.91,29.79,70.05,lga_model,90.6,41.68,99.65,state_survey,53.65,0.0,standard
+84004449B64064876216241,Paikoro,Niger,North Central,257830.0,92.9,82.58,97.49,lga_model,11.2,4.11,26.19,state_survey,73.26,53.84,86.66,lga_model,90.6,41.68,99.65,state_survey,66.99,0.05,standard
+84004449B61416772045158,Kanke,Plateau,North Central,119440.0,51.11,28.23,73.55,lga_model,7.9,2.71,19.74,state_survey,77.62,59.49,89.24,lga_model,48.4,6.43,92.71,state_survey,46.26,0.05,standard
+84004449B93264725401391,Jos North,Plateau,North Central,439610.0,26.38,11.75,48.8,lga_model,7.9,2.71,19.74,state_survey,50.28,30.03,70.44,lga_model,48.4,6.43,92.71,state_survey,33.24,0.1,standard
+84004449B39196403670710,Jos East,Plateau,North Central,101450.0,55.86,32.27,77.11,lga_model,7.9,2.71,19.74,state_survey,81.28,64.72,91.26,lga_model,48.4,6.43,92.71,state_survey,48.36,0.1,standard
+84004449B81536919299050,Oredo,Edo,South South,400850.0,11.8,4.51,26.7,lga_model,1.8,0.24,6.45,state_survey,25.4,12.48,44.58,lga_model,22.9,1.82,79.74,state_survey,15.47,0.05,standard
+84004449B21405539951087,Patani,Delta,South South,94853.0,11.43,4.31,26.15,lga_model,0.6,0.0,3.31,state_survey,43.6,24.65,64.57,lga_model,54.8,8.24,94.36,state_survey,27.61,0.1,standard
+84004449B64240159556131,Shendam,Plateau,North Central,313000.0,77.2,55.98,90.16,lga_model,7.9,2.71,19.74,state_survey,77.98,60.0,89.44,lga_model,48.4,6.43,92.71,state_survey,52.87,0.1,standard
+84004449B70192316135886,Egor,Edo,South South,295720.0,12.17,4.67,27.37,lga_model,1.8,0.24,6.45,state_survey,25.46,12.52,44.67,lga_model,22.9,1.82,79.74,state_survey,15.58,0.05,standard
+84004449B27972956706675,Langtang North,Plateau,North Central,221080.0,71.78,48.9,87.24,lga_model,7.9,2.71,19.74,state_survey,79.66,62.37,90.38,lga_model,48.4,6.43,92.71,state_survey,51.94,0.0,standard
+84004449B58960919342237,Jos South,Plateau,North Central,519800.0,30.47,14.05,53.8,lga_model,7.9,2.71,19.74,state_survey,54.65,33.85,73.97,lga_model,48.4,6.43,92.71,state_survey,35.35,0.0,standard
+84004449B792947628459,Mikang,Plateau,North Central,126720.0,76.14,54.53,89.61,lga_model,7.9,2.71,19.74,state_survey,78.93,61.33,89.97,lga_model,48.4,6.43,92.71,state_survey,52.84,0.1,standard
+84004449B55062984217367,Barkin Ladi,Plateau,North Central,404550.0,57.36,33.62,78.18,lga_model,7.9,2.71,19.74,state_survey,81.2,64.62,91.22,lga_model,48.4,6.43,92.71,state_survey,48.72,0.0,standard
+84004449B84238139122939,Pankshin,Plateau,North Central,327310.0,60.07,36.17,80.05,lga_model,7.9,2.71,19.74,state_survey,82.2,66.11,91.75,lga_model,48.4,6.43,92.71,state_survey,49.64,0.0,standard
+84004449B72574591995920,Bokkos,Plateau,North Central,342180.0,58.08,34.28,78.68,lga_model,7.9,2.71,19.74,state_survey,83.72,68.45,92.56,lga_model,48.4,6.43,92.71,state_survey,49.53,0.05,standard
+84004449B36887863556859,Wase,Plateau,North Central,178870.0,74.66,52.55,88.82,lga_model,7.9,2.71,19.74,state_survey,82.4,66.41,91.86,lga_model,48.4,6.43,92.71,state_survey,53.34,0.2,medium
+84004449B61522866189159,Bassa,Plateau,North Central,291760.0,64.79,40.94,83.11,lga_model,7.9,2.71,19.74,state_survey,82.32,66.28,91.81,lga_model,48.4,6.43,92.71,state_survey,50.85,0.0,standard
+84004449B16963737840115,Orumba South,Anambra,South East,193900.0,14.16,5.51,31.11,lga_model,3.5,0.91,10.32,state_survey,47.84,28.01,68.36,lga_model,31.4,3.02,85.86,state_survey,24.23,0.0,standard
+84004449B16039820056164,Kanam,Plateau,North Central,197340.0,68.43,44.93,85.31,lga_model,7.9,2.71,19.74,state_survey,78.3,60.43,89.62,lga_model,48.4,6.43,92.71,state_survey,50.76,0.05,standard
+84004449B64341648110681,Langtang South,Plateau,North Central,204480.0,74.27,52.05,88.61,lga_model,7.9,2.71,19.74,state_survey,81.26,64.7,91.25,lga_model,48.4,6.43,92.71,state_survey,52.96,0.15,medium
+84004449B88931922076333,Mangu,Plateau,North Central,478400.0,59.66,35.77,79.77,lga_model,7.9,2.71,19.74,state_survey,78.32,60.47,89.63,lga_model,48.4,6.43,92.71,state_survey,48.57,0.05,standard
+84004449B4767572757008,Tafa,Niger,North Central,364260.0,62.12,37.97,81.54,lga_model,11.2,4.11,26.19,state_survey,45.54,26.25,66.24,lga_model,90.6,41.68,99.65,state_survey,52.37,0.0,standard
+84004449B41334363680073,Magama,Niger,North Central,293160.0,90.09,76.9,96.3,lga_model,11.2,4.11,26.19,state_survey,76.71,58.34,88.68,lga_model,90.6,41.68,99.65,state_survey,67.15,0.1,standard
+84004449B69929144212673,Agwara,Niger,North Central,94886.0,88.89,74.63,95.79,lga_model,11.2,4.11,26.19,state_survey,77.53,59.46,89.15,lga_model,90.6,41.68,99.65,state_survey,67.06,0.2,medium
+84004449B58289243524462,Riyom,Plateau,North Central,237410.0,69.18,45.8,85.75,lga_model,7.9,2.71,19.74,state_survey,82.02,65.83,91.65,lga_model,48.4,6.43,92.71,state_survey,51.87,0.05,standard
+84004449B28016750993437,Rabah,Sokoto,North West,167550.0,94.49,86.0,98.15,lga_model,2.5,0.54,7.87,state_survey,56.17,35.38,75.03,lga_model,96.5,64.95,100.0,state_survey,62.42,0.0,standard
+84004449B6394828830408,Ikwo,Ebonyi,South East,346070.0,18.87,7.83,38.38,lga_model,3.4,0.89,9.94,state_survey,93.12,84.52,97.27,lga_model,53.8,7.91,94.14,state_survey,42.3,0.05,standard
+84004449B73543212196337,Ajeromi/Ifelodun,Lagos,South West,266030.0,10.18,3.75,23.88,lga_model,0.7,0.0,3.55,state_survey,32.84,17.1,53.53,lga_model,51.8,7.32,93.65,state_survey,23.88,0.45,low
+84004449B49181141131288,Koko-Besse,Kebbi,North West,226470.0,94.99,86.87,98.39,lga_model,4.8,1.43,13.22,state_survey,61.0,40.05,78.61,lga_model,95.2,58.28,100.0,state_survey,64.0,0.0,standard
+84004449B94777042282922,Epe,Lagos,South West,296070.0,11.83,4.46,27.02,lga_model,0.7,0.0,3.55,state_survey,54.15,33.4,73.59,lga_model,51.8,7.32,93.65,state_survey,29.62,0.0,standard
+84004449B11967974418265,Sumaila,Kano,North West,442270.0,53.09,29.91,75.03,lga_model,9.9,3.57,23.63,state_survey,26.23,13.02,45.55,lga_model,17.2,1.15,73.29,state_survey,26.6,0.0,standard
+84004449B95228903776466,Ogori/Magongo,Kogi,North Central,32347.0,63.05,39.03,82.07,lga_model,3.1,0.74,9.48,state_survey,84.49,69.53,92.99,lga_model,90.3,40.78,99.63,state_survey,60.23,0.05,standard
+84004449B36496872247352,Amuwo Odofin,Lagos,South West,624510.0,9.46,3.44,22.49,lga_model,0.7,0.0,3.55,state_survey,31.2,16.05,51.66,lga_model,51.8,7.32,93.65,state_survey,23.29,0.05,standard
+84004449B26901007592220,Tsanyawa,Kano,North West,281760.0,67.4,43.82,84.68,lga_model,9.9,3.57,23.63,state_survey,19.52,9.19,36.4,lga_model,17.2,1.15,73.29,state_survey,28.5,0.0,standard
+84004449B21956996023471,Ibeju Lekki,Lagos,South West,271410.0,11.83,4.46,27.01,lga_model,0.7,0.0,3.55,state_survey,47.3,27.57,67.89,lga_model,51.8,7.32,93.65,state_survey,27.91,0.05,standard
+84004449B60976881303048,Ajaokuta,Kogi,North Central,414550.0,47.83,25.56,70.98,lga_model,3.1,0.74,9.48,state_survey,78.87,61.1,89.99,lga_model,90.3,40.78,99.63,state_survey,55.03,0.0,standard
+84004449B25448015440690,Irepo,Oyo,South West,134320.0,35.06,16.59,59.27,lga_model,4.8,1.43,13.21,state_survey,83.58,68.24,92.48,lga_model,18.5,1.3,75.04,state_survey,35.49,0.1,standard
+84004449B28166767533756,Isoko North,Delta,South South,266260.0,9.79,3.61,23.02,lga_model,0.6,0.0,3.31,state_survey,41.92,23.39,62.99,lga_model,54.8,8.24,94.36,state_survey,26.78,0.0,standard
+84004449B18757454365107,Ezeagu,Enugu,South East,258130.0,23.07,9.86,44.74,lga_model,9.9,3.49,23.99,state_survey,77.0,58.55,88.93,lga_model,86.0,31.32,99.21,state_survey,48.99,0.05,standard
+84004449B73480492295043,Irele,Ondo,South West,219310.0,21.24,8.89,42.24,lga_model,4.2,1.15,12.2,state_survey,66.49,45.62,82.52,lga_model,78.4,21.48,98.34,state_survey,42.58,0.0,standard
+84004449B68993896964221,Owo,Ondo,South West,378960.0,18.35,7.48,37.91,lga_model,4.2,1.15,12.2,state_survey,63.08,41.95,80.23,lga_model,78.4,21.48,98.34,state_survey,41.01,0.0,standard
+84004449B88420006697357,Dekina,Kogi,North Central,400320.0,65.76,41.87,83.76,lga_model,3.1,0.74,9.48,state_survey,83.76,68.38,92.62,lga_model,90.3,40.78,99.63,state_survey,60.73,0.05,standard
+84004449B72237746226948,Akoko North East,Ondo,South West,168100.0,15.0,5.91,32.48,lga_model,4.2,1.15,12.2,state_survey,65.46,44.49,81.84,lga_model,78.4,21.48,98.34,state_survey,40.77,0.05,standard
+84004449B29101929901655,Oluyole,Oyo,South West,830440.0,8.76,3.18,20.93,lga_model,4.8,1.43,13.21,state_survey,56.61,35.67,75.47,lga_model,18.5,1.3,75.04,state_survey,22.17,0.0,standard
+84004449B9851269498670,Ogba/Egbema/Ndoni,Rivers,South South,627100.0,17.34,7.07,36.08,lga_model,0.9,0.0,4.04,state_survey,50.03,29.85,70.2,lga_model,15.4,0.95,70.76,state_survey,20.92,0.0,standard
+84004449B68754622667639,Ovia South-West,Edo,South South,319750.0,28.42,12.75,51.62,lga_model,1.8,0.24,6.45,state_survey,48.43,28.46,68.91,lga_model,22.9,1.82,79.74,state_survey,25.39,0.1,standard
+84004449B94044834632467,Ndokwa East,Delta,South South,120560.0,16.42,6.57,34.86,lga_model,0.6,0.0,3.31,state_survey,55.16,34.28,74.39,lga_model,54.8,8.24,94.36,state_survey,31.75,0.0,standard
+84004449B37904721787146,Saki East,Oyo,South West,99860.0,29.93,13.55,53.53,lga_model,4.8,1.43,13.21,state_survey,85.82,71.82,93.64,lga_model,18.5,1.3,75.04,state_survey,34.76,0.05,standard
+84004449B57074908043140,Onicha,Ebonyi,South East,221020.0,26.35,11.69,48.85,lga_model,3.4,0.89,9.94,state_survey,94.07,86.4,97.7,lga_model,53.8,7.91,94.14,state_survey,44.4,0.05,standard
+84004449B80472173019242,Ethiope East,Delta,South South,359380.0,16.52,6.61,35.01,lga_model,0.6,0.0,3.31,state_survey,42.84,24.08,63.86,lga_model,54.8,8.24,94.36,state_survey,28.69,0.0,standard
+84004449B89035035745758,Obi,Nasarawa,North Central,116030.0,65.11,41.22,83.34,lga_model,4.2,1.19,11.91,state_survey,58.5,37.52,76.85,lga_model,57.2,9.04,94.9,state_survey,46.25,0.0,standard
+84004449B712536357476,Oyo East,Oyo,South West,171380.0,10.65,3.99,24.61,lga_model,4.8,1.43,13.21,state_survey,56.52,35.59,75.4,lga_model,18.5,1.3,75.04,state_survey,22.62,0.0,standard
+84004449B81093787165943,Ivo,Ebonyi,South East,105230.0,23.2,10.01,44.66,lga_model,3.4,0.89,9.94,state_survey,91.88,82.12,96.7,lga_model,53.8,7.91,94.14,state_survey,43.07,0.0,standard
+84004449B47427425953073,Etsako East,Edo,South South,256280.0,23.99,10.36,45.92,lga_model,1.8,0.24,6.45,state_survey,55.73,34.8,74.84,lga_model,22.9,1.82,79.74,state_survey,26.11,0.0,standard
+84004449B52417002722280,Oshimili South,Delta,South South,297880.0,11.92,4.53,27.06,lga_model,0.6,0.0,3.31,state_survey,28.05,14.08,47.93,lga_model,54.8,8.24,94.36,state_survey,23.84,0.05,standard
+84004449B77342562091370,Izzi,Ebonyi,South East,605190.0,27.16,12.13,49.88,lga_model,3.4,0.89,9.94,state_survey,94.1,86.46,97.71,lga_model,53.8,7.91,94.14,state_survey,44.61,0.05,standard
+84004449B89324456878264,Isoko South,Delta,South South,278440.0,14.56,5.71,31.74,lga_model,0.6,0.0,3.31,state_survey,50.81,30.45,70.91,lga_model,54.8,8.24,94.36,state_survey,30.19,0.0,standard
+84004449B90550030653446,Ezza South,Ebonyi,South East,200960.0,19.38,8.08,39.16,lga_model,3.4,0.89,9.94,state_survey,92.93,84.14,97.18,lga_model,53.8,7.91,94.14,state_survey,42.38,0.0,standard
+84004449B96191818247529,Ofu,Kogi,North Central,325220.0,53.56,30.19,75.5,lga_model,3.1,0.74,9.48,state_survey,85.03,70.4,93.27,lga_model,90.3,40.78,99.63,state_survey,58.0,0.05,standard
+84004449B65843797891876,Aniocha North,Delta,South South,143230.0,23.59,10.08,45.55,lga_model,0.6,0.0,3.31,state_survey,59.0,37.9,77.29,lga_model,54.8,8.24,94.36,state_survey,34.5,0.0,standard
+84004449B97648170916358,Aniocha South,Delta,South South,204620.0,15.77,6.26,33.78,lga_model,0.6,0.0,3.31,state_survey,51.93,31.42,71.83,lga_model,54.8,8.24,94.36,state_survey,30.78,0.0,standard
+84004449B30760177042668,Igalamela-Odolu,Kogi,North Central,237090.0,69.81,46.43,86.17,lga_model,3.1,0.74,9.48,state_survey,84.49,69.54,93.0,lga_model,90.3,40.78,99.63,state_survey,61.92,0.0,standard
+84004449B34103573118684,Ibiono Ibom,Akwa Ibom,South South,244020.0,25.79,11.23,48.49,lga_model,0.8,0.0,4.28,state_survey,65.52,44.59,81.85,lga_model,72.0,16.23,97.49,state_survey,41.03,0.1,standard
+84004449B11505893018520,Obot Akara,Akwa Ibom,South South,201760.0,24.37,10.48,46.62,lga_model,0.8,0.0,4.28,state_survey,69.94,49.62,84.71,lga_model,72.0,16.23,97.49,state_survey,41.78,0.1,standard
+84004449B73888883674172,Ogo Oluwa,Oyo,South West,89734.0,17.64,7.16,36.74,lga_model,4.8,1.43,13.21,state_survey,81.23,64.66,91.22,lga_model,18.5,1.3,75.04,state_survey,30.54,0.05,standard
+84004449B37740636108108,Atiba,Oyo,South West,126750.0,20.39,8.49,40.94,lga_model,4.8,1.43,13.21,state_survey,69.46,49.14,84.36,lga_model,18.5,1.3,75.04,state_survey,28.29,0.0,standard
+84004449B53265019663207,Ogbomosho South,Oyo,South West,107470.0,10.16,3.78,23.68,lga_model,4.8,1.43,13.21,state_survey,58.32,37.3,76.75,lga_model,18.5,1.3,75.04,state_survey,22.95,0.05,standard
+84004449B52924096426204,Ovia North-East,Edo,South South,223270.0,18.94,7.81,38.67,lga_model,1.8,0.24,6.45,state_survey,39.52,21.63,60.65,lga_model,22.9,1.82,79.74,state_survey,20.79,0.0,standard
+84004449B21231608643111,Afijio,Oyo,South West,173500.0,23.86,10.25,45.85,lga_model,4.8,1.43,13.21,state_survey,83.3,67.81,92.33,lga_model,18.5,1.3,75.04,state_survey,32.62,0.05,standard
+84004449B17806419108758,Ogbomosho North,Oyo,South West,447480.0,10.32,3.85,23.99,lga_model,4.8,1.43,13.21,state_survey,56.65,35.71,75.5,lga_model,18.5,1.3,75.04,state_survey,22.57,0.0,standard
+84004449B67629623360459,Ikwerre,Rivers,South South,643190.0,16.91,6.86,35.39,lga_model,0.9,0.0,4.04,state_survey,47.57,27.82,68.09,lga_model,15.4,0.95,70.76,state_survey,20.19,0.0,standard
+84004449B11847566222774,Esit Eket,Akwa Ibom,South South,77112.0,25.1,10.87,47.59,lga_model,0.8,0.0,4.28,state_survey,67.36,46.64,83.06,lga_model,72.0,16.23,97.49,state_survey,41.32,0.1,standard
+84004449B68272452853438,Obio/Akpor,Rivers,South South,2757100.0,17.51,7.15,36.36,lga_model,0.9,0.0,4.04,state_survey,40.11,22.12,61.16,lga_model,15.4,0.95,70.76,state_survey,18.48,0.1,standard
+84004449B31686864847874,Etche,Rivers,South South,617990.0,21.83,9.28,42.83,lga_model,0.9,0.0,4.04,state_survey,48.65,28.7,69.03,lga_model,15.4,0.95,70.76,state_survey,21.69,0.0,standard
+84004449B16823417990130,Askira Uba,Borno,North East,136120.0,53.59,30.06,75.64,lga_model,4.3,1.18,12.44,state_survey,70.15,49.99,84.77,lga_model,96.0,61.61,100.0,state_survey,56.01,0.0,standard
+84004449B49074557213740,Gwadabawa,Sokoto,North West,284820.0,94.04,85.02,97.96,lga_model,2.5,0.54,7.87,state_survey,55.56,34.82,74.57,lga_model,96.5,64.95,100.0,state_survey,62.15,0.0,standard
+84004449B39799007570945,Hadejia,Jigawa,North West,197590.0,46.16,24.27,69.61,lga_model,5.6,1.75,15.0,state_survey,47.62,27.95,68.03,lga_model,80.3,23.51,98.57,state_survey,44.92,0.05,standard
+84004449B22324478266785,Kiri Kasama,Jigawa,North West,183920.0,78.3,57.4,90.77,lga_model,5.6,1.75,15.0,state_survey,60.04,39.09,77.91,lga_model,80.3,23.51,98.57,state_survey,56.06,0.0,standard
+84004449B9128863056117,Konduga,Borno,North East,378090.0,22.77,9.72,44.24,lga_model,4.3,1.18,12.44,state_survey,55.53,34.71,74.61,lga_model,96.0,61.61,100.0,state_survey,44.65,0.0,standard
+84004449B9581278583865,Jere,Borno,North East,923580.0,14.84,5.88,32.07,lga_model,4.3,1.18,12.44,state_survey,36.66,19.7,57.62,lga_model,96.0,61.61,100.0,state_survey,37.95,0.0,standard
+84004449B15784504284325,Eti Osa,Lagos,South West,733150.0,10.32,3.81,24.15,lga_model,0.7,0.0,3.55,state_survey,31.94,16.52,52.51,lga_model,51.8,7.32,93.65,state_survey,23.69,0.3,low
+84004449B70550232060672,Kosofe,Lagos,South West,732670.0,9.48,3.45,22.51,lga_model,0.7,0.0,3.55,state_survey,33.14,17.3,53.86,lga_model,51.8,7.32,93.65,state_survey,23.78,0.25,medium
+84004449B81901999059090,Ibadan North,Oyo,South West,411290.0,8.42,3.04,20.24,lga_model,4.8,1.43,13.21,state_survey,51.88,31.42,71.74,lga_model,18.5,1.3,75.04,state_survey,20.9,0.15,medium
+84004449B14432769117216,Akinyele,Oyo,South West,561770.0,8.63,3.13,20.68,lga_model,4.8,1.43,13.21,state_survey,55.32,34.48,74.48,lga_model,18.5,1.3,75.04,state_survey,21.81,0.05,standard
+84004449B69324176310389,Ido,Oyo,South West,1043900.0,8.2,2.94,19.79,lga_model,4.8,1.43,13.21,state_survey,57.13,36.16,75.86,lga_model,18.5,1.3,75.04,state_survey,22.16,0.0,standard
+84004449B30951329513596,Ibadan North West,Oyo,South West,244090.0,8.31,2.99,20.01,lga_model,4.8,1.43,13.21,state_survey,53.48,32.82,73.03,lga_model,18.5,1.3,75.04,state_survey,21.27,0.05,standard
+84004449B80051271165849,Ibadan South West,Oyo,South West,262630.0,9.63,3.55,22.65,lga_model,4.8,1.43,13.21,state_survey,51.89,31.43,71.75,lga_model,18.5,1.3,75.04,state_survey,21.21,0.2,medium
+84004449B42184181330799,Ibadan South East,Oyo,South West,233070.0,10.97,4.13,25.22,lga_model,4.8,1.43,13.21,state_survey,51.9,31.43,71.76,lga_model,18.5,1.3,75.04,state_survey,21.54,0.25,medium
+84004449B58153384718663,Abeokuta South,Ogun,South West,216090.0,20.45,8.54,40.97,lga_model,3.3,0.82,9.92,state_survey,36.04,19.26,57.0,lga_model,86.7,32.82,99.27,state_survey,36.62,0.0,standard
+84004449B29076899605468,Alimosho,Lagos,South West,2745700.0,10.31,3.8,24.13,lga_model,0.7,0.0,3.55,state_survey,33.31,17.41,54.06,lga_model,51.8,7.32,93.65,state_survey,24.03,0.1,standard
+84004449B27690411832274,Ifako/Ijaye,Lagos,South West,633400.0,10.7,3.97,24.89,lga_model,0.7,0.0,3.55,state_survey,32.63,16.97,53.3,lga_model,51.8,7.32,93.65,state_survey,23.96,0.35,low
+84004449B46287859256713,Ikorodu,Lagos,South West,1249500.0,7.53,2.64,18.56,lga_model,0.7,0.0,3.55,state_survey,33.9,17.8,54.71,lga_model,51.8,7.32,93.65,state_survey,23.48,0.0,standard
+84004449B37919501281879,Ifo,Ogun,South West,2196000.0,12.76,4.93,28.48,lga_model,3.3,0.82,9.92,state_survey,37.29,20.12,58.31,lga_model,86.7,32.82,99.27,state_survey,35.01,0.0,standard
+84004449B75625532228228,Ikeja,Lagos,South West,548620.0,10.55,3.91,24.6,lga_model,0.7,0.0,3.55,state_survey,32.6,16.94,53.26,lga_model,51.8,7.32,93.65,state_survey,23.91,0.4,low
+84004449B44801784851745,Ewekoro,Ogun,South West,213140.0,21.09,8.86,41.91,lga_model,3.3,0.82,9.92,state_survey,56.88,35.94,75.66,lga_model,86.7,32.82,99.27,state_survey,41.99,0.0,standard
+84004449B67768216997954,Ojo,Lagos,South West,1040300.0,7.89,2.79,19.31,lga_model,0.7,0.0,3.55,state_survey,32.71,17.02,53.38,lga_model,51.8,7.32,93.65,state_survey,23.28,0.05,standard
+84004449B84216110983229,Badagry,Lagos,South West,1006800.0,9.17,3.32,21.9,lga_model,0.7,0.0,3.55,state_survey,40.98,22.72,62.06,lga_model,51.8,7.32,93.65,state_survey,25.66,0.05,standard
+84004449B5935508931168,Obafemi Owode,Ogun,South West,651850.0,20.16,8.4,40.55,lga_model,3.3,0.82,9.92,state_survey,46.78,27.19,67.41,lga_model,86.7,32.82,99.27,state_survey,39.24,0.0,standard
+84004449B33107104725497,Ipokia,Ogun,South West,455780.0,24.8,10.76,47.05,lga_model,3.3,0.82,9.92,state_survey,52.3,31.78,72.07,lga_model,86.7,32.82,99.27,state_survey,41.77,0.05,standard
+84004449B6185636192468,Ohimini,Benue,North Central,76305.0,17.65,7.2,36.63,lga_model,2.8,0.61,8.88,state_survey,73.02,53.39,86.58,lga_model,48.8,6.52,92.84,state_survey,35.57,0.0,standard
+84004449B4878170629879,Ilorin West,Kwara,North Central,664190.0,31.93,14.87,55.54,lga_model,4.0,1.11,11.47,state_survey,40.11,22.11,61.16,lga_model,98.7,80.04,100.0,state_survey,43.68,0.0,standard
+84004449B63964204022826,Asa,Kwara,North Central,210200.0,45.24,23.64,68.75,lga_model,4.0,1.11,11.47,state_survey,74.66,55.57,87.52,lga_model,98.7,80.04,100.0,state_survey,55.65,0.0,standard
+84004449B56223895321466,Safana,Katsina,North West,229670.0,82.85,64.18,93.03,lga_model,1.5,0.12,5.75,state_survey,39.37,21.67,60.31,lga_model,94.0,53.02,99.96,state_survey,54.43,0.0,standard
+84004449B27025699904182,Sandamu,Katsina,North West,266270.0,81.11,61.46,92.2,lga_model,1.5,0.12,5.75,state_survey,47.56,27.91,67.98,lga_model,94.0,53.02,99.96,state_survey,56.04,0.05,standard

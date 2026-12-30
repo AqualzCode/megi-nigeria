@@ -1,0 +1,29 @@
+layer,model,r2,mae,spearman,down_r2,down_mae,down_mae_flat,down_r
+product_gap,wealth survey only,0.626,13.435,0.784,0.323,7.969,9.052,0.595
+product_gap,nightlights only,0.114,23.671,-0.072,0.158,8.677,9.052,0.435
+product_gap,location only,0.414,17.55,0.519,-0.167,10.026,9.052,0.155
+product_gap,"all satellite, ridge",0.459,17.092,0.701,-0.01,9.243,9.052,0.457
+product_gap,"all satellite, forest",0.63,13.729,0.773,0.455,7.008,9.052,0.674
+product_gap,"wealth + satellite, ridge",0.468,17.439,0.699,0.131,8.933,9.052,0.5
+product_gap,"wealth + satellite, forest",0.613,14.037,0.764,0.431,6.999,9.052,0.657
+privacy_gap,wealth survey only,0.071,2.516,0.403,-0.024,2.272,2.312,0.097
+privacy_gap,nightlights only,0.027,2.503,-0.059,-0.005,2.266,2.312,0.082
+privacy_gap,location only,0.078,2.431,0.257,-0.089,2.364,2.312,-0.251
+privacy_gap,"all satellite, ridge",0.196,2.251,0.488,0.002,2.248,2.312,0.134
+privacy_gap,"all satellite, forest",0.195,2.175,0.471,0.084,2.095,2.312,0.29
+privacy_gap,"wealth + satellite, ridge",0.181,2.274,0.481,-0.01,2.269,2.312,0.106
+privacy_gap,"wealth + satellite, forest",0.191,2.185,0.47,0.07,2.11,2.312,0.265
+toilet_gap,wealth survey only,-0.049,13.803,0.304,0.275,10.238,12.281,0.73
+toilet_gap,nightlights only,0.15,11.909,0.268,0.284,9.973,12.281,0.556
+toilet_gap,location only,-0.03,13.49,-0.263,-0.01,12.323,12.281,-0.191
+toilet_gap,"all satellite, ridge",0.129,11.512,0.544,0.33,10.401,12.281,0.577
+toilet_gap,"all satellite, forest",0.25,11.254,0.515,0.37,9.516,12.281,0.654
+toilet_gap,"wealth + satellite, ridge",0.072,11.871,0.534,0.335,10.235,12.281,0.583
+toilet_gap,"wealth + satellite, forest",0.259,11.019,0.539,0.385,9.378,12.281,0.678
+handwash_gap,wealth survey only,0.192,21.931,0.481,0.125,21.612,22.776,0.366
+handwash_gap,nightlights only,-0.01,24.952,0.068,0.007,23.122,22.776,0.188
+handwash_gap,location only,-0.068,25.649,-0.337,-0.043,23.201,22.776,-0.364
+handwash_gap,"all satellite, ridge",0.148,23.11,0.381,0.141,21.898,22.776,0.396
+handwash_gap,"all satellite, forest",0.22,21.851,0.386,0.205,20.657,22.776,0.455
+handwash_gap,"wealth + satellite, ridge",0.182,22.859,0.446,0.156,21.745,22.776,0.406
+handwash_gap,"wealth + satellite, forest",0.189,22.743,0.388,0.148,21.652,22.776,0.385

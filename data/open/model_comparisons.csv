@@ -1,0 +1,53 @@
+layer,baseline,model,mae_gain,lo,hi,prob_better
+product_gap,wealth survey only,"all satellite, ridge",-3.656,-7.663,-0.079,0.023
+product_gap,wealth survey only,"wealth + satellite, ridge",-4.004,-7.406,-0.93,0.004
+product_gap,nightlights only,"all satellite, forest",9.942,5.51,14.029,1.0
+product_gap,location only,"all satellite, forest",3.821,-0.548,8.304,0.96
+product_gap,wealth survey only,"all satellite, forest",-0.294,-3.034,2.699,0.418
+product_gap,wealth survey only,"wealth + satellite, forest",-0.601,-3.045,2.008,0.325
+product_gap,flat zone average,wealth survey only,1.083,-1.253,3.495,0.802
+product_gap,flat zone average,nightlights only,0.375,-1.711,2.506,0.628
+product_gap,flat zone average,location only,-0.973,-3.458,1.287,0.204
+product_gap,flat zone average,"all satellite, ridge",-0.19,-3.904,3.054,0.468
+product_gap,flat zone average,"all satellite, forest",2.044,-0.334,4.543,0.957
+product_gap,flat zone average,"wealth + satellite, ridge",0.12,-3.166,3.143,0.544
+product_gap,flat zone average,"wealth + satellite, forest",2.053,-0.212,4.489,0.961
+privacy_gap,wealth survey only,"all satellite, ridge",0.265,0.03,0.517,0.988
+privacy_gap,wealth survey only,"wealth + satellite, ridge",0.242,0.022,0.481,0.985
+privacy_gap,nightlights only,"all satellite, forest",0.328,-0.12,0.793,0.918
+privacy_gap,location only,"all satellite, forest",0.256,-0.107,0.627,0.919
+privacy_gap,wealth survey only,"all satellite, forest",0.341,0.007,0.673,0.978
+privacy_gap,wealth survey only,"wealth + satellite, forest",0.331,0.016,0.65,0.981
+privacy_gap,flat zone average,wealth survey only,0.039,-0.182,0.254,0.65
+privacy_gap,flat zone average,nightlights only,0.046,-0.116,0.229,0.701
+privacy_gap,flat zone average,location only,-0.053,-0.186,0.074,0.204
+privacy_gap,flat zone average,"all satellite, ridge",0.064,-0.174,0.296,0.71
+privacy_gap,flat zone average,"all satellite, forest",0.217,-0.057,0.478,0.946
+privacy_gap,flat zone average,"wealth + satellite, ridge",0.043,-0.186,0.264,0.66
+privacy_gap,flat zone average,"wealth + satellite, forest",0.201,-0.052,0.45,0.945
+toilet_gap,wealth survey only,"all satellite, ridge",2.291,-1.245,5.592,0.896
+toilet_gap,wealth survey only,"wealth + satellite, ridge",1.931,-1.771,5.414,0.843
+toilet_gap,nightlights only,"all satellite, forest",0.654,-1.514,2.804,0.73
+toilet_gap,location only,"all satellite, forest",2.235,-0.497,5.025,0.942
+toilet_gap,wealth survey only,"all satellite, forest",2.548,0.13,4.906,0.98
+toilet_gap,wealth survey only,"wealth + satellite, forest",2.784,0.471,5.07,0.991
+toilet_gap,flat zone average,wealth survey only,2.043,1.142,2.862,1.0
+toilet_gap,flat zone average,nightlights only,2.309,0.987,3.717,1.0
+toilet_gap,flat zone average,location only,-0.042,-0.164,0.08,0.256
+toilet_gap,flat zone average,"all satellite, ridge",1.88,-0.424,4.061,0.946
+toilet_gap,flat zone average,"all satellite, forest",2.765,1.267,4.409,1.0
+toilet_gap,flat zone average,"wealth + satellite, ridge",2.046,-0.319,4.322,0.954
+toilet_gap,flat zone average,"wealth + satellite, forest",2.903,1.46,4.503,1.0
+handwash_gap,wealth survey only,"all satellite, ridge",-1.179,-4.706,2.441,0.248
+handwash_gap,wealth survey only,"wealth + satellite, ridge",-0.928,-4.166,2.446,0.282
+handwash_gap,nightlights only,"all satellite, forest",3.101,-0.157,6.599,0.969
+handwash_gap,location only,"all satellite, forest",3.798,-0.468,8.193,0.961
+handwash_gap,wealth survey only,"all satellite, forest",0.079,-3.477,3.601,0.516
+handwash_gap,wealth survey only,"wealth + satellite, forest",-0.812,-3.917,2.307,0.299
+handwash_gap,flat zone average,wealth survey only,1.165,-0.955,3.296,0.852
+handwash_gap,flat zone average,nightlights only,-0.346,-3.305,2.417,0.416
+handwash_gap,flat zone average,location only,-0.424,-0.864,0.004,0.026
+handwash_gap,flat zone average,"all satellite, ridge",0.878,-1.197,3.052,0.779
+handwash_gap,flat zone average,"all satellite, forest",2.119,-0.924,5.472,0.904
+handwash_gap,flat zone average,"wealth + satellite, ridge",1.031,-1.403,3.554,0.784
+handwash_gap,flat zone average,"wealth + satellite, forest",1.125,-1.794,4.384,0.747
